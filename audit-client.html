@@ -474,42 +474,53 @@ function exportCandidatePdf(candidate){
   const confirmed=typeof candidate.publicUrl==='string'&&/^https:\/\/(?:www\.)?avito\.ru\//.test(candidate.publicUrl)&&new RegExp('_'+candidate.itemId+'(?:[/?#]|$)').test(candidate.publicUrl);
   const findings=specificCardFindings(candidate);
   if(!findings.length)throw Error('Нет конкретных наблюдений для разбора');
-  // AUDIT PRO V3: client presentation. No invented performance metrics, photos or terms.
+  // Client Audit V4: use factual hooks from the real description, not generic filler.
   const raw=String(candidate.auditDescription||'').replace(/\s+/g,' ').trim();
   const title=String(candidate.name||'Объявление').trim();
-  const category=/модульн|дом/.test((title+' '+candidate.niche).toLowerCase())?'Модульный дом':/бан[ьяи]/i.test(title+' '+candidate.niche)?'Баня':/бытов|вагон/i.test(title+' '+candidate.niche)?'Бытовка':title.replace(/\s*\/\s*/g,' — ');
-  const area=(raw.match(/\b\d+(?:[.,]\d+)?\s*(?:м²|м2|кв\.?\s*м)\b/i)||[])[0]||'';
+  const niche=String(candidate.niche||'');
+  const category=/модульн|дом/i.test(title+' '+niche)?'Модульный дом':/бан[ьяи]/i.test(title+' '+niche)?'Баня':/бытов|вагон/i.test(title+' '+niche)?'Бытовка':title.replace(/\s*\/\s*/g,' — ');
+  const match=(re)=>raw.match(re)?.[0]||'';
+  const size=match(/\b\d+(?:[.,]\d+)?\s*(?:м²|м2|кв\.?\s*м)\b/i);
+  const warranty=match(/гаранти[яюи][^.!?\n]{0,30}?\d+\s*(?:год(?:а)?|лет|месяц(?:ев|а)?)/i);
   const payment=/не\s+бер[её]м\s+предоплат|оплат[аиы]\s+после\s+установк|без\s+предоплат/i.test(raw);
-  const warranty=(raw.match(/гаранти[яюи][^.!?\n]{0,40}?\d+\s*(?:год(?:а)?|лет|месяц(?:ев|а)?)/i)||[])[0]||'';
-  const shortTime=(raw.match(/(?:за\s*)?\d+\s*[-–—]\s*\d+\s*дн(?:я|ей|ь)/i)||[])[0]||'';
-  const discount=(raw.match(/скидк[аиуыек]*[^.!?\n]{0,60}?\d{1,2}\s*%/i)||[])[0]||'';
-  const hasUrgent=/(?:только\s+до\s+конца|только\s+сегодня)/i.test(raw);
-  const highImpact=findings.filter(f=>!/^Сильное преимущество|^Явных текстовых/.test(f.title));
-  const hasIssue=(term)=>highImpact.some(f=>term.test(f.title));
-  const improvedTitle=(category+(area?' '+area:'')+(/под ключ/i.test(title)?' под ключ':'')).slice(0,110);
-  const benefits=[];
-  if(payment)benefits.push('Оплата после установки — заявлена в объявлении.');
-  if(warranty)benefits.push('Гарантия — заявлена в объявлении: '+warranty.toLowerCase()+'.');
-  if(area)benefits.push('Площадь '+area+' — указана в тексте.');
-  const pitfalls=[
-   hasIssue(/заявленный срок/)?{name:'Срок работ без пояснения',fact:'В описании указано «'+shortTime+'», но не обозначено, какие именно работы занимают этот срок.',fix:'Разделить изготовление, доставку и монтаж. Указать срок только для подтверждённого этапа.'}:null,
-   discount?{name:'Скидка без прозрачного расчёта',fact:'В объявлении заявлено: «'+discount.slice(0,110)+'».',fix:'Добавить конкретную модель, цену до/после скидки и срок акции. Без этих цифр акцию трудно оценить.'}:null,
-   hasUrgent?{name:'Неопределённый срок акции',fact:'Используется формулировка вроде «только до конца недели».',fix:'Заменить её реальной датой окончания акции после проверки условий.'}:null,
-   hasIssue(/перегруженное оформление|Рекламный призыв/)?{name:'Реклама вытесняет характеристики',fact:'В тексте используются многочисленные эмодзи, заглавные буквы и акционные призывы.',fix:'Начать с типа объекта и параметров. Оплату и гарантию вынести в отдельный блок, акцию — в конец.'}:null,
-   hasIssue(/Заголовок/)?{name:'Заголовок не отражает площадь',fact:'Заголовок «'+title+'» не содержит площадь '+area+'.',fix:'Вариант: «'+improvedTitle+'».'}:null
-  ].filter(Boolean).slice(0,4);
-  if(!pitfalls.length)pitfalls.push({name:'Не все характеристики очевидны в тексте',fact:'Получено описание объявления, но по нему нельзя оценить эффективность продаж.',fix:'Первым экраном показать характеристики, затем подтверждённые преимущества и условия заказа.'});
-  const brief=pitfalls.length+' конкретных замечания к подаче предложения. '+(payment||warranty?'При этом в тексте уже есть сильные аргументы доверия — '+[payment?'оплата после установки':'',warranty?'гарантия':''].filter(Boolean).join(' и ')+'. ':'')+'Чтобы покупатель быстрее понял ценность предложения, рекомендую сначала показать параметры объекта, затем условия сотрудничества и только после этого акцию.';
-  const copy=[
-   improvedTitle,
-   'Предлагаем '+category.toLowerCase()+(area?' площадью '+area:'')+'.',
-   ...(area?['Площадь: '+area+'.']:[]),
-   ...(payment?['Оплата после установки.']:[]),
-   ...(warranty?['Гарантия: '+warranty.toLowerCase().replace(/^гаранти[яюи]\s*/i,'')+'.']:[]),
-   'Подробности по выбранной модели, комплектации и доставке можно обсудить в чате Авито.',
-   'Напишите нам, чтобы подобрать подходящий вариант.'
+  const shortTime=match(/(?:за\s*)?\d+\s*[-–—]\s*\d+\s*дн(?:я|ей|ь)/i);
+  const discount=match(/скидк[аиуыек]*[^.!?\n]{0,50}?\d{1,2}\s*%/i);
+  const deadline=match(/только\s+до\s+конца\s+(?:недел|месяц)|только\s+сегодня/i);
+  const materials=match(/(?:утеплени[ея]|минват[аы]|пенополистирол|каркас|брус|фундамент|кровл[яи]|внутренняя\s+отделка)[^.!?]{0,45}/i);
+  const delivery=match(/(?:доставк[ауи]|монтаж|установк[ауи]|сборк[ауи])[^.!?]{0,80}/i);
+  const titleSuggestion=(category+(size?' '+size:'')+(/под ключ/i.test(title)?' под ключ':'')).slice(0,100);
+  const sourceName=(category+' / '+(size||'условия под запрос')).trim();
+  const strengths=[
+   ...(payment?[{title:'Оплата после установки',proof:'Продавец заявляет отсутствие предоплаты и расчёт после установки.',value:'Снижает риск в глазах покупателя и помогает начать диалог о заказе.'}]:[]),
+   ...(warranty?[{title:'Гарантийное обязательство',proof:'В тексте указано: «'+warranty+'».',value:'Повышает доверие, если объяснены объём гарантии и порядок обращения.'}]:[]),
+   ...(size?[{title:'Конкретная площадь',proof:'В описании фигурирует '+size+'.',value:'Такой параметр помогает покупателю сразу соотнести вариант со своим запросом.'}]:[])
   ];
-  // Keep seller copy free of instructions/placeholder text. Unverified terms stay in audit notes.
+  const issues=[];
+  const add=(priority,heading,quote,diagnosis,fix)=>issues.push({priority,heading,quote,diagnosis,fix});
+  if(discount)add('ВЫСОКИЙ','Неясная выгода от скидки','«'+discount.slice(0,95)+'»','Процент сам по себе не показывает экономию: не названы модель, базовая цена и стоимость по акции.','Указать одну реальную модель, две цены и срок действия предложения. Пока данные не подтверждены, не делать скидку главным аргументом.');
+  if(shortTime)add('ВЫСОКИЙ','Обещание скорости требует расшифровки','«'+shortTime+'»','Покупатель может принять короткий срок за изготовление объекта с нуля, хотя он может относиться к монтажу.','Разделить производство, доставку и установку. Написать, какой этап занимает '+shortTime+' — по подтверждённым условиям.');
+  if(deadline)add('СРЕДНИЙ','Акция быстро теряет актуальность','«'+deadline+'»','Относительный срок «до конца недели» становится неактуальным при длительном размещении объявления.','Заменить его точной датой, если акция реальна; иначе убрать искусственное ограничение.');
+  if(/скидк|акци|успей/i.test(raw.slice(0,240)))add('СРЕДНИЙ','Первый экран продаёт акцию, а не объект','«'+raw.slice(0,155)+(raw.length>155?'…':'')+'»','Покупатель ещё не понял, какой дом, баню или услугу ему предлагают, а уже читает рекламный призыв.','В первых двух строках показать продукт и 1–2 реальных характеристики, затем условия оплаты и гарантии. Акцию опустить ниже.');
+  const emojiCount=(raw.match(/[\u{1F300}-\u{1FAFF}]/gu)||[]).length;
+  if(emojiCount>=8)add('СРЕДНИЙ','Избыточная визуальная нагрузка','В описании обнаружено '+emojiCount+' эмодзи.','Обилие значков делает коммерческое предложение похожим на массовую рассылку и замедляет чтение характеристик.','Оставить 3–4 смысловых подзаголовка и короткие абзацы без декоративных эмодзи.');
+  if(size&&!title.includes(size))add('СРЕДНИЙ','Главный параметр не использован в заголовке','Текущий заголовок: «'+title+'».','Площадь есть в тексте, но не помогает выделить предложение сразу в выдаче.','Протестировать заголовок «'+titleSuggestion+'».');
+  if(!/₽|руб|цен[аыуе]|стоимост/i.test(raw))add('ВЫСОКИЙ','Не раскрыт ориентир стоимости','В доступном описании нет явной цены или состава стоимости.','Для дорогого заказа важно понимать, что включено в цену и какие услуги рассчитываются отдельно.','Если цена указана в отдельном поле Авито — пояснить комплектацию за эту сумму; если нет, добавить реальный ориентир без выдуманных цифр.');
+  if(!issues.length)add('СЛЕДУЮЩИЙ ШАГ','Нет подтверждённой текстовой ошибки по выбранным критериям','Описание содержит '+raw.length+' символов.','Не стоит искать недостатки искусственно, когда доступный текст не даёт оснований.','Для детального аудита проверить фотографии, цену и конкурентную выдачу; этого PDF не делает.');
+  const top=issues.sort((x,y)=>({'ВЫСОКИЙ':0,'СРЕДНИЙ':1,'СЛЕДУЮЩИЙ ШАГ':2}[x.priority]-{'ВЫСОКИЙ':0,'СРЕДНИЙ':1,'СЛЕДУЮЩИЙ ШАГ':2}[y.priority])).slice(0,5);
+  const benefits=strengths.map(s=>s.title+' — '+s.value);
+  const brief='Объявление содержит '+(strengths.length?'сильные аргументы ('+strengths.map(x=>x.title.toLowerCase()).join(', ')+'), но':'предложение, однако')+' их подача может быть яснее. Приоритет — показать покупателю предмет продажи и реальные условия заказа, а не начинать с акций. Ниже — конкретные фрагменты и решения.';
+  const readyCopy=[
+   titleSuggestion,
+   'Предлагаем '+category.toLowerCase()+(size?' площадью '+size:'')+'.',
+   ...(size?['Площадь — '+size+'.']:[]),
+   ...(materials?['В описании также указаны характеристики: '+materials.replace(/[,\s]+$/,'')+'.']:[]),
+   ...(payment?['Оплата после установки — по заявленным условиям продавца.']:[]),
+   ...(warranty?['Гарантия — '+warranty.toLowerCase().replace(/^гаранти[яюи]\s*/i,'')+'.']:[]),
+   ...(delivery?['Доставка и установка: '+delivery.replace(/[,\s]+$/,'')+'.']:[]),
+   'Подробности выбранной модели и стоимость уточняйте в чате Авито.',
+   'Напишите, какой вариант вас интересует, — обсудим комплектацию и условия заказа.'
+  ];
+  const proofNote='Данные взяты из текста объявления; обещания продавца не проверены документально. Цены, фотографии и статистика заявок требуют отдельного изучения.';
   const W=1240,H=1754,L=90,R=1150,INNER=1060,BOTTOM=1545;
   const P={navy:'#14283e',blue:'#1765a9',ink:'#25354a',muted:'#687a8f',line:'#e1e8ef',green:'#177b65',cream:'#f4f8fc',soft:'#ebf4f6'};
   const pages=[];let ctx,canvas,y,pageNo=0;
@@ -554,39 +565,52 @@ function exportCandidatePdf(candidate){
    for(const line of all){ctx.fillStyle=P.ink;ctx.font='27px Arial,sans-serif';ctx.fillText(line,L+25,y);y+=lineH}
    y=top+h+27;
   }
-  // Page one: compact executive summary and visible substance.
-  page('01   /   КОММЕРЧЕСКОЕ ЗАКЛЮЧЕНИЕ');
+  // Two deliberate pages with dynamic factual analysis, no artificial blank trailing page.
+  page('01   /   ВЫВОДЫ И ПРИОРИТЕТЫ');
   heading(title);
-  write('Объявление № '+candidate.itemId+' · '+new Date().toLocaleDateString('ru-RU'),{size:22,color:P.muted,gap:25});
-  callout('Что можно улучшить',brief);
-  label('СИЛЬНЫЕ СТОРОНЫ ПРЕДЛОЖЕНИЯ');
-  for(const advantage of (benefits.length?benefits:['Текст содержит информацию об объекте; конкретные условия сотрудничества требуют уточнения.']).slice(0,3)){
-   write('✓  '+advantage,{size:27,gap:13});
+  write('Объявление № '+candidate.itemId+' · '+new Date().toLocaleDateString('ru-RU'),{size:22,color:P.muted,gap:18});
+  callout('Ключевой вывод',brief);
+  label('СИЛЬНЫЕ СТОРОНЫ, КОТОРЫЕ УЖЕ ЕСТЬ');
+  if(strengths.length){
+    for(const f of strengths.slice(0,3)){
+      write('✓ '+f.title,{size:27,bold:true,color:P.navy,gap:5});
+      write(f.proof+' '+f.value,{size:24,gap:15});
+    }
+  }else write('В имеющемся тексте не найдено конкретных условий, которые можно подтвердить автоматически. Сильные стороны потребуют проверки товара и предложения.',{size:24,gap:17});
+  divider();label('ГЛАВНЫЕ УЛУЧШЕНИЯ');
+  for(const [i,item] of top.slice(0,3).entries()){
+    write((i+1)+'. '+item.heading+'  ·  '+item.priority,{size:26,bold:true,color:P.navy,gap:8});
+    write('Факт: '+item.quote,{size:23,gap:6});
+    write('Что изменить: '+item.fix,{size:24,color:P.green,gap:14});
   }
-  divider();label('ЧТО Я РЕКОМЕНДУЮ ИСПРАВИТЬ В ПЕРВУЮ ОЧЕРЕДЬ');
-  for(const [i,p] of pitfalls.slice(0,3).entries()){
-   write((i+1)+'. '+p.name,{size:29,bold:true,color:P.navy,gap:7});
-   write(p.fact,{size:25,gap:7});
-   write('Решение: '+p.fix,{size:25,color:P.green,gap:19});
+  if(y>1530)throw Error('Слишком длинная первая страница, нужно сократить текст');
+  page('02   /   РЕШЕНИЕ ДЛЯ ПРОДАВЦА');
+  heading('Что предлагаю сделать');
+  label('ДОПОЛНИТЕЛЬНЫЕ ЗАМЕЧАНИЯ');
+  const extras=top.slice(3,5);
+  if(extras.length){
+   for(const item of extras){
+    write('• '+item.heading,{size:26,bold:true,gap:6});
+    write(item.diagnosis,{size:24,gap:8});
+    write('Решение: '+item.fix,{size:24,color:P.green,gap:13});
+   }
+  }else{
+   write('Проверить характеристики, обложку и цену по открытой карточке: по одному тексту нельзя оценить все элементы объявления.',{size:24,gap:15});
   }
-  // Page two: action plan and actual ready-to-use seller copy; never print huge filler.
-  page('02   /   ГОТОВОЕ РЕШЕНИЕ');
-  heading('Новый вариант объявления');
-  label('ЗАГОЛОВОК ДЛЯ ТЕСТИРОВАНИЯ');
-  write(improvedTitle,{size:33,bold:true,color:P.blue,gap:25});
-  divider();label('ПРОДАЮЩЕЕ ОПИСАНИЕ  /  ГОТОВЫЙ ЧЕРНОВИК');
-  for(const part of copy)write(part,{size:27,gap:16});
-  divider();
-  label('КОНКРЕТНЫЙ ПЛАН ПРАВОК');
+  divider();label('НОВЫЙ ЗАГОЛОВОК ДЛЯ ТЕСТА');
+  write(titleSuggestion,{size:32,bold:true,color:P.blue,gap:19});
+  label('ВАРИАНТ ОПИСАНИЯ ДЛЯ ОБЪЯВЛЕНИЯ');
+  for(const [i,line] of readyCopy.entries()){
+   write(line,{size:i===0?26:24,bold:i===0,color:i===0?P.navy:P.ink,gap:10});
+  }
+  divider();label('ПЛАН НА БЛИЖАЙШИЙ ТЕСТ');
   for(const line of [
-   '01  Поставить характеристики объекта в начало и убрать дублирующие рекламные призывы.',
-   '02  Сохранить сильные аргументы об оплате и гарантии, уточнив условия их действия.',
-   '03  Отдельно пояснить этапы работ и условия скидки, если они заявлены.',
-   '04  Проверить обложку, остальные фотографии и цену в живой карточке перед запуском теста.'
-  ])write(line,{size:25,gap:17});
-  write('Этот отчёт основан на открытом тексте. Оценка просмотров, позиции в поиске и прогноз заявок без статистики невозможны.',{size:21,color:P.muted,gap:7});
-  // If any page became too dense, fail rather than silently clip.
-  if(y>BOTTOM)throw Error('Содержимое отчёта превышает страницу. Нужна корректировка вёрстки.');
+    '1. Переставить характеристики и аргументы доверия в начало объявления.',
+    '2. Уточнить условия сроков, скидки и гарантии, чтобы не было двусмысленности.',
+    '3. Проверить фотографии и реальную цену, затем сравнить реакцию на обновлённый текст.'
+  ])write(line,{size:22,gap:10});
+  write(proofNote,{size:19,color:P.muted,gap:6});
+  if(y>BOTTOM)throw Error('Слишком длинная вторая страница: содержимое не помещается');
   const encoder=new TextEncoder(),chunks=[];let cursor=0;
   function put(data){
    const bytes=typeof data==='string'?encoder.encode(data):data;
@@ -619,8 +643,8 @@ function exportCandidatePdf(candidate){
   if(window.currentAuditPdfUrl)URL.revokeObjectURL(window.currentAuditPdfUrl);
   window.currentAuditPdfUrl=URL.createObjectURL(blob);
   link.href=window.currentAuditPdfUrl;
-  link.download='Avito_Client_Audit_v3_'+String(candidate.itemId||'lead').replace(/[^0-9a-z_-]/gi,'')+'.pdf';
-  document.getElementById('pdfDownloadHint').textContent='Клиентский аудит V3. Размер: '+Math.ceil(blob.size/1024)+' КБ. Нажми «Скачать PDF». Если загрузка не начнётся, открой этот сайт в обычном Google Chrome.';
+  link.download='Avito_Client_Audit_v4_'+String(candidate.itemId||'lead').replace(/[^0-9a-z_-]/gi,'')+'.pdf';
+  document.getElementById('pdfDownloadHint').textContent='Клиентский аудит V4. Размер: '+Math.ceil(blob.size/1024)+' КБ. Нажми «Скачать PDF». Если загрузка не начнётся, открой этот сайт в обычном Google Chrome.';
   document.getElementById('pdfDownloadDialog').showModal();
   const status=$('mailImportStatus');
   if(status)status.textContent='PDF подготовлен. Нажми «Скачать PDF» в появившемся окне.';
