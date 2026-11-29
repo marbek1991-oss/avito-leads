@@ -549,7 +549,7 @@ function exportCandidatePdf(candidate){
   }
   function write(text,{size=26,bold=false,color=P.ink,gap=14,x=L,max=INNER}={}){
    const lines=rows(text,size,max,bold),lineH=Math.round(size*1.38);
-   for(const line of lines){ctx.font=(bold?'bold ':'')+size+'px Arial,sans-serif';ctx.fillStyle=color;ctx.fillText(line,x,y);y+=lineH}
+   for(const line of lines){if(y+lineH>BOTTOM)page('ПРОДОЛЖЕНИЕ РАЗБОРА');ctx.font=(bold?'bold ':'')+size+'px Arial,sans-serif';ctx.fillStyle=color;ctx.fillText(line,x,y);y+=lineH}
    y+=gap;
   }
   function label(text){write(text.toUpperCase(),{size:20,bold:true,color:P.blue,gap:9})}
@@ -583,7 +583,7 @@ function exportCandidatePdf(candidate){
     write('Факт: '+item.quote,{size:23,gap:6});
     write('Что изменить: '+item.fix,{size:24,color:P.green,gap:14});
   }
-  if(y>1530)throw Error('Слишком длинная первая страница, нужно сократить текст');
+  // Long fact sections flow to an additional page without cutting text.
   page('02   /   РЕШЕНИЕ ДЛЯ ПРОДАВЦА');
   heading('Что предлагаю сделать');
   label('ДОПОЛНИТЕЛЬНЫЕ ЗАМЕЧАНИЯ');
@@ -610,7 +610,7 @@ function exportCandidatePdf(candidate){
     '3. Проверить фотографии и реальную цену, затем сравнить реакцию на обновлённый текст.'
   ])write(line,{size:22,gap:10});
   write(proofNote,{size:19,color:P.muted,gap:6});
-  if(y>BOTTOM)throw Error('Слишком длинная вторая страница: содержимое не помещается');
+  // Avoid blank or clipped pages; page overflow is handled by write().
   const encoder=new TextEncoder(),chunks=[];let cursor=0;
   function put(data){
    const bytes=typeof data==='string'?encoder.encode(data):data;
