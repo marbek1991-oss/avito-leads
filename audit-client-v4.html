@@ -249,7 +249,7 @@ async function syncMailCandidates(){
   status.textContent='Синхронизация: '+date+' · Объявлений: '+feed.items.length+' · Зашифрованных ссылок: '+encryptedCount+' · Доступных в этом браузере: '+available+'.'+(encryptedCount&&available===0?' Нажми «Восстановить ссылки» над списком объявлений.':'');
  }catch(e){status.textContent='Не удалось синхронизировать: '+e.message}
 }
-$('syncMailCandidates').onclick=syncMailCandidates;
+$('syncMailCandidates').onclick=async()=>{await syncMailCandidates();await syncPublicCandidates();};
 
 
 function analyzeMailCandidate(x){
