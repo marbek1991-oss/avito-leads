@@ -1,259 +1,7 @@
 {
   "format": "avito-mail-candidates-v1",
-  "created_at": "2026-12-17T18:38:51.094241+00:00",
+  "created_at": "2026-12-18T18:23:42.028364+00:00",
   "items": [
-    {
-      "itemId": "8506516459",
-      "name": "Изготовление и монтаж металлоконструкций",
-      "city": "Не определён",
-      "niche": "Другое",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "D6vaXpQL+4WYdpMpJDYdt6c23Ri8q21ZZvDLrAw2nXo/E+dKXCvUAHNmlvXMzvNtwKPG7UXAEcuIpnuWWp9vd4ZTWHbC8si+PfNyV9uQTf/EFaPVOlSahcL7WnB1//SOvmwF1y6PzuF2I7j4UionQgPCeSFILMOJOWXVwIjkshiyH6C467Tfjr4TiLWtf4J5pfADLXLrgy3KmOOTaO4g2nkXC0IblCgCBG36FKhlDKUX4AwO84eKnr+kF1l+uioECNT8OIR0UypVmMWkC4Ci7CqVnwtsgD3NVrJJOAIeIw=="
-    },
-    {
-      "itemId": "8519104103",
-      "name": "Монтаж, вкручивание винтовых свай и шурупов",
-      "city": "Не определён",
-      "niche": "Другое",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "PScdG23jAlqo1i+B2MH0IuG0/PeDuIaOfWp6P927GhWhmWbuybrPgncH4Uh/4s8Fvjzkytmo3Tz1jpwbT+pLCZ74Rd5wjneYNi9uiQvBG5gF7dU6EP4798V6s+j0Fc4X9rstHu1VAL2XwNbYbQEIVMwtzzvh9gOrap+VnB0paDNK0svpm+2XHx6k8n5gscXhLdda4ValOwkES0zxXfNVXvLo2+kAR9W+e+O66zOKvGM0OqeghoX4T7Te5Dr/QKZ5R6C9ORlvd/i8kURaJ+8//GPLz8+QlcKqnbhyPpLjnw=="
-    },
-    {
-      "itemId": "8537138686",
-      "name": "Кладка стен,перегородок Кирпич,газоблок",
-      "city": "Не определён",
-      "niche": "Стройматериалы",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "NtzTy61iuGFJCQqRpMsmrEMDxbyOv2YVhphdziX87KKOVBL/2f6Qdpn9GEO5kXppXtCZ5Kw0qX6L7CzTaqykOQwkpW7T6djVeu/92DTDbIOaLI5jdN4dpaDkCKazua4ibb8ZaHv00dfQj65371U81rVP3GjZ677DoxT/8MfzlvbwFCYF7+RSOdksM83kfuI2WDfAQNcVb+O1G5q4QqmuEywJdTAxYoAxcrOboDhask5pfD5/1JjDulOboGf9Oy1empk+GPR5Px/LgMc6mEyXz0P0rmkHd0i+Y8EYCPOWYg=="
-    },
-    {
-      "itemId": "8540821443",
-      "name": "Зимний барнхаус 72 м2 под ключ",
-      "city": "Не определён",
-      "niche": "Другое",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "7QI6IRPXqOYDQKhRRZCthzuykzJ8r6OphvUw/ByEMUiYUZa0SGA6OWODSheDaoOWyHtbudAbxWYfoo53vbra9LV9h993hDGJo/17MVQGwAcor1ETlL2SOimBBZeMDEks4vs0qacbJY7Jk2hhW25xYzVU67jVGEnG7HpjwDK14Wb+YdbRzhjx904RfCXHeTHgGOKbLJsBNbSiCvGOeZfs8Zhln32GIOsCnLb2oIkRUkjLeQyOLJoZ9gbWGh8clAos1yvnemQbgauh8dtCZsVyXccmJcQtE/e4IGCPCYaeZg=="
-    },
-    {
-      "itemId": "8506758598",
-      "name": "Баня-бочка 6 м",
-      "city": "Не определён",
-      "niche": "Строительство бань",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "ikbEX+j3PsBHjLZdmrnrqKaQTWQ9vhEBTatkafqZB99HR8pNuNNLvP0oFshQBX1CWvo9IRXV2upMsLJaXEW7m1bxwUW0XRehIBLW8BjXn66XLIgnWskDgVQnAbTmMImvnBVla1XY5I6MG5cS/IcU1wW4l0v8CPNlsB4DU9fr4VPBxF18RMaMS/9jO7fxTUoiF1rLTynSsW06tWPbJ2413LJpPU/bEY9JqUGdusYklY11n5vZVv6jSlvLMtMrC3zNj4hPKwD23Y5/aqxtGbiDK5bp7AgC9Lh+QtvijCtzVA=="
-    },
-    {
-      "itemId": "8673234808",
-      "name": "Модульный дом 48 м2 с закрытой террасой до -40С",
-      "city": "Не определён",
-      "niche": "Модульные дома",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "BuwO525f/wrP7F8wpisjD8gY8PhTxBbSkMCpFul82UraIVUrfW7Fp0P/+DNKxl1dYjVZgOFpMuSBFR15BvOJlAdd9K4Yfsq4iacO0ko/fye+UBzCryKaA1/aKv/ugA7ZAIQI6RLHz+/Ax7rZ0fi8Mv+okvv16wuz2V9zfG3YkeQRJvj3yghDs+aVEw/16oapb6GdvIZfGyMbG9I/d8Nz5Tf9Vd15QIZu3hYoob5PuYgMFB+qZLavuimmPtIdNRbH1pI3tB3XzW5fbDnT5asNR/SHvuHQ3FsJQt/pA8gS1A=="
-    },
-    {
-      "itemId": "8478739341",
-      "name": "Модульная баня «Барн-Хаус» 6х2,5 м",
-      "city": "Не определён",
-      "niche": "Модульные дома",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "sflAnccONYEdGyW0M7hZbtbAuLxm76z52TPVuCgg9LFNlnKBmcFSEkaXgmvZ5x4Q/nw1SvCzYcQmJ4U9U2U0aT/yTJGe5vS1fvyoXaq88OFCS/dcJXf5J1X2mbR+kF25kP7UyLKZhc40H6/oOgpsdO8JCjpTGarcnwm3JqGWbruaSL42+W/1hAZSAz7Kj+udLlx/JS+NSUHTZBKn+bIDWV4F0/fj4W+NWSBA+2n+v8rgZo8UVPgA9tdiMJOEfx5ghCp2jqqnNQhSq//HXn59qbS1Xe9gcXXsVeCasAz/FQ=="
-    },
-    {
-      "itemId": "8428462230",
-      "name": "Баня Квадро с комнатой отдыха метра",
-      "city": "Не определён",
-      "niche": "Строительство бань",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "HRxNGU2oUYJg7Ky05lIUCfPv1XQrlvdxLoieABTXq8ykIm8yFfBrrfsivd6ief2ZR2/eNphcDhnTKZM2dN6sB+/UESKyiwPRUBtDDQX8p9tC/ggeTrli0Bn3ksC75dJnMGVtKg2rv3pNDLWaiO+d6HubCMdDcfxTPLFxmRfUOLCgBEzhr65rPfbqVZSB8U5M3wqzDP9hmkXBcvTOHKVZ+KDqS4Gq2JetWDvGh2kG70veyg/uE0U309hF/77ITgsitebbQxMKV4Sqjtkm+QT3N0aXMKUyxGscumVJAF5HwA=="
-    },
-    {
-      "itemId": "8504066079",
-      "name": "Бытовка металлическая бу",
-      "city": "Не определён",
-      "niche": "Бытовки / вагончики",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "58ypWx/KniZgt3kzVbPkDCCJuq4gqnKSj3njskT1ugjgfJjBV4gJY4FqF0sO0J+8g5qmNJNUSZjnVqRMt6jujG1FjeW9Hk7cTSrjEqXaKPNTTYIGkLG4fjcsntMLBxI2EzqY8NKav1BSc3GIkqSHwANOuYT0HvoVMvSUMtRYHkhw/7aMzJ5aX80CH7pxug4q0YClYygCLjuItCu3mddgCawH+fuA8Kv6p5Qr4i4A3R8imBF5jvq6t3eqUUogMGTmtGGyNglGJOF6DdnrQH0omKj7paPKpMZXDFhmQ519QA=="
-    },
-    {
-      "itemId": "8444165573",
-      "name": "Бытовка, прорабская, вагончик в аренду",
-      "city": "Не определён",
-      "niche": "Бытовки / вагончики",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "D42+a2GQUw5LixkSO/9lx1G+tqgPeQ03zzV5beD2E/UCfv0kvwG4kzT9/tvPcHDeFZfURHJJdQvYWsv/kyGpwtd74+ALX61KnNaQ+WvtMu4HM7vsnn3F9rjykYMAaMANaKlsyx9O0HB+ORzalwu2ZPhfVcZ2vxiomNQdZsEeAGAvSIsetp9yJvWQj7xpohuQ7o94u9T1NR8oi6sqZNAwVkxOTOc5sgcz+ozModrTF/eZqURTfpMrfVoe7eSOZVy6Ult+/AWdLMYkanFE6YXQG5ue0veiw4wEDHMm8fVBLQ=="
-    },
-    {
-      "itemId": "8478228607",
-      "name": "Бытовка дачная apeндa / вагончик за сутки",
-      "city": "Не определён",
-      "niche": "Бытовки / вагончики",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "PywJ6UV/vm0vBW59eTsG7lcamMiPir+Ok/oWZXDgGai/6LtWsU2fHbRvC9UM2XCefRb2XKmo74iT/9XLj8qt5jsMrCjuDuN2G5C4PSMpO1GUqVo2MZ+4QmobLf8fV8Atiqh0psShxZ0asJNdvJgAhDZ26j3i5490yoDPahcapsuuBURavyM6SBffN6MHbw1A9b/EXdYRhsLFqLa9s3zerZpGGWTC7t3c8hNzG/OV/rsEsiRQkfZOyIfdi/dCCUzTyhmZJTGcp8e21qnQm6Jnfb5/laDDridf9G+ZY48Fng=="
-    },
-    {
-      "itemId": "8468015351",
-      "name": "Забор под ключ, монтаж заборов, установка ворот",
-      "city": "Не определён",
-      "niche": "Заборы / ворота",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "DzoTBxKm3ZUyRtkpBwQHkx4aXExH5Og8PTWjws3tqiHTASlTmV2sPD1w8BbybR3fbZ+3bV1++Ln5OTM5+I4ngicg+OKMCFbT9Uw9Z6XLRnEiYOL1pvGsn7U2CaGQ+k+J25ENml0mDmpNkxdAyOTuZdZWEZ/5fHWbv3EsgarYgOa/YH8V2Kc30KioDXIGjj4Nc09uVoBWFJK1kI+Jbc2h7smKVa0nTqBOJbXYzQUM8G0puQr77gQN/nzxGKRAliynWHbUPs0wsJnlqOqshjKw9gfTacXpFJzQwwFaYLdQTA=="
-    },
-    {
-      "itemId": "8468152022",
-      "name": "Забор под ключ, монтаж заборов, установка ворот",
-      "city": "Не определён",
-      "niche": "Заборы / ворота",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "ap7IOFPthh+IPW+AdDuHTR7td5Ob3Zg5ER218WregWx2OwA2eYC6P0uHeC0QpECPNI5lPPxz/HyOF8UJdQ/3rGVwKbkChnXhR0zxQDUEpIYklwM0O0/A4QTdFlnA1kv/3Z5Y6DKUx2wPFKLE4zWSzMUw1BH8qy/yOZ0s3oeUcjzOkDCXRfcsKszQIhQDzFkZDAtM71FzE/R0NhIuuRRm3FI24IMsf65z0NE6Bbga24eMNqiSgAUFYCW0d72qqRH5PekuHckdafT37PIuKV5LfO377dnwhYHbY8cp8T8Olg=="
-    },
-    {
-      "itemId": "8533562551",
-      "name": "Забор под ключ, монтаж заборов, установка ворот",
-      "city": "Не определён",
-      "niche": "Заборы / ворота",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "EAop4KLwDotX2SWL1OWX5cgrG7SwAfQ1NkwlFs2tzLobqr+ArYtNUGJwt9HSbYvKRW2yVVkvZDrk7qG5MXPYEVHnPz60UdCwyGrjN26DuJfVYfF4QQJLXkTqjIR+XzX1U9P+/VlsRQ6gXX0v+4v17oQEXE7PNGsJ1vjZkQ7keYu3dSDVUyO2GAnbpLbnxpPfxM8heD1QfEeNcNNGp8Ak04b58e9lOoK4mWzVCyPBicjP1qDP3pq26l3TVlrzgAQ4tyU5k9hmzh/EQbTlIlSquE6AaPzoIekdKY+lC7Lhcg=="
-    },
-    {
-      "itemId": "8653605423",
-      "name": "Строительство любой сложности",
-      "city": "Не определён",
-      "niche": "Строительные услуги",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "E5bP8SHkDQ9rdWNRwxLoJJ5k97BW9Oh3NC49bZaThnFOtq7YR1LT9ICu54DEqS4YwW5hxJMIMubYrUZCOES0NO6t2aHcrxjs8mw2r6HnbQFGUNidVq9AMFq5zlZ6o1q7C4Ssdhn1+NFAPM+c6nHydfkpPnf8nMhO0UH8SThW4+NoyhQsmHqW5xzUHCs0fpXMZnRitXOrDuYsUBnKEbbjUhZiOausQ/oBlQE+whU+uO6duH11tTatkJBwhG6D7fRWfQBuqojXL5b9++UUJXyfRLRGhNfxkleztDVXDOnJvA=="
-    },
-    {
-      "itemId": "8673322333",
-      "name": "Строительство крыш под ключ",
-      "city": "Не определён",
-      "niche": "Строительные услуги",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "Zpj23XubVZMur92IBX/8sMw1FUyQHoB1FVg+VmneriKZGP+I0mnyj1NIKKIfYSnxOtR8neB4Q12vfYiRlzSlYcjyfGYUHwBCBtR89Ylxf7ihSlZWLpwcg70UXcNhMweLv5vBEDGaRjoO5VyQ9nB+KmF+ZnqPnAFlW/se1vNtNf+arRmx6qyl2B2xCdLYZt7hgSuaUAvZ+6HWwmPkzgS9psaprr63UazCsH020hGBb0H6EKzG8oRfTyogIpFSTEa9XMUrEwOPCOM+KM7YAI0jveDB1R0aCy6V413/GCPP4A=="
-    },
-    {
-      "itemId": "8506038579",
-      "name": "Строительная бригада Строительство домов под ключ",
-      "city": "Не определён",
-      "niche": "Строительные услуги",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "o8Q4vzlzctF+cXQOuNzAOoMdmMfMLZi8OLe602bVtmnikB0gbYt1wnms0QZWHjwh4hMzQ1YO/HiJrcLnEcQ2SzW0zGH1sz/+M26GeFl25baEHcvoU4pkodTFqmTsuDyrWbQ3wvp27+w6C01y7Ku2nzkwkmgC2ETgL06rc+pBdRtu3LYvqQqhL8hNV9BlpYyn0FieTGb4AZ/0JapbI0/cRj/eTrPryB7Anj2RLSiHa09bm2r4Abfd3AIHqNl8Bh647s8nsTYF+TukeApW9oOUGuYt6zYIq3DsDn4G6lpFtQ=="
-    },
-    {
-      "itemId": "8559173380",
-      "name": "Бытовка дачная apeндa / вагончик",
-      "city": "Не определён",
-      "niche": "Бытовки / вагончики",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "89KUztESWu1bpW24yVjRri6UEl/SF/eQ/ZuJPNlUIBLJExpzmRm4RJ46N/wPncY/bRfej9mRwE4bkYE1kw9DCnxmWCiuKPNKpGn4w+Fz5DOM0pDL23Ecc3W453viB0A0W8B8ywSMkNtDBo7BrTj+i2695zFI0JoFRm8boc+CtrfFXtLkgJzq1i9C8S38WCGaxM642KGe/FHT65fMZr8VP9snDuP3JLKUpEzspAjGcYn8/YmDtrLJjrgO0zLwPPtVyk3mCnYo5zmzz/G1tMrynkkHoWuaZxD3YTb6+dZaoQ=="
-    },
-    {
-      "itemId": "8506275827",
-      "name": "Каркасный дом 30м2 под ключ / Модульный дом",
-      "city": "Не определён",
-      "niche": "Модульные дома",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "9AJP8GublVZQhvqumQFby9UWKk+isLU7ZLeHaTyBnCBJjRGqy7QY5cZYiTW5B9tqhz9GVs2YD0osL5NmJOADc6sBtBmxuMgeSwgbmht1cbOg+WKrlabBfnRBMGMyPPJrN3X7bejYyyR4C2YN0XOLuP886drKTi7J7HjH1wxPxZ9qpvz9qUqrWWzvgaSj87h22/3Az39ABmWX6eD9rv0Q5jFuNTwHzb0PdLZzzWwdh22lQP0RoOf1J8DsuSwiUhuIvzVEpLIEF9+pT/s4jAp+1jK8dm9Otwl1ymmSV1Qxog=="
-    },
-    {
-      "itemId": "8533727389",
-      "name": "Баня Сундук 6*2 м",
-      "city": "Не определён",
-      "niche": "Строительство бань",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "Roo4z+6/GdB4jYsahyuk0bugqfkgtiXmp3jXDIFa5bb2FXK5kjJGe4zQAyx8LwIOoBkiA/WCc2AmWvA76b0GmZYqdYxPNzol09/0mTpByv+eIVsSuZeY+8OFqbJqHGDI4Co40c9rLe2+j6VuFS3LdgPqG88A43DKwRvUYOVs1pkOZ1cWNTZt0UCEmQ5qiW+tjE8AjmwTO9mJl8FGrT34ccdZEJd2sqU3DsCZpR+wG/hrufSYqBXywxGlqODArj8hndvI/fT9ler5afcQ7GPgw7yxDvJcPFZbOGVwLkXLOA=="
-    },
-    {
-      "itemId": "8610346027",
-      "name": "Мобильная баня на колесах прицепе",
-      "city": "Не определён",
-      "niche": "Строительство бань",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "VlrQ0gWlbUw3RbTfdiQ0AUgAPI7+Q2agjkS1nThPGNCJeYB0jWdCGih6uaFSKnOcEIhWYccIt9HIO/lSb1RnE7hsWiE8CS1a4YrBUZRvfMBxRVUtMAsWL15LO6GFF9cbF7R8VImsNgFc/Qv3agV670z6pROhwD11UrCjl9GyYVqjAPCVYzZg8zVCognYoCrRNvNxtln8sqpTDIQXQbpTodbX8mOI/R6wQx2XIQkfObEagwwoTryAk7ije/esRPjEGtz3IklnxrgLBmt8h0WtVKvlfbNzedfCnHBfzFCNTg=="
-    },
-    {
-      "itemId": "8486800838",
-      "name": "Баня бочка / баня под ключ",
-      "city": "Не определён",
-      "niche": "Строительство бань",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "BWWFdzIEITdUbpCVOSfHSfQSasINO8gqUbjHHezdh47Ysef7QVo0sbsH6BBxjYZtN4VwOkmmrlCqFK74Ga0HHZhoxIiKgjiLkxFlifBWKAhVZZvloQ0CB7GsHrRamRyar3Ih2QTQCj82IY972Dd6oN38qhc/pRjPZiK+42ZAHK0df/eZvoCHfdEfbW+ZO/Ttv0LCzU5ntdCVV6gJFJEo13KDr2jHTLXppJKVQDJEua7QufCQYLhpDerDCEkXvUuWod1+gcK4YE7qmoFJnsi8HlZsKU3a6aiVV4mfO45P2w=="
-    },
-    {
-      "itemId": "8466426143",
-      "name": "Баня под ключ, готовые бани от производителя",
-      "city": "Не определён",
-      "niche": "Строительство бань",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "/JgwjKfui5ZNGqYt9vWQvTpga62cgWtdYDxPuiCWoNZ8OZD4Uei7n87bXmBGZrqUDsrSlTWMZ2KtOouW53sO195Tl+Y/v3YGMp9VrAqpkHlAWDXrnjBCOV3PzOFcA3u7qquT5OaVb9aUCIJNGU6D47NRuHsEiTiSD2r49+lYA7fdOKgR7Y8R2j8Pu5Xd64aWxBNuc6VUeLMw4Ozwqnm8RukuM3bJe7WrrA7FSQSxCnEIxkMbQ8kvf5ibN/OtQ30RtLeRwCHww2vWTGI5saPnHUXZjTWjv5EI85/Tqofeug=="
-    },
-    {
-      "itemId": "8579145827",
-      "name": "Бытовки с выгодными условиями",
-      "city": "Не определён",
-      "niche": "Бытовки / вагончики",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "Zi9O+ftgUot1+TnVfFg351aLpY9mN3bFDcAyB3ggog4sFl/Q1qUw7Fnr0KIimxJPWJ6lg7U3c7LQMSvcW83xGJQR0KMNzp0UwtoCfXqpcniyCQOEzt8ZyuGrec0TeI3/s6woEYPdsJa845DROa5AXKeD5mfTXbsNUAyuArAbx1ApCuq5vm097QGAIPvSXGD3o7PrV6O+i90++8Oi0UvzhUzwZ2DGuK3GjvqslpE3J0LEC3XSYuu+la5M9/mIx6EkNFHAMtMvVfsYEUM+K3i8PbGyEX0Ht6TMB6I8kmkVAA=="
-    },
-    {
-      "itemId": "8468294552",
-      "name": "Пост охраны кпп бытовка",
-      "city": "Не определён",
-      "niche": "Бытовки / вагончики",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "SFIG50602jiOebel5VAQiaCQAvagOp9HLI67n9pG9eaZqcQNW+sFHK48DwIxODXhPd02592e85DBNnB/ssyfTCJPdpVnJvpxdcOTP+m5sk6tcQXfaIkJ4DPZ++HXAau7/ARWf1ft5ZrcOjr278MZ+EIARNIhL7PkyNQpf3o+YJ0acDqs2z8xx4S4TG8+HAEhXR7pEPGltLe1Nd01EUJHjrbEqFsSrCt2XlE4U5eyKhIDxxVIs8xMASu4QtGMd/A45XNNZyOOZaqema6co1QK7JXPe5R7Oup9E0U4rcCfzQ=="
-    },
-    {
-      "itemId": "8515868255",
-      "name": "Установка секционного забора из 3D-сетки",
-      "city": "Не определён",
-      "niche": "Заборы / ворота",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "SwKY4ASnlSj9Xmv5Rt04yRsBS6DsIyqE9UxgBHB273He0CSMC+s0R4bFNda8zEx+LyhorLTvrqThHESUNrcyK2d7rYprdZTh/lQ5NlcA4fSndP9uwvhNAa6nfJrsbKI/3fOTVO6bgNE6//TZYjq6XmSwWIrfhTKYBcxmeF49dQKh/WbwI519+dXQkOItesqOSy8kVawE6nWhxFn0OvtnQ8cpDdwtrliNXz9eTqp/wl0yRcNx3Pl6CBOUhiWjeURtneBYL57/yc18lDUcrjClRQKU7h9bqbB94BB+woBVjA=="
-    },
-    {
-      "itemId": "8533423302",
-      "name": "Установка забора из металлического штакетника",
-      "city": "Не определён",
-      "niche": "Заборы / ворота",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "VTg4txwlAS1+PXHVM91wMv6mXm3KIkttS+i8uCVTc4NIX638ZZXh3zpIDgDW8wuS5u5eW9wtDximveHqBmLGdbLn/gFNfX6CxQkQK3B+g+zyqMbfP4BUNlOuato/NoFrixM8ZvOBCsAyU6gyzpjLme9erMUfJcn10tB1W+V1LWdYa4e0rmpNL6zU1VsZeMPWvIWQcMSVBZkW5boZJQ3/kbX+vsHeHg90xohkWEn80Hte8SLbvnr7VRZYrzmeJHjWAb4qi3m3vJcLRG8Y6q85jJPwjgVIIHwV6iI29S/W2g=="
-    },
-    {
-      "itemId": "8443864435",
-      "name": "Забор из 3D-сетки с калиткой и воротами",
-      "city": "Не определён",
-      "niche": "Заборы / ворота",
-      "source": "Письмо Авито — сохранённый поиск",
-      "verification": "Не проверено",
-      "linkCipher": "U1h3dxfrN+GBR4LDKXLeZLohmXcfioSNQgKy9vfVzls/yl690JEx0QKc+lnIyuBIiVdqH+bP1jcZd8t5J0nLVtnbziF/f+DuqQssCHJwR/IHQh90eQwOmWruOIYIRDOiFoya+Do2rUgkW83Bu7KNKklkIUKE5/u6Kol3+jcJgj6IBKUkM+RsRDBQqn59YLSPE2Q7fdP5JpNswJwplzRFmyzplF8PQRbpn2vbwKuxXGLkHdbw/6kn+ozfvwEtGvJkY5QVnk2YAYT66/jDq3ItPhKd4mtMcExQYRGIqclaDw=="
-    },
     {
       "itemId": "8494220232",
       "name": "Пирс, причал под ключ на винтовых сваях",
@@ -261,7 +9,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "2jeH5xXs488EeX6e+kpxBoL4HbPSOlEkY52dQqWOhr8UGSxGmP68HyISrwSWWR3HhfUrinx+GQ5tGO01mddx9b2B+/Dq8oTWe1u5pFMJGwZ0u8GKS2Y3B5xKatQ3U0EmeMLuw23Kw+32VHq8fEEVxpuPuhTGrstPwIKtlxO+K3KfUH5fOzIP8box6Jw43R/xvZ+deOqV4M8dq+M28qBMUAF/iWfmurvhJ3fW3E3e1t3gCp6C50/tatJZbc3hVfZ9u+5JJprzIEtWTznR0co0cS/eAP++wF2LJVNglG/VTg=="
+      "linkCipher": "6cgf3idYY9qQ2jO16/WegjHVcINJMe9r39yJJh51spPWXW5RF9CemE0CQqhkbfr9ZiXpFqsTJ6P/FHtxui2uZRQmonqQOksZvf+QSRg6MixDiwqycU4gVpiYPRxmLxmywNZ8N2BHb9mdQtQr8HCsiAc0SV9ycQw+V/0eis+2ZmyKggAPk/ezc6FquuuzfzN+HX6Se3t9S49TODgV0nhWbWN/TIwNNovCRS5tyXfoASgCRygkE9P+U9R8U7GvLVqB4+ra7gZWaGdphnvYserwTkzshYcNsEOymYH+N5GOzA=="
     },
     {
       "itemId": "8537506544",
@@ -270,7 +18,7 @@
       "niche": "Строительные услуги",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "HYu3Ck8j5iRj0hZE4L0NNXTP0VxOG9lXNxQ/zsVOB5H9707C5V3bx4LCHtpH2mW1+wx0dwGgRo4Y6YueXm9uzovmyuhji+Ow0JDCfwLWFAiv1tsE00yqbaLYzuRlu5uVp0rfvwneDRuOhNwyj6UwnPIl1btJ5DbdgyhI/MQuEW3+HJf7U0b/4XwHRyyX90L9Fa8bkFtetqvcBLsUrxg5ewsTmnIGM8NCj75qOHmwalXZzFesW684J7sC218jD6TBrY28SKas+i7q20CRsQWtC/Riet/M/J+5UdIsLX2+RA=="
+      "linkCipher": "HIfZZTzrhYJcwb9oO6ZEfohUf+6qV9Uv4R1bKE6sAUugFtd3UcN4UNPEPKi7p/OfCkqi9xYx5Q3/x9Piu8z2gA0WbwJ2dzU1hvCZj4e8tqTErPzlBkvQe/tKzGbmLEgyqqDNfGPGx0YhgQ1cloQA400uNRF92GflDY4jHslch+siYFa4Tal4exu81jaIWl2W7jTpYca7U70SYS6WgP0/Hp04GdoCpeB6wcsVznzFDJ2lSon9JMkfdXNH29JQrBg15Wqc6lTOztQPE25bkoaFrZuqPJy+VTKidDe3gHIqRA=="
     },
     {
       "itemId": "8424246494",
@@ -279,7 +27,7 @@
       "niche": "Строительные услуги",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "kVi3QHjdg6p5W73Jmw3QWqFSpfyZoUMxP2o9lafEvhF50IVNtSR+qQXiD+enEaSVraLN3LmedcqyGlpknPI4xh9g5SFH8+OnaKZYCCCiapEgj5svVbthfO7D8LxB6Tj3ap8cZxwIfYKJ2wUcz2hLL5O3iK3L9ZkFhruPh7qUixhPN+y3BCT2kEXbtR/vMX+6C9VGue0n6PhMBXnaecYgHROjr6eqhPHO3DLadc902LQ3GzWFz5AVOUVEMw7u0JKmcrrKnLJN1dARoErI4QR84c8FqGLsbkC4oUrbPg9DWg=="
+      "linkCipher": "qkuCFEcQeqgwXl3UMwFdV7Z+Vjcn/wwgyx6yIWnc0GsbVWhN1ljw4nm6Fo5RY4CoeqheRPhvENNjo9NI0BuDS1xM4mnXfxsTzqlMs7hSwNPrEGK5F+Z64eO2QQoeg/4tWmdNzuU2GyIlMUfUP8x6WPWJ0XCeZ28YH0e6kofIySBvyaEE0FyWoWQQEo/+L8SrXsDalCfAOmeEtBmH1v0mhyY87vSLgCg4jLLBh9KS59OVF55+G+AR2ILw+IWgZzlXDA4imMFi1ROFz23AkXK0pjikIopHFUW/91f+YNtIhQ=="
     },
     {
       "itemId": "8466622325",
@@ -288,7 +36,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "bBb75R8YCB4lfAlqT/XzuHEYyV4sS33V7tSnzABl+Isrj+1FdZgiRHnSLV3I4ObdTE202JgGWKJSsXgnwtL0g/e6AagCmyCSimW5ZcYQwaREU3oWFBo4bNK8jHz0/8HgRyaFRVOVNAxVL5kjB6zBMapC+gkD92KmlkSIIsh445vSKkw4+vUn9sI8j7XhuHy2ug81hFxmxf849I0vQnUJi7zKUmC8qWI9GZnJvH6U2b29fSdEJ0TJaUD0yt0ngpVe/czeNFvlAoJsNBId6h+VtKuOcpgtczk5qKjuysE9aA=="
+      "linkCipher": "eJp+LlNLDL7vs70LHqH8VARi1O7sO7bUTGcpibhv2Lx0Yy7Zd4XoR2N1NYP1rSdYy0Q5tJSqy1stf6Ir02YYdSCY10zjbAwOfaP3H7o9mmc7bqQYrluvltSm+ctW56UoQNs5/XPCjSfMkDeDZShdGl4efVLj1bl7HsvrYhJG/APAHE1OAIFKdqhc9ItUft61aOFxEg+Pmy0Yd93KwB7F/CWAjFlmNdZGn53aV9moFGXS4AngoxCVhQOtT5Mt4SKEVB3t29OgEYZPLFsCKk9UHVSl9F1YggCKNlsjPoQ2kA=="
     },
     {
       "itemId": "8640716431",
@@ -297,7 +45,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "OG7h9AlsLlkiVrgxucd69mGA4C88sAnwRKaj86t400+TSgPIam9o/qU5bReTX+h8f7UT8XaQK9bccW1D1BvyZAJ1Xw4vGus2dofy7l7aw0uytgJnzt8D1aF40B9KawhFJJxxK2Ew3WpVVFWk7zN3RvcZYLANUx5IaZDxR+pKMuW5LocOKTlTPwz8iVAZHFYiO0I/vVLOIljVTWDkv8y+o/UksFQUtdZoA/e2CJ9XX5F7eV7uyIyhVxgSS3GRx9LA/HfJQKXJ0a1pijeR1yVJlvPiZYY6w9kTsUVUDdI7fg=="
+      "linkCipher": "UhfYQx1mug+PAiFCnVgdJmj+EYm81bTnBOfkHc1WhZCGebRD1HCJ3QQjpV472Evk4JSODa2E+al4PXbBwSnaPD799/WoKzE0+RiVIeXzfRZFv1gnh/jePMJrakC3b+xkB+/mx4E+hteBJ5S4QwaGoy9/QvbZWywu0pw53F9Rwqip4qeqeGn2MKUF5mDB4OCBGr1wwwH6G8jIWk6XI+SdBBil5QGUV/cNUDvfpjVxGW5Gcou3V6OVHUJCjWq8DxLBxq+X54IfBfJZHwRAXbYSg9t6BjWLlRwWZcHWWw/amQ=="
     },
     {
       "itemId": "8533728133",
@@ -306,7 +54,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "eC7aGl4vdBQ4WTtY65F7zfpZZ0Ct/aNi2zc+X5lE6x89dwePzH4oekQ1tzgiEwz4/iUo6wt5GVW+Ds4vp7boHiypH/MBg5A7UbhlqBHweulUZ0aZNW4IuUwTom1q6XhniCr0RsrlF1vhjGC7BLBAj0O/ZBMycAWUx1975Ob+dsnZRxrZfSC0rDd5yJruClnejL3IkIs4TLcSLDrkQZ0CTnu1fMEi6IamyAxKWE9Jq4P0TkuiQdKLJGjxiq3jP5zA68oPd6kdqRjj7AdxmWAYnEaxlde9B1aKQPO8GT/66g=="
+      "linkCipher": "cxyUBuiK00C6vivHNuNqMBQEtACHsfvElWAPyDbHIytZeNyfE9cV81O5tLfSKtf0tM/GyHCFqhmf6MpjGC7UqlrFdDNd+z11FcHFgbLSuGEDXDS93y1gZclgAIT7FnNopzHA0nsQEeTA9YnhS7MX4ttgl+55xV/PPpjindikiOiPimSrKjUESRcTl9L1CGLenXpm9WJBofUh7XKfe5M/jl8VyeZrtSR3jagCkONxqowrmHantFTbx1XUSPWWYzM2kR1EC1A0ndfWjZ5NKjmrMVmouCL8V7CKIaSWMiQlgA=="
     },
     {
       "itemId": "8533675348",
@@ -315,7 +63,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "284p8BfWnt6TlFIT/hjYtr9bA4zH56H+6sOhVlCWwBcwLRxI+wjWQUg5JQQrHteyrsiETtmllE8bbH76U9AEeqNihkeneMDlfd8qkmFHK0d6wXTmVfUdX/2fM23yal32RGkX1sGtsxg/lsziNvCO3j876mGUmJb0BxWq6GeoRVGj6/VBIYKbjACt21lnsIBJ9kciAFsvsGdCoctQ20W696HO4PAelS18TuZmWiorkyAp+51w17DtP7LZCdkM/eMewqYJhSzN0z2+vL6ZML7sZv7qCT25u8qQi0JXqs/QXA=="
+      "linkCipher": "WDAK3TLZEfZ6WsB8DYS2kIuAV0clPflhnzxm4tjuG3VH4H5rtCKvQ1G4wYwcpxIdlNCTBWudbH1Ii9TVCQqdWXfVf7Jxs8iRxB1zDnN/3/XuCofFOpSuhR0+YBADkGlzaN4X/otP2+aUka6vRAap/kf+fajbeoCr1lPGqSruQVBjZMmTsqOVE2FX+dkbZbK9P7KMrVf3XW2f5ZS3R8L/KkoVIBq24R1GfWE9PJGswOEuATGDQqGnlagrEoFlgeX06J4T+MWIa3QCsmCiTgFEsoc4Sn4j4QvRVhv7NWY1xQ=="
     },
     {
       "itemId": "8610299408",
@@ -324,7 +72,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "0UkWcD8AHHyr3jJSG1KOABkzn7wxvsBt70mU2NMwi2DxXohc5MExQbQqJ8W9cSrD27PwFYevjRjId3/WMMRN7Gqm9GqpSdB8g8Mwa/mGcPebfAbWiKjkrVEjdmMxQ249hdOe5kUyf2lYnHB8j6FUY2nw0Ob+ai8uYiXFsnER/A+ehTMyUBAHL7fOJm4A2t14MrfQioJhA0x6BaBP08qab0StSg/270c/lY2EvkfuifabNhk4bD2NEcsnumhwdF3hXBu/GX9gTTIsU9hGOGytNFHJOUZathqQKDE5gO6sGg=="
+      "linkCipher": "15MOyarcBjLWuHq/9zGulh2CqgRjU+kJWjjP1+NO5BMnucItZXrE4B0mrCesqWM/AgmZTcsrTwJsDLeNDJ2sgiWb2cKtKFettdGnYh9LEWjhix5bn9b6LZVslNr21/AngQSVGdabxYPwdpD12PfoiZ19PjJnEQnxr+fxviukX7XsEW4V7/ATRbWLu2XToOAZ1KSyQNI6NXylx2uGNfOqjoL1yu+e+cxXgfx+GdsFriMCnUOBo5RdauKmrBrQv8adqZOVFR9aZ3QuL22bIhi7jOkUcHGmNGdl9T4RUNASQg=="
     },
     {
       "itemId": "8424183869",
@@ -333,7 +81,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "rf8b6vKiPxBTKF6rJMnvcdhgm6AsfKuQ9YspvA0Cq7hu2CtXzOKVSUVPTxjKsJTb4gAgwX7Wz2Z+zi18LBn3Zv4XHErgJvwg34oT8rwK4WsR85krEEDxbMB0NF4PSKHAvl85oIuvPVvXfcW7BPydNapikvzWqFGBQYHx6fcFYF7MeRljyjI1dcFmqM+0AoozuTIMfl2rREuq/WD5ymUGDITVObvqYTzyy0QUrQEW7yeyNpjxg49P7iity4/v3jV+rhYq1f7k2rZOcJDCKUN5WSYLPb3wS9NCCdU8VXLILA=="
+      "linkCipher": "sByBXiIAGeb/f+4gywSlf4IAb0eGMjZG1DYHK5vt1G7ViOLjLQJvITF6QwWF0CiRCUQBQb+900j2yCrW/DdCZRXDio3eO5w5UOl4s9rtyPsJzIg33936vfH+k7PWgRuPWF/Of0G0RdkMSXt/7DncW0qFfzhU8Z2Awh4/3sJocZVq5DzJvUJUp4e43425ZssHySh2elm9sO0OHmybhTqs0L+p7fvP18nKRLExg7j6OzL6OlcH5tfZRsQU7Q3WBug6HOtV8ZpPTtSbJPY9s1y+9vvyeAnUlaTvAvjUW0mEhA=="
     },
     {
       "itemId": "8466354609",
@@ -342,7 +90,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "ynKPaRD7pwe9oWjcsP+PEHk+L0Oy4+3sSfyYr+BvaDjIDEg76+7IsXLd19h8WJrSdo4w4b8rHgeQgPz3Q0HG6tDx1bethUOUzvqjUlAHVOSlUg1qwlMAToVfDOdTgvLYxs59XMBHRfm6VPTNjYmL0oTlWTK9E4B4Xyf1EXtCwxAjSVOy09mClM0LPXzNdnLyfV1Tgymy3Q7w0Yld3VqT+F8tBoONUjUPZ1V6Tek9pkZ8m5xtQkQLDiuXdWFaA94e5MhOzL7SPclTNQ9zBe96Ed8FOc+nIV2mfsWdK9HNXg=="
+      "linkCipher": "r4PKXrm5ehtCWGred1j9WlORD537qrh4Ons1ClAFooP6Kbp79qtkp8bOMr3xvKPpk3OvFQO/+x3oXQKFE1MD8iRsippjT1G8MSW8oE/2/whhdSqxHL5pdnYdRBNzZE2DR/cMP/vJ2uFiFujAyzOYYQ7fqrjoCSsVtWO4XsrJPZKsTj9O5XydSgZ+mpG7vRrGhFrlBekLCXAlTORNfi3sBV2HcXBrEDGOvRF0BtM+vJv+8igeGqkcLV7c1A8/9qyyF2Dk73apK1EjKdJMetCg8x2by1B4nU661+6mwHJBHA=="
     },
     {
       "itemId": "8468765018",
@@ -351,7 +99,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "dbkOlt9JJiJ9zCt/k7sYitZqJ23uz2v1TzG+IaUVS/4/f8NcgXTs85eYC8NBsrU1F8ixp0uNXSxv5buMPG8pkPd14zRnmiwrlOt2Eoa4Hvvl6gQYpZyhPM7GL5ERBMJExbznJQuVPMrnoYbVt4pq/hY/kQJg7eZa/ljpSOeGMmwKWM7XP0Zo262pgw6S85KyBlf1uFEjImxvfJdA1CLl5Bkd4zAqozKFDyRpJwGQ/KTdeSqzc7nZqxaJfv+MqInkfkx+RQMv8gyzZYyLmfD7D84/I7PKQuf+iWFyFER1EA=="
+      "linkCipher": "91pyDdTNN+fj7EpRmktbXHs8cmxnGisuF2njbtLax29PnE4UzDkNWEbEwnbeX4fJqarPG7yv/4qc59DDb6JYgFuZ7UDzIHs/W3r0Wjpcvf0TzTSGzy0I4OzK7r4iZt4hYYjcHv9zzvWX7dnuLCA+auFbOVy7Oapr8LB4sjrO0Oklp/DELn9A54q6XbUBgtzvMMA/vcQl45t6iZYTRk4f7RzYwTSAn5uFnU7NDATOWS1y1z6WeVG8XyyB9f/8EmkAh3Iynn9LUoGL5Um8cAlTprqGmvQzm7ekCpE9BjuYdA=="
     },
     {
       "itemId": "8443327755",
@@ -360,7 +108,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "+jhGX0hg5ZGz270U3r10WFjzBmepf+usaZIoBL5KQtyY66uhnsxDWFYQ+/Uej2RdTvtYSxF+gZ927xDNe8tEXf2+VY/GJPnifgr8TS6legoBZBPCJPMGWv61PkUM5lRi5XZ+daFf0OzNBJDx/yXr5hIr22oky7rS8AoZ12VN73EPqNFNKOmbmlNezsEQuFLg0wfWVzcsgc9CrrfinKad23y4lT5+C++2iJt9UPCHcZE35f0WmN5jDl7jvUelYo75pfghNDDZxOb0rcsqw7gBwduX+lnMouJ6jODb4vv0+w=="
+      "linkCipher": "k48ty0DFO7auqj2yNAB26DvoE09kcHEvaOKX5K1qzzRBjuxlld9kvfHsdm7IBUS78SrfBgfS0ooWnLNYyoel2/3fSw/PpPyJKvWGHjkNRY5ED7Y50VHUP+vpwv2VcTakSfKaKXyZEG4Lf2Kz7D6vajtupo3WFsbnzVl93N17c4Y/HVqZFkabezJITgxaASwPk/8BGkY56a7k1DR/Ci+d9Lt4liL2/sVoRBm/3311zHYwJFa1i6AcbdLzHaXh4P+vfxFcjPbGMl4eNiwpQn1D7qtMMl4MKSsqRhjrurQrow=="
     },
     {
       "itemId": "8594834417",
@@ -369,7 +117,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "BfeTvuaUeWVG88LbhWuYvSAiH7B/LHHO/rfn6mYWU71J85s3NFPJOe4h1Jz7Pfzx+uCu2XmL3RNgQp2A7vdP9dXrxgpVz3v6Ny08bSlIf0A7sIgg6tHhIwGi8cr9lZDyhpquEf+8AyzTbJZBGxufpjNLGeUIVYNcNNWjo2YI/p81oDwZP7OTzCLR06tgNXuSAICfUWKGGxmsZhBkbMITTBN/Ta7cQmH2PWZ+NQtTPnix1oY8ZlNy7VkaNHzCKDBO7A90dCZUTF4U6KrUCR2iaXu2mGXTdh7z+hh2gWF+MQ=="
+      "linkCipher": "UYYGMay9/vp8F/W2gVcD98RYXXoT9Uni55DO78TGOzEDoXrnVXuIojObK3o9l0pVYmEUPnTXLfZZAlFranw7zovrEMOQYav/3NWAoDjlqrsKEFkn1/F8HJFUc8YxTxfuj/hsfJB6CgWJ9wYXwhKfmNNUze41zXGOuRaVLzFVITmaTaoFHq5vT275QfKCThqhHwIHX6xc3AFd0doRDPZUkvKtTmSpYsUREzLBvN97T9NWghmkmALCBOPjs8e6x4c7Kb/05SpFT2iIvhid9mieKolpFf1ZM2zItR9mfsh7oQ=="
     },
     {
       "itemId": "8537041571",
@@ -378,7 +126,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "blRH8zV9PqCwAEbAnsNYIBt2f0aXDCWb4jNZUv675fDUFrp5RwTPIzIwPdhY3li6h7CZ9MukKNVMKwseEeG9fU+mxwYq1H+1u5+qgB8Cd5Q9RGiky3zveX4frtZ7gUE83Bp3UAcdWfm4gCfTgZHGSyHtSk+uqNG67iFmwyC1j2xCfs7RnToIhOTAshzJZCxWG/ypJGJ3jMBsTYrZ4iY2O6mH1+wmeLMhTcAiO+5Fc1C9psOoFzq91KcluhIsrgTr13g9P4N1dyh5jnBrCEx3mqpQpAUNLCQWqRHltHRukA=="
+      "linkCipher": "BpXScL1HiIW0Z/eFFSvBkSjqhAzaso9I6qj3Jzhfv9/YfeU9Wl/KGCCEZwgbLwJ8L4g2Ux7MTj8qOTnhTl6ToPyTIe0YFK7rq4XMe35OxbBNotR9C0bBpO3ZKzPUMkfqiOuqroQ8Wbb2xYcuTNcu8E9d5sNUsemshB7aAvR+rLCA6Xqxam4zVQFULt9TbCS7jTuIxQiejQ2gdDu8zXnz/eOYuowlgyG8bhYGr7jdJzaNffBxJ5edF8FY4r6IksOrycBppfEe4dJHSWXmtYKW44o6oAVGszEj5rEqDIkw5Q=="
     },
     {
       "itemId": "8566472923",
@@ -387,7 +135,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "c42jprdzZTK+PsHU2NlHY7wAUMvXNuaJLYC040fj5ezEFHRku3BlWowsAqt5Zts3y5/DyXW+awW3bknvpgaHqEEQpu4Xv5YZEhNw3gfQsMyYX7rUC+g2KZQfB67E25iZuCuS+Nh/plx0qUpFuIY6xiiBRHIi3guwHTsKjmc8jfoAwh++MvIvym2Is7U/vuEAWnW1jkDnk0rQNjkDakBQaV+oN1Y/iOrEUy1oNO9sCIwsIrJATMbCFf4Lq28ZtNYhmPl1qPkcbVdXZDyxD5VdTTJL9a/pnwo7qfG8tj+7Bw=="
+      "linkCipher": "8MWetdEvHMWKyoQUl4tG0d/ZKCPBaowJzv8b2/5w/IcS9ifTtKGjZR8zlNZEjWynL/X8CgBZyHQ2DTIpNm5T1/Z7OW53wOZvmxitt5c3Bproah8bppV3IsGAHWzIfJ6cIk4itzYZyPU60o5lVpeTQmark0aJAwJVVDzGiw4K8FKw95V45YmQuW1hciCRn66SxrljnIoE0q10qVjlo3NscBcPOc1l2OaTAaNl3+uGwXxadQEcmHAxLF+M7lacBebvBivqpVsgA4gUgH/nFmpx2E40b99ZsC5tL6PTzwCYTA=="
     },
     {
       "itemId": "8595551585",
@@ -396,7 +144,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "FfNdnkWavE2gL1YA9z66KXaCYBS7/cYEm8vQE5sp6WmzGqeLRunHs4Ki9zMInSGl4bUS9G85lM3ocvzEeyA+g/5VvNNVPa4qwOTUjMcN1b3Nq7FRNouV8t8UWFoehwSEL9cVKqMItcDnXNUBvD9xkfUjpDybqztCYQOyXEwZLsz5+mehIfoFtHvpyk0h9gnCl/s57iRN6r0U3Q9edsuArYxRBsfJER6u3JZElTUWNI55lwdB4S6NkgGNu3XWV0auOHu1AzSfnMXZgZ7Pgx1LrYuwcwqeveSdIiT8it0ThA=="
+      "linkCipher": "OTUS1/0Jn1o1eg+LQzkdVnRC9QJ9t1iiez0TJCVis33JMckywADh7MaZpBsRcej69JcqM3TCvhpkFxLRfWsfE5EZ1EpQweM8dazcCfYOUJEIXjgBOLK5M/4wclnKTfOCiYLywRtROcbxivp2VbfUpys7wRLAzSxIb9KVRsZWU/KLlDDm5z5moQB3SS2LMcuwHjL7MsOZ0Mhvlv4u52Hv0f/qxunn642BYpsAe4Z7RUnWoWZc1geDI8EnimW1mrizFNuid/M+N9BdYyp06OTD16g2WUFPWYUqaCOXN93hsw=="
     },
     {
       "itemId": "8617559325",
@@ -405,7 +153,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "aH7u7CR42dRxPKgagpazcZ7RXI8mZjckOC+o3VmH5wT8+dfqnx0oAWjIJp76csFxLD1ym578P5kQHCQ+oOB3mJzgNmjD9VwtvVVczJ/fdPCFXXhvcQhhmcSBMvXOEToBl9yGplhVo4MYGV1sbGSRzEuSyXm5A72Zka7pQ2u39GL6dV1yHeyrcayKrcxBsuiCYL8OA5uTmI5fTxGZ3RxfYi5rTWX/dEQvz85P+S+JFyLSWVMIxSq4rDbqQ7VA/blt9dfRqufAuGrF7/QC/c9pgsR/5Vyv0ytJeJZbxVyV0g=="
+      "linkCipher": "puhxeSM77pqzF6mDfzzSkhwOinwHBXrJBoBRlJZPzrGu9kTkVSvt9rW4uTJbJB0C1uO+yDvTlMjI7SxlgBWXbuGwZrpgTO8wh7Cy784SLw7Wp3ujBGHoZBWQ88HmlBY7Ojz2g0uM6m2czLaYd4sSNkScNnW1BJW8z40PekteOunE3J5VmnZ/+r3+ikGpJROgsBrhWXb6SWwN40Cltk/bWw9eN6XbeW2RF40s895qMPDFMFW5s7VLPT+tdqZK9WnXx8M9tTBc4tiMyR1ATA/wYlEo7RSKxJaM5JufRrtWIA=="
     },
     {
       "itemId": "8497433657",
@@ -414,7 +162,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "g02Vg2fbun3xnHM02HhcinEOgAQ7Rb73lIb4g1dY3spyC/o9whwfMOAfOV/t3bbqmoWxX3gbMrlYaQyLSCKnM9oxv5pwTsN2Pz83OtD+e4jrguftk3Is8IvGmq9AM3/MgoT9Mv9V40zZPcePFvUyxXrwMGNOy80MfLa/dA2aevUr1JHbAt/SbqDnLgDCuaz+B8eHRWzh3VVtZ+VNsrrgqhtfG/Ew99MXEt6PFKnkQGaEftPRRgA6Gj4fjrkEpYSOmpIst8stJdW/m+wYEycULe2H0jXo+s1YV6m3YEBcKA=="
+      "linkCipher": "eNPc3MhV1Is83ca/e1dvNL+1fwsdzL9K6n0i2M0fKR8rHVc+QbFCzWe0xDLDeD3jkRAMGl6t25afWNnGffWy6UOzNmfnP68RW7ZrXAVzYJDUzuiEsufFBpoKd+AscW/AwQi3dK87Gz6AjrZ/AiHzij0DBX4m2a+ShN8pW52e+7DWaLA4DPYiSYlWoU++4IPqXGeoFM2fXqMGbXsWXcv0jB1foq4z/sbqnITKvGzbmrejBuma4KUMZvhCPkXcot/JwjhChqRA6c8nR1UBEmldR7OgM59tY2hAVym8ycucwA=="
     },
     {
       "itemId": "8468435530",
@@ -423,7 +171,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "0+JKwtyPpdFQqLhCfn0TTky5VK7C+PCkv7OTNZgviZG+kRm4NAREf3AW6hDRQiU5h7m6pqbQB35TE1oX8DhmM3FMC3ta4ddDjtLcIgQ0pAYkPLIaGFkqVmvVKYBIxIB5z9nWHy+fE6pXAfd4MAfZFBtYAdkAtI2a6jA06D4vXQWQ0ptfreIGRxe01j3tRc2+1LYjuLIBydbTfb3Ox09FE2StSViPqIdECboH6eW698Hbx0Qg7hrocmebAtrOX2RW5WGMWLLNenh7KeFWs2wP4AZn42eoX7xNWQDog0hgpQ=="
+      "linkCipher": "sgGBj2U+YPefN07REf9Mw72X4EbuEGmm+acldaNBeDnxbu+1tj1C+mSj7B3HfUeGcLArOZ6wbtElnT2oz/RtScpCRt1mV9mHLw9mzYgrbh5Ia2KBK+5R+Cn0xqF59h2ooNcw/3QNtR9etol1IeLawxtuoxW2Mo7dPp+ec3VXvkcIJDtz5hInkAQj6bSUHvpTf0n2WqNt1e5RpUkT/jpi8+r+58GwhuWKEcBATZBNmX1rhXL4BNNsPhmZPaiudjA90i62sTZhBA7/+JTKFgVzu+SwjU5rvDzENOWBCTU5GA=="
     },
     {
       "itemId": "8506798866",
@@ -432,7 +180,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "6QTOGYyn348r8TqmcYi8PibjzIbrqbVq8AfZ92Sl7vhbQwE7l2d6Yt88rNVA0ZtQoPBdsuCSr/dfITSlxrM3yfafSKw6K7SwmtrdK2i3YU50dJkWXcIapaEUuROr0l8fl/4rA6hjGG2bf0eGzG4NniQBXQj8INTENlNe7VEltwrAQWZmx5Mc46IlecymjjO4MtB1tGeXlsm71n36HF6wmTC3M33SHpXloCripiFY8P+Q1lIN8pS0jJ3w6TH2jUHRhP3mBcmjh5rQIVfESKoiUDAsQ9jOCQo3opsZAXsHGQ=="
+      "linkCipher": "cuRlNbd5E8CM96y8F4T314L6V2UNw4Yex2uF6hI7uWQGsjFr6JnxddrE95Nt8wjSWQ1rRTOk6RM/RwU/SbI8bY+ByutXOZ3LIfY7hSAc0xjXkZJX/5p0+SSirhqW5XbE72RSMJn74noGxpjhg5ignImv135mbH/AtqhB6iyrQHFyIp016SX9pmTBGd5Cg4KeqtK1oS5W94VOFemSZuSyzR59QJ0Ov53rgZeKQ3RAETYczMDg9pD0kstM52T2edt8vzLYt5Kz2DIkEu0g9WmI812u1vHxYmpPRtFAUtXoeA=="
     },
     {
       "itemId": "8535982995",
@@ -441,7 +189,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "bKgvBUMoALp92bmxs82RJICmZg3nECe57LbkpC5HSm1F7XYJ7j8oc1qAnamoyOz1geymwz/BmWpJ6XDYQX6KurmW/P4eg/5MvBIy2JeLypwO57OlFp+85RmXMR72gZ3z5OKm0UlTNgjJI4V/HZOh+y9Ui0XxDlMFuC5/W/oUuFzbxtnLYtsYPqXPjRkiii0jdK5kXN7KKtGUA0nb46kL5lrX1aXT2+zzTd4/HVqoC8iWk6I1QCodh2RHo118IuRNlbv2JcS1gTtaaGM2AKKTJgHS+cJoAKy7sxZcMvaAlw=="
+      "linkCipher": "+ii5npJ38f488PuNHXjxgjr5rWOY6OlearCtv+assxJdRmdzfqVMWz15zzY5849PqEVwstCcsDddFG/Z9ZtviugM2oMS0qQUD/5SW58LRYh11Fy2Td0zOi4k/ddegzC+iNVlhmTRUbrr4zyd1EPqaOvhI/cESVYr81YhGaTfFMaB0oVncs1ZJy5iLsRxymLbdCEZEXeBBFP/+e4mp8AlZvx9KxX3tEQmyggb9Nl9+GmltWWpzDCqRs8qrDDwgkFHK6F//cP/MpdXW/BQOOjQ4tZUwQSmhzOYC1ZhcM0gvw=="
     },
     {
       "itemId": "8443015742",
@@ -450,7 +198,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Ef+G0NVg1+cT4/jh9xvnRHb+pReXREKLQnpB2dwXLgF8aINMQui9Yln3BFoYf0fvbtbcxWKvGUi/JKzN0Z48rFyaHOEbWJKMZLJtAnO2jFNtRGV0IItXkM9wVeJX6Y3UTAiq/4jtzQrlsULre6sR8SSAEm+IXEchYGlhLUOYf8InMKVin3GgNat5fBsC4kP0BEOIU1AxfUPovWhX56LdtnDYK7CRBjert6vxFECUJwyonCFU9FQ5xz0yUwTSEl1iZIwnIn7XrIv9Ssliqxae4vnxHpQbJU4Dnrd1wf/QHg=="
+      "linkCipher": "QKynJCMPD1W5I9qhXbtbeNlyg4Y/fXSklNIGbaF1f1xFGHnjLwfismsjXGV8F7JjQTzUxpd72vj+BByxVSdoa4sY3Xf1sNOe4ht862tT8zbFdihIkGv/ilPN1vymyyu70NJ4jgmZIOpvXM2XjgFkK4qZrrTjpfBLBIzIkzp1ywDIcqFcgwXkGgRF10rcg7Mi+MgFE0PUnkPzeTz3qtM6A5TWzb50HkPCSTV2g/kLNN0WgDb+Zsqr7utfIEcrWQRb/5D59lnjAR+eIFrjWyWihjrq73gR2oHBbhrBbJUh4g=="
     },
     {
       "itemId": "8541014475",
@@ -459,7 +207,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "dgbT38MM2kFIEskYinB/d8mepoQM/IaNB8gRI9jYAZe+MhicEsU9v2qE3nxj6ix2oKVTXgq7waWNbaLgXm+MnUXxrgQDC7aBnW9ozPS80Ior7SrHHx21j3rcE5ziE6xXhQ27jHp3tFNb2wKV7fFeIJgRIhzr6HdJ9S+B4dnX0Cd4Hnl9XhCxaDZzzlVKLcdClN+n7e/4Z7bv1RiCwq+Oez8xiEMtGbh+M9EjF7cADjt++UulipKj7qRgXTS0cwuKVsTGBueTzf1LzuwVGymsHFbS1NZszC2qcdxeLSd1lA=="
+      "linkCipher": "mK8MAnRcNcWeN0SDfTtl2d5nRIasKn3uFnValKw14eXs7IV9a3y/3cpGP7vanufDPVL+3+Tlx+JInj3cjcYToTk9y+cYAfZuf+hNbcPyjN2nZRtiCp+NAI65Ea7jSlKPo7rUiwa1IM6Ao+UTih3aPdrK7fUsdUlP6FQIVL0YIM6MlhsN0Cs6dUG3dBnevQ3O9p+JJza86nQmfnn40tRaEgUVfELoTnmQeAi79AO7bVEQkdr7fkZZe11CdXU4dQed7nqvKKIfPIoOnrvOKPg9pdZ7rCiyob9K55fDBcQvZQ=="
     },
     {
       "itemId": "8559583827",
@@ -468,7 +216,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "std9Q5oU0xmXfqLZ7g/K1VRQs8jqDP90cxTGNWJE16HAJKS42+SXqEMsED/McrDGdllAWzTYftmT21Nea5KVlhwlGlkH4W4SZJonkfClTD3JNvlTa1Uwj46DJuFyF8o4VSOwbI1Ik7DxMHnCcTlGR5L5Ibytok5Ipgfl7vu025Iw6VtxmNtU/VJ9KwjVicjiqnKQ8vSGvImB/DOzhD769T8A2Obka4UtKQhaXW/PBokqzoRCh6lg5NEosB0um5lctqmBMemno+jMtgUf5fPYla9p6K8A9qiHPs/zCuie2Q=="
+      "linkCipher": "ahfNBki9E/+YTBQFyrJBSE9dnPoIHk6jEnYNphHLJmI+ygsNkTpxrzbQOirgCEQ2yCF9fiiAfUYYiMRA16EQeSLz7FaEdayQ0y/Rv/4Ac2v1rP+nPaL+KPrIIrQIK8m1mMXeSZ+vt3a+071ymxT6TVGmBrwIOGgfXhf2Mx62lTulsIgs7mYuC8EPcTxrdaAwgQ8J9/RykJ46zNSJmNzAtm1sMz45+0Ardzk3uqq3Jeccn1XFkX40a4C+wAaEL1HkTac3tPxQjJEdbVGAREX5hQpObQIMOyr+C4lTQH97lw=="
     },
     {
       "itemId": "8541809636",
@@ -477,7 +225,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "4zP1tSnITCKL8VIp5OISwTLYdJ78NiJ7LA/D23u+8HSqyVY4So6tyt36WdHXoxP03VmfIcoUTpkH31hhPFZ7impwuNdcDSbpCwk7k/srYvCRGbamZMaMrd8mkYOvTWXhsbgJTtrfPEmjavS3ZQ3DZq0AI5tnCRERip6C9Z/nbfyUh4OejpinfJjK/IXCCfm/+1dLlJ89ql33Eq+GZQqkyT7xVJIoclcVciaViIJr1XDZcDVkDrtwKb055dWBHgE4dOtqpTqVEqUHZnnmU6cW6z8+tLg9gqOlWgQm33TJAw=="
+      "linkCipher": "YcXX3ujt558q+eC4q5xUrVxThmZ82loqM1dl5xT4JCz+kh8+pd136jbR9HmEHEpK6z/giB9mvns+LE5xonSCBxmo1h3yJohX8lqOI1p/AYfVoyG3DoFPbgiXxvULYPFVo1u2dp6g5zc6Sszx6FvxtQ4gYgXsp3koYhYQeQqQMHGLmY2ptIHPqu1+ijHt9rwYytnmkNOtTSyxlJnDJp7K3UEuDkm0hGv/y4chluK0x75OH1v+LAcPzKFCppy7jV2eB+dyWgCtK/HCvCTL3KxGlXk0atLzmC+wOEp4eAF4mA=="
     },
     {
       "itemId": "8509932296",
@@ -486,7 +234,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "zS58SiyZu6/aMIehSGwY1rghEnz4fpn7Pa+XyI46jVVtmaqtgMOhUYGVvAYott1HLb1YqiK2bLU2HbLmtkyGCufHVc763bQHmc1N3oBZdH3Jl8YXx8zzeWaIwJUgJnCJxmirbQjxL9zd348HS4opUKGN74qHl5R5SVjk3U0F95LFuKJ1Ii62qKtuL90K6YXHzMUfVs0IK6JbBUUXWaZ19CEM/5KGdwMu9VdoFZQEDGUBxvETUcCeWM8xwasrCFuQp40UkhLv/B0fZP/XY/d19m+3ywrk9xN3dAueBsDGmw=="
+      "linkCipher": "ytOH3yg4KpCE1q3GCkZxL68QFJWemQwu8QG1KNim7xwGblJoKLOCFVBaMAnlONo3AP5yAWbbNMtvEvbK4cJbt4Jv9BV5o/WEJ3SwZVG2pic4X4RBV9uXKEdCYGBbbstNmSWKW649OQDRS8o2mEuwmKd9th1x1nX17r7RAWvYyvTuut1rQYvC0ugAWVpew6TCLFw5/8zfyvX7r8BN50oqYMF535fcjuEMmNX9BwTCXImvmwIsvj4tJANClGlBDquamnSWH52Kal33stkumOmGcWScMV2TSjzV47iPynD7Ng=="
     },
     {
       "itemId": "8670938253",
@@ -495,7 +243,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "YZTxnlK0Azz5FlNZ4xPw1JWj+h6SNhqxabx9rFHvnZwzSCZTGV/7QZMqgF3bgzQ+lbm++GfeEaQmsYhrudO4E32O7Y0GYstVgRxoJzJjekf3eZeyBrTnKBoMmWrWtGA5HLysMjXedqvwguHFnRTdRO99suf7bxDZPZVdur3zTOPrAnywoXLbo/kwlG8poD2oLRfsphC/WymrAGV19LvIeDO7A1OdhwzvZsm9cjM/f221TsFK34gtRMNHwBUiU/rvF9dU/T3LWD++JmraJjLz2rdU5gMK+XjT+LWeaQg7/Q=="
+      "linkCipher": "ygCLC/WxT99dMbQlUFJRgGpvgHP6ZDyLsACk13F6Xscs/+sxYfmJHAXvKuEI9rdkJ/S3ZZbvin8MzrgAaNwCgjseAZFD/D7/BTkrWTLq8yiqW9l2V8tGuit+zElBl8VNbNWYiNinx2XqMn+QJGxEmeog46l04lrcqeVhj2sS6Xvz8jBKrrZiGVksPtnWvJzul9vrwkIqQz2sGeEEgEU31PcIej4OpYJ8g0a4DdQr/XoQqYEEQ/WBIUbMyywuSiBNSxLSZEHRzV1DLEymP7fPYqia4gX6oJIlZ6jmqiFc4w=="
     },
     {
       "itemId": "8443705896",
@@ -504,7 +252,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "EijxAx1GE2hmKj2tq5leEOByghxR88Iujgla76Pj4xTj51/MLcy2nq/h9UEy6qbApm73JBcwkJjK1JkndI81QEchnWT5uKIDOgmBA0iEQLHPXgxhHmn8+5Q3oxjUhOKAgYec3G0XMpQwsEh1i+//ONUcQeT/41ZDaq8uciczMNZWpG3BdMW9Za48gQAyqZ7nbOwK9gTM1k3dDcmijI99weCHZiJdbaiE8VkdkaM1Nso4jzbDhctClyamFtVTP8OxQs6M6RjFDm0j8kXX+MVQhZ8cYVS8gwNE7Icn0fUlhQ=="
+      "linkCipher": "pepL+SVCkKBxgAeZE89M5Ue5h5lBJwaL+ETp5HqTOfh18znOsDmiqVElG0+W/WteIWLpbZfXMCkwEHInqb5MDXLN4CyVg6xbnDveMwRgkQXmgSkJMRyLVorD6AQl0CXCzL5XJ/7gFH67czATvP+6sWlU+DR3LybkxXZCIFi8Mkf0UqV/AR4S5+92ZaPGH2KwAi2eGy+wdQxf/M2HXGGNJzqf6qtx2RCEVo3tOhABYv4YBm2w03QMGyNxjxMYHbjK8rxsIutpXjNb9Yba6pToxPOBKcXz4+qnXJinro+G3Q=="
     },
     {
       "itemId": "8468822804",
@@ -513,7 +261,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "mFQ0VnZ9Y6Jc0yVZIc/gxWEwS4eTlzvRVMK2BD1z4JSIgnuzAMaGpLDsN0e3DeyE0Gy96wPHHW02LlIXin2U/Fwp/KRZ7cD2pNox5YE8tpSethvh3BdmziGjVT19HFZaT4T22huMfU9B5AniftVTZXRF71TB3kKmOdMQ7zVwsK/C0ZhyZOiT5O3Pl5zlgY2i6nGZKmgB6rFDr2u0N2qvA3TF1UwdqJyHMgKki03yXEHF7BQRfiRFIP9NU1dXfPpXGuz4/RmJbM8phoqLxwaIvcJygjEu0uN6AAKk9B0gnw=="
+      "linkCipher": "r+I0pDMGfVEp12ra/Q175Q7bX/9bmTMU/NAZtoHIRtiyRUKDuKABzA2GUzJCXfw/4YpLaqm8X0rWAlo7ykBpJ2B+znDCOHThoFV3p0UR04G4xAeAt/fglu1UMYbReGClfLWNmexEf2wX9GAKzAe9btFnYF8ar0Nssvh3++AeSxZKDCWgXF5cKymUigFOPcsO4Y6s65uoT0zCNkzybb+U1WTZeRKw5e+oqco3WyTtm00JhPxIIiYQx5FjBsTli6Qtr0rEqYDXWQvbvl1kBWXWZiHfp8+pbvduJ2IIoo32lw=="
     },
     {
       "itemId": "8494371527",
@@ -522,7 +270,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "jgP2bxZE7S5Dez6ye+E8wfxdQ5w+XF3eFrViQdWim3BECEFjL2IrdIKU8Y8Ka+sKIKGRHVm5nZ1S314HrkvysCPF2fp007E2lmCWbKVfuEnMUmx1DXQfULhm1KupGopbf2nOoToKsZ/v3QXvjuHA3B25Cro3Zw7vhTXqRU7xTgDKepqYoCtgQu5mIzJb8zJn8c41XglyUElF8w9H9qKLpeVVUfpePFscmmSyuHNSP7M6wOwd2opeq3whtuKoq0YQObWiOHX7FtKhs46cJGnJ+yEtZL34uAfbaqwYKoR7xg=="
+      "linkCipher": "cMYCQFMC0QaN8HdKzUAif5E4HMbf8CJxeQtB6u3U0mjL7lHixZtDCFtj6Oe/P3M422xiAwvOVRVWNHu+DPnkgWpx6mN3GdoZnzyCTmekTTak/kFGn2rEe1hLo22mR8z6i8bZErA5m3DTOFMcehsRF6uxd/2ICbICG0fxBMdfihJMBQz1Ne1DUl4yhtAA92LJkVMtbdMpqkqAtz+Vqt6FS1FrtGosy/XdT+CWGu53aJYEi9U/0ENXEf8emWnPMZjRNMffvOlwmvrJYo/JKvjQ7/izo7ZGio6a+AH83tsCCA=="
     },
     {
       "itemId": "8532998075",
@@ -531,7 +279,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "giiRycxdp8TkGktTjO/8gmMDSpZcqnLNTc2qpcRlKU+YkrS7Cd7uq3B9rbE8utOzo9Df9O5unqiOIp1fwcO5VUJsyW/5cyhQ3fd8XhGx92H34/XACs2s4xLPqVm732YXFhWvhjmu7yb0/H7yICaxn1bY/GxPYIHu7KwaibrpAbMWWeiaWJC3z1BAfe0l7s+k04+99R1cbSn/tcI5HH3WNtCS+YwH5dbeWdkZde961mDh+FqWg+TNQy/0VxY0q2zfyB85M9EUDLa1fV/Gz4mrW29kFkguiF+LUnSjd8aSyA=="
+      "linkCipher": "wt9li3T+58EIQY3Lweeqe529hxcRj2Zza9uAz+l3VOUMas/C78eO5pbghIeg/BD4s7J2MDYY7J+ZAKb20mJMl31/8GWmq0e/lon8Jp08cYH7Nay24hnkHdp8g6ARVWC3Qq3fCb9uvGOXhEFP74f/MvqvWNfOSTlCnUrbC72DGyRp8Btds8AnZKqqyT0sovAn/vDqs29j7o7+AuJh/p4KnrdgsCkzpwVkHqbF/PH6e8kxAbE5wnpBVMnrQhPZqp5cyv3/hQu5dp0VugUV9F5DabowyZzSKeFxEpCnp9m2OQ=="
     },
     {
       "itemId": "8494328789",
@@ -540,7 +288,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "plCWNSg5ekbeqtsT6p1U0kvXlyUpsmpZdDWdkjr/GMiMR73g4J9TB4Aynwk+5UDsC+mfo7py/DDcrDpYuqy0SKm7ChWJCDFMvpmr2yBigjp1CbQ3IXzh2CkNiZquD9AuvjZCFMHKwG1fAHeHhP81fBY/Ss+Bf4w2ZKQBe+ntTIikoJYTIixWPtH3+6Hbm4d1jYW61w66epWBc2SXzKIvcvTOP1Qu/SG2v/tr4PcpgH7/Q0iXQctpWXlG+53MQT6jP7bUvhZ5RdqE8+Spq/f/hWR028QEOmald0orSq/+9A=="
+      "linkCipher": "qbzR1rX/QTQq11OWBdM1VVQW89IVCRXHvUKssv3vq9dj1tsAbSeBgM7GYOqGSKnysk/RJqngsVwhjSSQjwMe20ey9FR32E27rsq44T9wkDiVHO8r5UaG6l0dZb38TbcqH/cSrJZpN7v1QEBJdrrxKt2p0Gh27EMBn4I2+e0tIHS6DPljITynQqYwvgtYphtot5GdHq+pKDPjAy9u0TR0uD4NGrYA0qeMbhTV66wSM5RtluN7frZjrPXKhfQSGm+5ktGD2QH6Uq/HLAoUKsyD6pCMsP28NxkWqfPDAFQAng=="
     },
     {
       "itemId": "8519682046",
@@ -549,7 +297,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Bl1foE4GYwqW5sMJhVCGizk08whthXVQu7NdXEyghGJ2nMOIp7jn+Ip7p4gXQa5MCbqBzw8GtMVZKVG/GbVeADJGYhaD3T75n7dJdcoF+6KfDW1gat9HiS9zzS21g2rP4yoM21/WrA7dbUB36RYrlDLZnuy764nz/QNfK3SLpqL6iGEEMHDlLKYuD4Domcrp3YbRh7jVepRQEU+USy7EU00bb3W5OZ4w1EUth56sj1JzM6/XpSqjXBYmbihhgfXLwKTB50RafgmcU64e+Inz1HZdYMrkKArTyBgDW5qyBQ=="
+      "linkCipher": "zwPtZ27c7PHwxf+R9jjK0g/BRWwdZYbsikzFllJijng6EGSkhfeszNYAKCRBm3HAqkHAXko1QSBawmZxOg4S+tSiVQjY+B3vIMss6vUqLS24smxeyZeqQUNVTXpv3NYVjjlvWeHiWBDUTheXRJAthA/Tkld34JmkwGjQsBAX4YF0xl6rGDuHs8YbseovsBz+xgid10glxmgoBBXQIoiBcptFSqFW062TsjwKerZh7AsLqu4l5nspZrzfXp2sTjnDb09lCdIJHDuQNL1Hn761r4/BYz09Cklp299BX+ihcw=="
     },
     {
       "itemId": "8519720688",
@@ -558,7 +306,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "EojNSgr/pa+8POGCGh9mTIAmMr4sqY4kTZDQpTvY3pYeoWSLRLuQxslyRiaex190VHReb+GRnXOWZGt+Qtb2pF0XmOl7iK3JklokOANEYjBv9VnCnh7cQoibwZPrAVTuFUpA4ezVvHxfZCXuN8GsikcaqRy5/dMfrd3+ejZprdoDeW25xkE3u6UUvVRnS15vvs/+SqTvR10aT9nQbEHd4u5isEPIegZ1eGOcbnt/+75xcFfnhTiPBGWi0qKwVsC7lKFZw/dkK7LMCeaND9xzUVfR9+4aJc++jCBuVBpQWg=="
+      "linkCipher": "W10Hj3/ThsxN7+5t8aUCRg2UwPk4l1ajScrBpzSRurJUQ14nIBEEeEaim9FsFr5MG8rS0vZ586vOnqu3yPVKdENFQ80SkT/GIUtzwdayvNrL+dwOms+wV5mipInwsscgjiZcs7HARkrMZiU0lsmNvCZn0FJcZzhkEwNXl39Ax74oS03eShOu1SltW2o7UA/XGJMpccniLrmJW862v9Im30xWTHdRLZ9XZjc08XKpd9GGERRumrQTcA1hBJaYjohWSTsdmDgmMe7wTyNkW0kzqw5tGHeCvX8ZdyTVZt5erw=="
     },
     {
       "itemId": "8567020411",
@@ -567,7 +315,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Z7JRGFguTHEJPZ6ZFspGhv4DQ30P3ABH01LVjzaa9PFel39w5UnQSQlFgm2EvItTqoZiLHtQGBvDtnd+w4QdgDtYLmUpTX8gc8iIElbwQ75KI7iRpqYHia4zKYJnqxXnQOvWRRG4Dw9LGl+KGDROMFsksUHPjz8ufJjxwu49X5IClwyFkRVJB6iqsNhCSeDcy6iKwXBeE23gfYY9wC7rw4DEQLHfHXtpAmwqSMhN7cRmhNLpdPAGRXBNv0BVTuyrnfnl8uMLR27j6jLFDpjFKkUp8DVYvGHQgJ2EO4/Kvg=="
+      "linkCipher": "7BGk1WtECzrn7W1KxfrNaHekMaD3BCCk6NZxnuxR0JRluaBT+koq/reNtwYBkh1/U5IcVQEaifaGaX6VUlEQEIk2C5M+Ier/jWR0RX/bud0Npmosj2zwISPj0kSNF3jfWnlx4OE7PVGctZpIfGeUC049F4RvCFeDPqUXUU3AK0N/6r7dXSCESZTUZ6ytESeTOR689NqzKwodrU0LOllq1qT5Sd/swOFVmKtIElAYioENhFr2yMhvwWpDOXVGygvz39ymhBli6usNU9Eg7JgEJ4SjkA7toQfJKTGpjxLlJw=="
     },
     {
       "itemId": "8613374749",
@@ -576,7 +324,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Vb48KOw1g3WrJCthElbtGlkiU+0gWs9vTIybu2pr5PZvLLNvUro4Y27/2evm57cUeHt/XmW1tD7/HLgQoGpOytCo8AQ5+KEiK0aZBvBqZqzIbOGyqPyA7plNVeWKM/D46z6oohk+nXzXEW6Gybm8Yoc7goXQxWWB0fsB8UBA3BN0n0ZRcRxR7IJvQD1rlL3zTHhyXR4v8AePdkmgpWIv++fQ9+gGWpPkU+sqQRo0Dm+sMAH6pTiRT5NtGpGDDSKC5o3qE8xaQdSAelWb/8+laasMKp/pyetLHyzhgpWjnQ=="
+      "linkCipher": "viI7flTuI4LDVudLCTGzYSI7wQ3Aqbi7nNMKBgRH8M7bULNlEtAKrAMlgShMGJwv+EmFxza0nBnbnOD1DOauXxktmrhpROiyYqXa7tZuTnHx2U3Vas0ykD/H771GA49Lz3Y4Gkm3RYR58AIhmySblH0Pj3CKLi9KPd/lxTcldfcEaFXQH2JrWQi3SPKU6Yw5OREuW0yFQ0pcVZRM7taKj6t1h46vbgWVZhNdbWMhIXq4AtjNv3T+OpLagAVK+lyNXHRK2Zof+SGYo8tpgG7idMiT5kayima5YOPBMCmD5w=="
     },
     {
       "itemId": "8535837224",
@@ -585,7 +333,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "fM4F7TWasNxBHJzBGRn27pojxuxNmjItr+6AllAB4tUpeBK5lfpAWCFmC7GPXj+BYcbciC4IroRmwq/JEaU0oCMlicN2s8ojXe+YHYZzLbc2KT1vOXXZTUFV1Rzz2pAeucCDNl4UYTjlLQcGciawtNiVpm2TwsSm49hbnBk1OYrnEVotl5GKMybAdnmDxrbnhiEWF0n9sVOApAc2Ch7jBh8yJIddFUvfZzxj7HuJpX3hxUj43FL3cglnDtUuo5vS9ktZ5nB4rVz7ZJ5U1yDnk0I6U2qAKjky+olUmc6Xng=="
+      "linkCipher": "/2WvQuu/qyP6SBaRkcRK3hOV7dMDQa+rWdxet4CKW34TeSdnoUBQNchJFCw2J8XeC0J8uIe5mxyfeYfslOinTcj239uRnt0vih8ltqLwgAV466PGR2A/Y4lWqTudYMubFQCV3u5odLBoj5f7edRuHnSWfkTyEDggIK3Wn0ua69Wmi58TzyFEgoCOzmx8uQKh4k9PhF+/cC8pLje5XVf3rrqGzfLyIgQc+Uqo+ag2YgDHhtwWWcD18V0X4JA5prm6QLNTWnLoYUmDjPItUGT+BCNv/ToX2ZykDkUAtvwXXw=="
     },
     {
       "itemId": "8587076429",
@@ -594,7 +342,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Ye3CZmr9kylY/Yh0Q7cwBdFFq6oHb+9Zxclq1y3bTiKDO2t5nxEM2Yjjf+IQ57sS3MU9Z0iKXq1GbsXjjZPAPPZ81W8NqHLXU95GRWCoePR68uI5/y9HcXRmHmp/Ep8f1wAXOuidRPvylgfcl6bLJxWy1LPy10GhPZnc3gLdJGm5Hp8PgkVujw06b/Tj9+zoC5rok3yODLnpFvU0mUc5PfAgfZsMKqGln7/ZKQfI98rHxUlJvoOTImgmmuUR/qVsz348gUrqG/A0obpgT1C2cGEYaEcEYhd7YM+EIpbp2g=="
+      "linkCipher": "cIAmVxdcuLMHyEY/kDEnncX5EBm+u7tFZF0lfcyFOeeuCEiBDeoJdzs58Levi2NJ5KagjGmT419isZcDogxnzmMgETPOV9VZoj5yCroQxN4AebGMg6eW4SLii5DK8jNgtgTOTbWDY/592Psvh7QVqcW8tNIagNR5iof4YNQTEvSnJ9eELF12M75KTDujdLqU06woEeNiwmO4yUSdqZf1+zYPuLopzMvWg0gfRnUT2k68y1OjqUAYrCgrtF6L4zorR2vQYgOuYoEYGr/GTTymURHawtRhfqpD1+pvW3q6lw=="
     },
     {
       "itemId": "8519147358",
@@ -603,7 +351,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "cjxg3+q1bTRyaeybRXdWVzMTdDrigbBEEoE4PZ4yJShulgd9MVgMRYnYEFyJTnaCUtcT0z5+KQgzEbuteGnQfXptclHYUfLp7ngRYO1pLvX7Cm235nMUqFX4//n/aYtOYyarblXEwThsgLhuI6/+l7Z1mLt5difqBQ20MwEIwLSJKrEvn5zVNW58hvlPteVVEa5hWmIq6oMmoyn8/BUj/oWW1stECC8gDw64hw86hK/myxaPTp3Ohy5ZumIkZhernuhpG/Sp2RPmmByslpuNFXNPK5QcCRstrOGSKl/yKQ=="
+      "linkCipher": "SsqwYmH7FU3iT7SgCUGqF97J/ubFKAKZ2S8JRrm6XmAJoRcXd92BLJzvUraD8tSupXp1aaTXL9F58qE/yoW2jnHre+3wrO2Wc5zX+45MTqzn9Su6W4/O8iLsbATz6iqXzChvAOxzhvnxgFDNBeT9z35qf5YRJXhBLslY/wnCMBwZ0bs7NqwZOlCXoY/mZ8NgQy7M2W5+6+qcDrd1W9vsQoApfd1Rq9UQBBEagzdPT8C7ED6tNGKn/XLT+o25quY4H4o1w1h6GYINKrdZmFs0zwXTTr92Y7nX59/xacenuQ=="
     },
     {
       "itemId": "8566912469",
@@ -612,7 +360,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "iseequsYZRmK1LfwUYgtDew3dvZDabZCdbiHA5y9bMhZUuEDjKXfakqYlSSxZw/FmFlp+iRFoxKNnp653oHJOJnOhQI92F9USDDVwZlSQaJpvJK/3sjrEG25qGaQcAECUcX7aXvV4wj02ogglmOSYotHu5z9phofECg7nXhrRkakqWZBukbZGBWXlTaW87KnhlxODyKXCDVUIBGpzzrDnJTp0P0bgCrx57nmS4w/YQraEAcs8Df6PNqddgYaRS2bhCuISeqJSgJmFxcvwJyIZgSAQkDk5XYPYKVFeSJUFA=="
+      "linkCipher": "gyvqu9SIm1Mpf5rtZzeyK7f7tz0QyxqhiF1KK5XSJGEltIgq7GbxQm3YElbjDgCXczaT10Ay9mveVykqSQjZ/N0/Md0A9TfI7qiUhHL2bR5RShStHtEZ/5eZ9tXh+LYyyn0W+inX1RCnoJd3IcL8qih5X+nDPa0g1wI4UUpzWsrDxmq3QNQeaqMasRkXP56hFHoqRaCCpjAtbYx5DfwqfuukQ2QIk5Tu2fYTATluEWj5t7WXydoSKCmSuBmx7p3vhNm7KeVSUGUrqntJvQpYn1VyDnjatwkVySOFxl93HQ=="
     },
     {
       "itemId": "8611086159",
@@ -621,7 +369,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "XhkP5z+iDzLwdupzZE0wDo+G0mGzzmc7mCEY5XFJ9LhOZLFA4YvE0lwicm4I9/neGY9rbSujtWID2BvaD6PnPW5K+YAcNKCaV2mx34bHLg2LAk22jbWYU62RU1+oiA+8l18uU5y73kWA/lNMWnacMB1WNIxxZ/vD9VQQqTxwWI3wNDP7pjXzXxcwmygbctFQFnbty9UO4tmwEHeijvkgA407podXQbFSQdg2MON1GaRRXAQ9EUPJMsC5shN+4jYNSJv8d2SOFbb8E+x6r1fforJzahWSGuixDXeN6t+QHQ=="
+      "linkCipher": "IIyUXkgM/b/Lk7PESMITdg70QsqAvUDP0QuC+XngRj8M0azh+v0rqolB58w7gKBeLT6HXXYu67AdIhnGn+aSQBWOt4wh2/Xf94bO42fsIoYvkinOQaUOeLWY3prRpguZfwHNqcuU7D9HOsZSGfEYjBGWW1QwxEubkgpPMraK8y9r077Mki3MnD9qd+wWnGK3BGibGuPEXcASSK+kBaPRcCWdgALmpgVyG0mu91qYn6LVWzQ8puIw4rLBEjcqc6tPTYrpiT1hao1UidiR7IsjSluGsA7AtgQRBJMriYCrig=="
     },
     {
       "itemId": "8443588466",
@@ -630,7 +378,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "ZokqE8jaWQghrF9UCOwNb8rHQC9Lj9XCWJ3ixts/YsHTnxtoUwa/6B0v7WqbOHrovbuVqGGaoiaflK8HYFBnaxy/31JCGM8Hd1yl2JF2MM7PoDLBwN3Nq6HsWlIQuWsFuF4q7CRA8vpw1GmzsPRpOhqohvqhon0rhxcst8b1Jb7L3PIhfCzgqh1MbumfOQfUbzN/y+hBbiVZ9dm0WHNQYUFwj2ZCXGVEaiZOKMuCRcb2U2AlhSKpGVo/Lg2cE7dPmwClrPXxx+jTABRk+YOlEA7dFsBjSNiXApEk8UhWTw=="
+      "linkCipher": "ru+5UGYl+IfWv4I3Ab8H5DJQ5FqVwtl5VGziUfvvgGbxaXKz9AKBP7g0/TPWANNhUShRiUBWDBzHpIxHU8WFogU7gcAqzHgnRXZYpJ+yqJkbW8zlTg3oh2jh6rSjCTUv1sGwdHwugqYJwZgpwDigmm8KEyP4CrQ2/n0D4bblVakJ7oVFt0Vb3QiE5Kfw/P/ECzlsY/hju5jxtpp4LwfX70y8XsHld0JVVXWT61m3Jb6dt+rp+WunyetJY4s364z0Buw0+CVIwBqsl2aMlBPqZEUfNOYMfDL287obvK2zkg=="
     },
     {
       "itemId": "8444036275",
@@ -639,7 +387,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "3FqgmNhbwsIe1YpAzWiDDnCU9vUsLC93rzTpFRUOWR309XTkgzNjBc3hAO9jza+LMp8mNRDFjMGVmSM659k8bi+Lh07huCaTNo/7sOVncQc1py9MOmvCLr3rRk4yaABB+iZcE0q8/QXO8qx2jd86jS5YgCVA581W0eoE5qRnU+MtkcUsPG+0MmQFUmyPS4nT3I+RJMmVt8QcFQEv4gWlaAuwnHW6jL9xFamD1Hq0kHLTgfb11eLofl+Z2owHWei4hJT7/VuJWzqM5z2skohtIi+yGuU9dBcx1r4hgbTUgQ=="
+      "linkCipher": "oGnETn2wHfbF5/6SfkvxVpHcVkU9BWQKPonqIGjqce2eSzavHl6bf7G3sje2C9cnIy9ep5K9uR7h8NGgmDcVYnSCACE5qTmdNHV20hRGFjIeXfzeuVgcJlA3leMAzYdPI+59uvvxzgkVJxORkBpngsKakr0QDLya4583zqbMc62YBXNLvcKPdPzK/nPaH9G+X4YGyOWrVU8xeEku5vryuotvycxZyZx6Se+aNbKA/lLcLn9FbVkYKCLgE/1H/ijkOSJAYLI/NqsqfwqMxNTxaBkkzMsLTDugUR52Zp5YXQ=="
     },
     {
       "itemId": "8533451489",
@@ -648,7 +396,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "9D9XOy+w90S8FIVU8WRIHFK/KBeR4EFJD1kmvKkRCvC1Yol9KK9MZVCNcZVGA42k4/GmzUvAPVmUvdCjlXu3uNKOzZRCYvbEgdwXZZoQPPCM3dLX7jSXPKSoBB1fAF1h3HNAJ8fubNGDZIOeUf+MvGeT4yN4ZbESXL/LnX/qF/s8szaDn1DGPUYg5sZrndZDSVA+1NbA/ZJYJ8bgSTU/OIXPhFNrmKPqPMEUplmfEMMgH9LR6442US0IYiGpAQfmEnJ12ekk2CjX+1hujVspzwBqPClwDbFEnsgPTBuKTA=="
+      "linkCipher": "qBXn8DvNwurzJ+a8QhZ7KcnFFXhv2HO6OMe6uR+VP8QdXHycnNOs5xlXjG8kET74efCAY1h3646fROnLK/PlL+va7+F1ScmzO/2iqEKrlLXpYRbAkXyjScTg8l1EPA/SgmECw0WOvjv2kmgXdd39VnAOHXM6k9CWuiLJccrcjpW3/Pa/06NV5XVQIHia6mBcSejGEvBLxKT2L7pMW8Aagh5lzcbTXhD7x4m+USDLSY25E5nWiGgbJR1Lcd6gYWiI0BBOv0qh7eS3+LWC01qsM+OSXZgVYzWkl6zDMG7m6w=="
     },
     {
       "itemId": "8518929963",
@@ -657,7 +405,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "puNvZwnLh4/70ZQaVXxxHOyuLCN5pziHxCHwY/WNvu1fhpTxbLcf94ziXY0s2Gm0OFJeuawQiOa+KXw4lCIxMieWRyxzYp10T0ZhqbTjro8WjIxG4PxGsKWulJxkr7QoEzZ4vjqBU5ViVc0IdgXubtNd4YxLPSqDqA6yTPzAyZBqpZQ9RISFi5XgY6yQI2YbPtwoNj/dokYJcDGOzLcxa9mm3n3f8MLpdsF/0DBRwmza/u3UWweNpApcXFSyaS/gkUIYEjusrI5qQrvG6bIQ9Nn/unAoQmNO27LZR+I6nQ=="
+      "linkCipher": "hQmJwe2JxKU0+xOk9Al+/xoBk2Xhqz0CgP4OQWbkGMsTx4Wk32Wy3fyK97NCmrnxX41mczdxqlhW4+kj9cBzJSCOCW+aAxkqgteo9DzHfbmpn5yhsUYaQ56zATWav2LssEIz/2hiIUqji34wuwJe78kgvy+W0fZ2PX/qIgd6/59e6EC/Xe60qsntxras+hPagBqJ57WMfPAwLA00GZHF0TR2cNLCeUQj1NIOW7Pv9jQmWHZxndAeaiz7YzcRhB7qwiHetODdH6KqMWfPT7eLqRVeseiGa8T/UdxsC9P+uQ=="
     },
     {
       "itemId": "8670878288",
@@ -666,7 +414,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "X/lVOUEvex0oSTFqWyE+7kGycxqGEluqpDk8deygNz3GnSyw9ZvCMiFYjz6G4InL+2du/mIRmCGlBin9w4Yh7ej72C9AoEN7C34Hm+TH0a73gqduXJhECCrf5glUIwecP39xLcd/CbhPYsoRamimfOar6uG+N8fVLxs9ckSPhkO3at3/n6FIdMLtnpyvy7RW0ZDvG4TvG27dNIA+bMe/6qmNcUOIV9ExQdU8LAUYMU4VRKkZ5kzQ8a8zLrYe+2rLzYXCLE80RkViVh/iC9tQNopv/PS8PmbPgyTIrVVNDQ=="
+      "linkCipher": "DUz+L3wRBVXjASlLR0Ahbd8U7rvUT1YIvYEOISfsXAZMHad/Lx+15MqpEPjwmyWnko6aDKhPWrFTbP9BT/KofGmiEQ38VF77KvLw/2nK3MofeeRvmiPhkqXcDOPcrP2/prId1Chnw3eUWzx7SdpJasR/ni/hMOZwHmb5Z7rDfOrlxlWwCxRHMdS5yBgCVTZpzY8nt6zBkkzoIGQfBUEFCsUzotc41O9fWPWY33lK6xRyZI94pFcK3RGo2zWCzf4sgqkdazh1nx02ZuPBl6VkJEjy28XQ4XM2iNvHLmmnug=="
     },
     {
       "itemId": "8533234056",
@@ -675,7 +423,7 @@
       "niche": "Строительные услуги",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "DlGFCz4U180oIU4CZ4aIkowRnDihQrvitoO9245bb+ILdF2cXYlfz2G7kF7Z1fWWYOpiV1w43lwm2rHEwdOhccHhW77251PZvZ4KrDsjIEeO1V1LFMGAxNtuOsI5NamAB/W4H2kuwem7ctTWmT+p3z36KyQK9TqN7K0+4UjniaSAVp8ctpD3fMtp7jj7bp1XbTO7gXQ1uwioY9Yse9+0Ig/b8ZOZ3n1FxJlD573rzkLYgf6wPdWnpYFiBpzwR90M38XPus7/FKDLySKCv/N+Z0z/N+DyVz0vPVh2TfyEEw=="
+      "linkCipher": "plnWeufTBQ72ugXqOMk5B34x4hzlV2iFGbIdhoE4Z77vC7DxQlkPHS7by2+QNZPnR2wIg1AGlG7vgKbwA3W206GRY3FHSho9cdSbZInNRoQVfpzv1ch28trV/+nZVBDyk/V5atfF3tX4YkWDmIoo9/K5KKIDOJsUyfUpb/uYbdI1wQ7nBaNU5kA6VLgpkJ0uqnsWBaCPPs4N6wR0uDm+gVP/HbyUEGt79xOx1hKn5ap7DcFQZi7NQqsAnxMPUU85Z4hfeY4ATGLLaoo3JT2sRbcgCx+67EtgZUKy9Nzplw=="
     },
     {
       "itemId": "8518337919",
@@ -684,7 +432,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "QYDe8X8udixCdXfxNaYZ5Mmwd1sXzp7i3fYoDATalhwEUZeSw81IpcGl2tSt4zV1WEEajGPEQ4ippnabHKoGTC3TDTjxRCsqVCvlzjTqsuZbAjPpDaTlbFvfzU5ErebCVBdMjPHcrIBKyHogo/K4DO8yCgeiVGLs7rt/K5bnZIefSmnIjSNLNH3L24DI0/B3rCwpR2BBtWoR7p3/bdKN+5Vy2o39OIZh+MegmcKn3wot0HtDettl7uEvOij0cgLL1eNhhSZ0bHRQcYeHQpMC+YfaqpEoXhgpe0u+1bL7Mw=="
+      "linkCipher": "AO5ipPImmpjvKsXUUZBW8EIkW+iTqlRsPUD5KDNvHqj4xibQDUwaM/TPSbQ4oGmq7UeILoOhdiNpJxdkQdjtbjtrHOzXPIeyRT/bAFlweEckoa6LY4g4J1Hl7itPxzAmHXoIgguPebz0Jz5Yntc+Ks7g3ozCn3lCWiqOw+W+oTbDDZKKWddHWyavYMI2Iy4AiOi7X4cGKIjnpNWlTDTZr77e9sQ7e46M7UHy3X/Argza9Fky+L3HNOunJRYMPpd+R7J/XWijGu+jFDW+4ABoH03SFAyrqOhWKq2cDUb1Jw=="
     },
     {
       "itemId": "8506067744",
@@ -693,7 +441,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "OnTB7cO+WkmjMMlATItqIFrmUjImaZxlDfZJDXVAs7oIsODfHd1gsGcXrS8LXWKD/TOLhapYgHynVlR1DOgy08kDlqm+VHCvTSm0CD15KQ8z53qII1GYlJKvue8/eUVHkRjL1HZewE5ZaOXGYxDa3TCdL2/gTb8d/h2wI4BuLrrebdLja07ZqGspNYoNGhAOuycVUaRCFavJai9xENDT/z1lZ0sWZ51F8xLHtxsEqEuMSbi10AMPhjvPiXVzc7E4K94QgbEw/PW1pL+MDY1UMp0ExWlDJ0UQs+///4087A=="
+      "linkCipher": "8+gbVIFZ+Cx1t8ce2iWCQ+SMpi3oaWfI5Pjmh0rbr8WDNFYkoLSaqMthFS7CtPvnut62FPcyHrxiV5sFMbloT2SGfQR0w0STa4GCzSj4u8k8yRZ6jdDoI67WECS+yTrM4NMlZGgMXRfO3EBb618YS8Ng+gPvIJ6zknCQXe7g2Saf7VJfursPWNAkl2wlWs6Jp/kzY2mn+qm9D//vYYqG5mvupfJXlaVAmlgmBnIhCiF/Fhxj4pOqzyhPItN08c7+wG/nISt2r8m4VW5X9NAtKLlENUyFwIlP8PBk2eRlmQ=="
     },
     {
       "itemId": "8533657890",
@@ -702,7 +450,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "NqEYPk4IKoPFZqGZTVE4LwVoelpMwJ3QTAiH/y4Zt4nPhFt4ITMm06P1C6o0x1a13XmYWDMZkb+w7WV324DMf20vk7N0jRBI3nQiTbxWzKVtwfHcZRfK5PDup5wiIoRibMYCU8+u+mtfp5YMxyLzlOwORB5IUvDX1aFndZoByjmLZZBGmoJhGwHKZrAxaGyEw5Yc6r39zY/gdbmDkzi6Om2uaPnpiASw3ZZUjbvYWQJ7/KMCH3MuOpy2IyonSOvUTLNftYZkve6nwVyQWkvU297S2TIOFvuO2fHu+lnGbQ=="
+      "linkCipher": "MpC50EI+chlTc7Gpx7LyQRD0bxOi2sh7OXu/hyUQYhdXrRwIFXJbsqohwXbwYSnm5s1C0eSBtHIKBbwCVRbc9lFNuCr4zMJWrc1vBF8sU9tmsV66wwJuhlnuLk0jqlMoiofNfdkrTJICJdgsRb3Ne4XhBsFexf19M4HJRhqHo17XOYVdoM9kp5dXU906TboXkXC2YKd9p/W+JlIi4i0srgsVIlREeOV4yyBl+d8pCDj7RCfWXk7MVxWHi4n9+qAcuzvkg2OgOhJcCijCYxsANjTl8VcL9GLCyrgcGNDr4w=="
     },
     {
       "itemId": "8518680629",
@@ -711,7 +459,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "ydJcET1vfNAApQCq5PucIbm6J9IeE+A/sYMMYFej0ttWM//NEoEKcqyIR80uPTvbGN5MrArsDQkUJavBiv88PeIC6aHo95UtOQKYRw8DlqihJSRoM/zASo4KacFgjgOTrmJLOEmCjqyXl9CyqktKtwaJlWO0zScvnC6Uyd2fmbHrHSqHVKgbD+I5iusVktPi519UZdF9IelKFr7dBBz/Xa9zFqfUNJqnvnywa116gFkeirzUDr5RGPhtjfJABjq2qC5oMlM3CP/Pkd4V96iAFLpAcY3t2xRwjTjFJb/CMA=="
+      "linkCipher": "Az+I4BDinG6EuEnGIsHlJBS/u1lRn7HtrusFovsweCcBBqGOexECXW1qQJ6KxH6eTOXLdJii68Tq4NabtSSVNpaYsVW54TaThfHl3qTUsmtOqdLlMP/ZeR9vbe72ZC+7+h4vOAO7Wol8dLykvSikZRS8cgjeP+KfnBjlC5F8aR5Mp77fznbg+qzdkGEV7XwBUD56hTMr1sK9PuoTmLFoZdSJdSYDZrtrjCrufKiuH2OsZVPgEMx3YErE5XgVJYDwdPPzPFa50SBqGsEBKXkoXkrLFpfPW3Jp47lgwBcOiw=="
     },
     {
       "itemId": "8541467263",
@@ -720,7 +468,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "VFEp/Aa6UilGhdC8FAOu8Rf2iM5lvdP5QeHrXOWIY5jKLyB+3jUeN926gee+rNhRs3T+/QDXgW9iseBkPI7DOonLe5dU6U5RCaMPtdNGV6ooeXlAh3vgxkeH4JrhXk3tkQMPaLYsh5QvyER7RoBkrWFfk6FanMUgtqK3PXmre/EiuZpP0+uCU9DadpuXjzXDBJP7MthiEQCujP34QKcLIz7ojAbxn3213yUnaCZ0TDIYxwA7fPPfG82OWxf7i+f159g6/baiJMN+v9PoMrqBeLTjoeC+Vgaufn+M8aLzcQ=="
+      "linkCipher": "Uars4XMrc2QBNt/GhAr74vYnyqv8kWITthCTVI0JPfb+AcCH2D1y+EijHL/4tSIoGsvMmMD3kSGM7JOUaWdibQGnndNjyiUymmODzO3ml+RAXc+M3DxOrMak6YhpZXGi0y7UZ8aXv9T/tfgKf7DxI+0mbDnwd7L/rq69P9fNEst62anjEIoNxdkarJsq80dDZ0g9I7sIxfUJoUYtw4YufshSWCOlqoM1Xx1HPfRnjWXyIyysveg2wyq6I9Fqaj3RnovjSypze6AnXqX+5ozvINRghnq39ZIhAGLNfpEiPQ=="
     },
     {
       "itemId": "8610789479",
@@ -729,7 +477,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "XVnnAeCVZ3UN0jSJTBQjWhZ3tSaTQzr/HXwUoGr78LMvGjuuLalK0QoaNgXY5vnbEV1Y9trgcFNGagpztzc7VzU/dMsHz1SAKDP2iT2AYo++SdZSIbsffSg9OpCrorcdwYr/Sq2mcC2YSdJMd84DitCtt8cRdW6WKcjN2BRlB+j7oGKyd22GJkw/uw5HPU/PMGs8l5Yl8S9Q+DGHaHb+/AZW0Me8qrWQTLFfOwCnQz4VyNTnXt+7OujXGAvSnFslybyg1G23P6cHKiKdqKhiinBz3y49N0uZ1vnBv56DyQ=="
+      "linkCipher": "uisIaVwZKeuO4nuMzO0+9ZqCdIQ3jydrKNWKAw4/X5w/NDWmU/8AL9ik61GPUeTaPIxCYiak7ArJIaCOo5dp38PPrrHSYzSM/TNRBJLw2nBZgtIs9vhLqSbpwcmtMhoxhK7m5/pYukyLwBaovaYDQ5P5NqH779/9CnWgXI/Sw2B68Y+aiu37AAlap1K9ROlsoP2KFSMk1hrtgJTj7ETHiaiilrsCj+pWrZAfEO9ewPcwK5YdiwlcvGIXSChR1MieRxA6N39D3ahrAttcPTTH0+EinkHA3qHwDFd7NT5Iiw=="
     },
     {
       "itemId": "8460593677",
@@ -738,7 +486,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "gwyoYLkmQFjCFWWGEGpExfT6nMEUe1tmKzbv2lNi34fyVYFbMOm4PEKxxqBU5ov/LWJlN/sfous9ZkQlDVWouIw9TCsg0+fFKOA9yCq4ROcEVexAMdwwgAVSsx1bLKoJTO9XW5Dofe5VE12U5IKPIlrK9rOhu0LL/CfNgYm59WM+4xIF/9NKCOduYGKEwMPH46OG+nO5gHtsPZNm2a3yfahqMYTyFK7z0ZzdTMwx+vVx1wo/6kMiEpHrhDRJZGGIZBI8YBmOiYOs60nkgR4Xm+J8WMxKJkN+Hv25xF6+pg=="
+      "linkCipher": "P3M+jmp+W08HImeOZeGinxvWN3ukQGeHKmkImQx8sZrtrBY70VtKhfHVQ74Y96PigSNS0Sdi0zicNSZZDLxG4uKFU39JSdXyB1nhGM/M96OnT+tE3ffk7gzr5dgmuBZ78anRcm0z46/Bf7I3z6LBxxaWBrNgKXLQ2HVAl1ZB9qPDotULqGy7gTbArCBjc3mcqKIceP91h4sBKd1GqzAhtWihSiOsRTz4TwXKz+t0yeYVWUauNPsqd3AKHnA+Yo+kxNWMfYTLUdC28dsiggUgAtppEMoa66Ta7Ayb6ValSQ=="
     },
     {
       "itemId": "8466772431",
@@ -747,7 +495,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "U+EHUAEa8izTbSySf1pehF8DR1o1RMrp/VIngQo2bkNKIlGwO0IiYx6kkl0O5utw/hWK1ss6koh1w0qiCnkRiMSA9GdbFT3ciUl9EcwDIs+j04PZxCvOe0lsyDvyNXZODWKTkUkX59Xp+R9OZIkhLJcJBDqCvVIF7WViODmmsMM0q+sqZFUBSvL9BURnjNZ7tU0Im/V4omi8eH6/EptL9ZCsZU7rk/NoynktXd1UU/YAMP2QyfAHrBCXAG8mTggIdornHFgHOhH1pyb2y3zR129Zedm62CTp/p+U3Qb3MA=="
+      "linkCipher": "CYhOHSJl4YWmRKxvspR65D9d5sDztxKsDjPUYnvqTAo9C+y9h2swr4Tj/qseEg/VfIJlGUy72u8uJhUQ7Y/uc3mHTWLik+EKQMHXm35viV/bex7+4jxbTxguYCyRiOhK/2d5OnUBt+Q0kL/ZDM2RtQvIX9BQiZHnS81TK0ZPjN87ftLmHIq4XJE5O4V9l6zwjoZAr9tmYOB/17/KegfVJXXu+gl4beQUcqqRzlg4EpOhezrvz5eZwiDVrPJsawZTGsKxDmElrCMFjBJ2KJE/yeS9saNsZEAued6eOxDQ6w=="
     },
     {
       "itemId": "8466504879",
@@ -756,7 +504,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "RhI3mYWisr4kwKfW132+EZ3oD9Q/oaK+xSq2oVk11O2JlsH/SwUOGzSzJWbFwK1ZvqqC67x0xz7xF1JOGn2CEs/ML0nZ6bbheCy8ccralQI7729q733tj6tpqJWEuHfbQ5PneYsfNWT1W3DdHle1fOPBe2AkxsHQGGqsD9h0CPy46kiT2ul+BIKtb+Hlmu7OL0d4+lbN/oXBoKJyp7DMMp14G9ymcjnJYxCknhikBTzVlpp+9osK8nsw9AHd3h7Ul6BAcZMdkVEsgCZ3n5+sEu1zPcenI7lIVJpCxdeA7w=="
+      "linkCipher": "oQKEHxgoHu/guT8Fz75TCBtO9I6UL3MUMVeuDUXM+mBj8oh849GwjomR67ZsZxY1eEp/mxFD0Fe717ohdDDnDYnUiMxYampw4714K52HmE9TsvgFA2MjC77D1T8BWxMsVLNzwJRYJPfL9T5R7D+3J7WVIhGhEQ3kbD96mG/Q/0t8lOQwgRhdKrmdC2o3O6zfFaWYfSclHPWBS9BD/lMkviipKyVkqrg4m+bOcGXSPMJWnCM8lSdZFxEPbzopsu/4wOyTkowZ2VUKwpYOuVW3lSi4DweqFpcuL0omAQRnHw=="
     },
     {
       "itemId": "8518007293",
@@ -765,7 +513,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "4yA13KLhGi8GGhP7mI8CcYWXoYusJJ8ZKcTgkTlO+r4FhZbKOV4DVZBjYuigPWpdKwDsDBhc2sRo4NpGEL1b2t/vfGbZ1Ivq7LCsMTKzpHaXbmSfXAX9q7/rr1JiTNfEkYcMZW2cVMGE1+lPF4/rvWCwaT7LCj+rfZ5Lgc1/JeeLO8rZ84koB33bgl9f7lUWMM3qKVY8ZX9gGnhr7b2bp6KsBNtUlsBSd8mw8A0sUHdJXEA2ld24YRtwQrk+CCfIT1j3UTVkTPZE37Y7KOSmgx9w0CRFBQvUe6lyXfwI+w=="
+      "linkCipher": "57dNGKIiQMO3BjEqJLm4D0+unE/5ukx0tx2o8IWT2orElksBgd5rU/hsFdZ9VRVZRxLTHq7APmY5SjPzLfMZcO8rF1iFmRNW15Qd+CYIwnZTcUl6zl4ki/dYwoPzzEwi6fTFCLcydoXN8Jh6n2eEivllFcLoI0w7N9HZUV4PQ88by/zIPLJCyvcVsiIUAuGseSEGzaT2EVfvDwoSq9xZ2CnLGudcem7+gk6Dz7yAnXhKr7Bqt8fHeMP8tXFf0u0fGaO/AWxEKF9uyBDyJDNhdTXsM7aA+UQEBoOYY5jGLw=="
     },
     {
       "itemId": "8617451897",
@@ -774,7 +522,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "ti2OhBrJUOWXF+ReJLCUa9e7J8tNlRb6YJIO/ZUMuDZvXMBUxmLwNK59XEe41Zj4bUUFFAG0djVzAlwIKUoidCMy474enjoCdcLYxbhluVod7ibL6R+jsLGAkYVX6QTDxjOcstTQiVZrodxG1AsdUmkyOmoXwj6A9NV8bDe/S9M9U8xaWyjZicnqg5NPnmbj7/NJ0Bp+gd4U0dXrIiWbDv/QIWeTou5YZkeN5VIPBj2OKAK/X/bJCr4XO0HD87jPegCUN9+LEICbn7U0/wgkO0DntyV5Ivbp/1Xq2vWabQ=="
+      "linkCipher": "Iw3VdYU0EPpfKxuo3mXKanau0VNnYXumMj87kJ374d6E1m34ix+6Lf2DWxalZzsX+A0G7HSwjGqLTUWguwQ1EIQasMhEncsXTGSN7XuD146YNQSP25yWqP32r3kdaGh/KNOTxL41yMDk+aKi46/YnXRwu/p+0XUzZSawEXpXggCGvAH07WbZlHHDM3MidOOlaaJOmV7TmbabRDFc0/MCxfnAA3JYmkRs0wx+Sn2Cd48WA33grkrNSsu3ECT/NfYl3B/7yZ+8s5Mh15BgblAFPetdv0u+YhLLBCr7sCoYeg=="
     },
     {
       "itemId": "8516736349",
@@ -783,7 +531,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "WFfGZkoZOZscW7qAYd9S3BbclDtUDm+1DQ61gPZXv8XsiOKJZFmHiJx24tb8Stj1+tpj6hgtNMrY73cxJjT+igYU0PIivjHYXAzMkoZdnQuuyPlwV7EUwwvoocilQ4XUkwzSSurCEsVTNeDVpWMpzzV9+aSdaKdi86qgDNVxgqKBbVcVZhPlO53ZYR8H2rJh+VjTkk0MStXwTqjnYohRAmq2NX4C9xUDZpvl+QflQ7HJRYAgo77M+Sm0QDgDSXKApkAWdsCsfTo2kTxz1CT/6hSHS9NQBj29oy95kHHqlw=="
+      "linkCipher": "C7HmDCL9JcddNOgxsJ5wREVfGkUj6MgYAXTA033ciIFQd1CcVij769Q9U1zPjHkDn4csTaGhC2VOeAzyszR5I8D/XMKNYL/yICEomCtaHf3hczibIM1x4GZvf0jRrp/z1+E33yIlM+7SeBlPdXphfH2YXeY+Y+KcqPUAzKNGLnGmkxQNPKyU/IHXGW+Cc/8sd69700hiZibzMhz0AtJxkW4K0Ekmgekb/NQ9E73icVQ8lHTjoBUOBmKgKFPXjyM9quGVL0heLQmCGkG4hJQjmfPUO35BgmV7u0O+zG648Q=="
     },
     {
       "itemId": "8443402939",
@@ -792,7 +540,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "2MBdjKAdIJ39SKdUUCoYW4JCxgM3A5NPfxY33WG9KYEmkJOU93pV9YI8oo46iUI0FXclC/FYk8p1FchNukC5gDKuqb/rC8gC9OsoWxg1G5lQXD/rlQegStUO9XGDZeMd7nBulGbOoJdKvY57b776fUB5RJEuHugE1azTCea+tKKah11mA3ywDfiLBJYDbAt5HStXvheSHEbYhXALZ9kDgFNfUl/W+9BXkSTzd9jpSeD/Vqa1CnIKVjWVutii60rk5RdckouWI/D9u7wgkIm+/H9yIOwndS28gPJCyvgNWw=="
+      "linkCipher": "zUVoms+Yy/WOnCW7wVln13DNg65NvvWJO6ylYJp6gz24vcfnLtZiEj6qDRRbQkXVv7e89gtsFDoB/ZVTE3QNLc6aJod+faLS1kOfK4evTA9HYWCuvZskd4bMVXlbhjnmluFKpOWKc8xlDqkKjf43RQzwMbwL1InX4zTKIp/Xbrci+LKwmgY2eD8y6WqGA/z2nFsZ070t0auLNvw/aeD6mTgF/YioE39XA2OY37iLfuubWQg2Khfl5qKMTtsH1j7xSj0H5EUbrnr39aAmlgHVom7gVQSt8Aj/TSAw/Vz2pg=="
     },
     {
       "itemId": "8494099651",
@@ -801,7 +549,7 @@
       "niche": "Строительные услуги",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "e9Xrro12CJaCMQK+GUNOzRYTp0ocmWbOXAfUlXznXAFEKgTI8R4cq4VzfgsmG/up4N5CZwKMA2pPjibo+Cu5JSbWEx9yXz2n/RP/aGb8T4mSb8bUpsGp3lo2/mSc45TLxY4PA2IeTb4VO6LuHfG1GZzT7DMvxfH9AI9a4pmwDH8Ak+LKlkQMsICj80Ik4HmuV/qJz2Gs9LUhm2G9l/AbtsYu4o3EZlzIhCCIcpGtxWkUe8Qv+5XearwpODxwvMrQMYxEqdKzxGc/Fh0dFyS05S/++IYxN7PGoMePB+ZhOQ=="
+      "linkCipher": "BRzjX4G0cLsdBhWydTaqHUO/J9i7tCbLYB83mFIQHoapISYLxDeQHv+JyfZXjrE8loOIx4NASsQFj2I17qGV5neRV0lyPg8uiIvRGSozZgZoQaLAeYkw2RsuTDXjoPOVvL3cyed9xFXMwYlsCwRkcD9YBrIHbPP/srZ3tRMyWOG7JNRxK5EVM/3AFTc7fsjzFx/y86M5c42Mod6dGEh1yEoT97IpF7c5+mQrF7bphvUPfIaEq364l1oHEIxDN7rFhdJqqlT/xgOtp7FiQzdYudOkkBq3EwXKsASLvf2RJQ=="
     },
     {
       "itemId": "8468659718",
@@ -810,7 +558,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "3pSXAP1g2F2k068WegmtzIBpCHC0U/XyF16QmcS7lz9iOYyATKg4SUAlWC8oIN/TBM+vRUeTcyktQVwBovhjPt1DfrWp5+2t25XG5b99HbiVJexkMqfPPclPvh/SwDwAAd8OFQCXP0dKq7h4/Z5+ZbaV0UYvfcrauU18uXFj9MDYnd8/ZLr53rG79/j6fkHXxnR/K54mOQrsrAe06/0cmo7Q391LEj0ALujo7Qt5A7KfyZoTtj1LFFA4r1LYk+2fDbvWDqmynIRE5gpdqi+++oMoHODl3SCRnqRRD58AqQ=="
+      "linkCipher": "zPUf1biOV+U7DF+6eLb0HqWvUl8E7erbpfau1w7gM8b0RTk6DJNrhMku9VTXPfF0NPYcJ8pc63Yqz7ZpTuapSh8MLBcZK1Vydoz/sFeoH0GoEX0Cc2/Y6OblFi4B598669B2CQKv7kD85kIj5YCkYfbwdXSArnQ09+CWqcXAaPiZsKMzoRZlmobclzi0ZmHE3d4rraO6SU5O+rcRx++VtvQm0f9tSxp4lgH2xlo/HoXb4GOEWJ+rR52f76KxhMCP0jQaALp+cvqFa+YrCzceUghxKqVR1SjaE3/WI6eB1g=="
     },
     {
       "itemId": "8565984953",
@@ -819,7 +567,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "qWvJ/c2QY0M/s+wPgRxdWEGBTGNuZaLhwlR2qtdsQyYUWxN3VMG0ywnlCZuL1uf+lrnQHVaZEoNwtikA8vtxS+BAmurOwgEBucrvjKddSZrJ9Lc/IjEejErcqoIONclB3p/5QDQswrRIGzXMLPkt0UKcpZ1kW72hqoTxw5PVVghQa81ZfFI/Y9ZXbEvbmBfHIaccqpcDOvHbyIUs7pxqskwGfPGqFyLFELeBXEfaiCLMCYxpWgOHmg0DPLI3phSKkba+wnyAQ5302Bu0l5agsc6pm7M8GQeqgdKwSzkwAA=="
+      "linkCipher": "Tb4H/JVV18jj0VXUX3AbF1h7+pzpQz9NnMFoFGL2YF26hLSFqdOnuYXSSIKh+TNYl99QvydCExuuoutvWM5H35waMWZk2Uhn9ofyHVFwXUgFHyRSHv4IAzXJftMnmYThoWC5/nO9RTT8Xx0HTJKS40abGRHe6lRM5Gpg+5shk1tvWj5DhgUuqdDHj694LfpJ3mp7sjBVcanS8VBOvm1stRIWm48Dd+1rrw93HD91fmulSkr3J40CXA/T+Hz64Ilb8qh5FTQREqYG1DVAHBO4v/x0kmgPLjgXdz3GTUdtHw=="
     },
     {
       "itemId": "8613274696",
@@ -828,7 +576,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "EDu1eBSYKFgyUt5Oa9DVyQyO2OEUUgqTrT3UdOhxXZKo5KVoi4bLlPQgyB1MwXnFXnCuKFqVrAiYlgYfuITUFHv/Gfdxh9t4f359kCsQVaF8NbDTyIvMBA/wJA5LDlb2cuPKwds8pGz8LK5LRxAJ2G0iGUpg98pz+AxKVeiPce8nbFdpDunhESFb73bGZeswSLhlBYzMdc2hlxL1T6PfgvwE9Cpaa4cGtRoij37UoM4MvIjpyPIH/g+bOjgiq3hJJ70ffORsxjXdxKa0YlvxT0UOfW1zOorUPy+0wNNlUg=="
+      "linkCipher": "hYEU0/CQZBFkQzuS7XoGhIp/pP2+A2tORyDhQ22y/PtAF2yT2IOc2+OVgpwZWaw0/KpnJgBYRQkLPG5AC7RVxAgqkEusF6DDPWA90YATOmTv9DsTCVSWjPblvjU44+mEXBWsuR5m9RVmHjAHb6u370Gwa0OEzkP9RhvkgKmWLqCqovCpaeoseA8RlTNIG8m0JSBSeWrxeWAxQKxdGZvSXCd0fVKjtDqSYl3WiwS6H2TGf/6YKDtoOeIsQ+p1y0aDVRBPqh6e/ETBw9DK+f9vsuufEO3agdxLaJdnWf+pzA=="
     },
     {
       "itemId": "8670951061",
@@ -837,7 +585,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "EWrB5FV5wl0ldvkhUf20hcLObQO93Y2Td59IXWqlwgLLGrQ1rgDiBpBMOkondDmKB/PXAO7CgRKj0omHyoxcSBYoKVNI6SYF246vWapw0QQpZU5XF5MhVEdS1QDK8sugtzSsQaqGCbEMQEncJqO0zHtVH++CUBJ8GZbgJMYNFVzfSKKyhVyHbRCuIIVJKP9N7aRiafqEOcGqtgv1Jy5c+dz/S1E/3PsslZ0OlifGIOMQtxFbwQacYu96GqnMT1qzcc+z3XoPpCFRciwGyb4tGODxwGdEtDVAFh+m+y8N3w=="
+      "linkCipher": "6La3MArfX2m2zpAx7wXgPEd72BAIU3r+VULjOkSnPXdU2clM/YLVwdiVRaQsUld7tUnjn5clqmIlDjHtb4mciVJfy092Gaz7OSI8UTdltag/Bi5AVrzMRM+zB8dMIGOqiQ3k18wQ3X+1teU+sMIPDfUacp3e/xaRrJtM5B5y+tqdegCsAuF6FG/+p3EFSHRMg6wwKxGVdkj19WIP38kFyDaP+6CSd5PpeiaQuG40QBf0GlsoC0Oa31lUWEHyJsrrBojLCkGTEHT82JAIs4MKTDMVNz3QtEU91lScipA5kw=="
     },
     {
       "itemId": "8460244205",
@@ -846,7 +594,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "v17zp0zOtUSrEAwh26tYXpMl4fdvBT1uMuVnJOtEOG64lrehouRldmSgMZ3fXGMt8ZQVarxVOsT3qWzLtYbASLi9A3vej0KUJyQbgBE6htHSpNhDwoWP7dUwelBTg6XwXD8arGGT+bpkLeh8v7HSc/q4wry0DxLdHDgecanyaazksL6XouGqiznj3q+aC/nfbyB8xTokrwYe7yD9A4C6uEuP/W7VE0kTuKk/boI3iStaBInp9h0GX8DyjYe3pKQ8y40wo5NGJ0xDf9yiPlVEm42g99/Fk1oiGPmKEsUqbA=="
+      "linkCipher": "SLP/rTDbqk5OMf60JAWuVWRaWbOQ0Ut43oFvrGDUkFokupPAq2j/RgcuRUsXrLMaKy/YFQJ/rWv2ITKZQAHu3jf5911Ixvln8zFmRirRiPVEpu57Sn9mFAV3hB+vhxoSuJj1EhSvM8QRsYIjL6HvTcHJk46mGygmhKpAnrmmr29yZsCm+7fCfJ3iUewBcCyWb6E9cLdiU5y2FLhmGK9fwRu+XgNhzPAcND1XuiOnyiIL8LklSN+Kzop9uYm0oA0zw+9/zS7kQFLiwb4YOBAEmbQPovqxQlzYTNVoQSc55Q=="
     },
     {
       "itemId": "8510094166",
@@ -855,7 +603,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "tw7jUfn8826LKw3SVDtMxOvOCf23AIOuTHDHoOnlae/khfWX8V5YAz6Y1+Bsj2NnM4qSdri06ZsNIvo1YtPTHa04+ixiYHk/diCzIo7FUsTwtMkbxQM0r2XDXS6nx++p09MRCSQLI4MQTpMh69TjLIXWMxTsDMNYb/5EJJGjlNpRkE2buLlRV9NcIup/oyzTcSx3u29i3TYWYhEeGcG2wyj405jrn5ko9UR+KE2++ZYr/mGUWOYOnIXjbe5snE4ISyfYAtNxb7w7YJVhlOI9KCYeykDqUgOKM2kK8SXObw=="
+      "linkCipher": "wrNNxf8oZaUUi7EVDMnCazrqn1Ek6VaOEZraPRRKXACgOijTz8CSnLoVxTyZsNUwRxS0d6qGKjmMYFbFpPGGNOyMaAwvGfQ0Uicso6gSgLPmr9bdzBmBVjD4qbPbG9ZVqO1C+bTNov2GJ1UNvHms5NX9qnmzhWJQrP32ksqhKi9MYAAL/1OffHT5OnWCAxIvag/EXY7WBG+4rJOmsbVbCRFbpxB5pKJ1rm1umj3gJLW4vqlaYDAiyz9I//YCtIIi2IKK9MsMgsDnqOIVoZB+w48PNvLcAgiX2jrzP2+Jzw=="
     },
     {
       "itemId": "8617479447",
@@ -864,7 +612,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "SB3+IKPxQig98fEThzqNabzxBVmUb5yT6ohNwkvRIlrv5lk+chtQaP3LcAGEq0HnZgpcY8A8s5VcX2K+/te6nNiRVExuY7Eg3JriktISPr7ThQnSniMLdhdK7P2/1vp19AlFHQ9YzjIM2KohEKdyDcYTW+Pk/nZCtquCwh6Zj7UeyUB6Iwn+ZMQ5UvK9IX/wC8xRPpVafn0ejqOqYK75ZmhLQEyxFU2FQ8BO0PPkVm4CWXZIV5VzMpa5xcRRrrgG92jtl1sORbglWUHlecq3sj/sA0WBhjX9BCP0OdqZNg=="
+      "linkCipher": "3OYVavyhgQ9CCFDgBGO5YMpCvoOhPjt6f43mYOtb9Xsvebz5aYwjaslf2Z5Yl+/F0tsVqQAmaPIB2v2S0SwpxrfBkhKWAEyY59e4fr8cXEHDD/Jhmqm0StsFDs/T6S8pBIiHdilzsPUcoHGUT8CElUa07CCqEeqvJIJgsjUJB494rZVh2Vnr5NmkWwxP/xH9F2OB/PWPy3rviP0Nxb54PzR6ZCVXmxI2AYEQ+vuiBTabASIxwraqhbG7ArNex88mNC0lpsHauS+Kb8kK/W2DHD/HA4W/HKI+4bp/SqtKFQ=="
     },
     {
       "itemId": "8673653998",
@@ -873,7 +621,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "E4WtrFdKXSJpm5d9IZNIVGejNT0hH/y+06v3xNA22LoAoM9b+H6xZg8pHBKHWCrvFKaeBIospQrrlfU5If5fCAJm3KPXomPyiefKzkR3ocq8n5ZIZ0dc/GZVpQsyGeW/zuS9l+BPo1uDv5rnYc3ElCaZO9qI/ss3hZLO71BkrosdIKxbnofnwrN5zAjkPS1oZBvOk8D1/kkNzVeJ4l9Zv2+hIlSeapuf7YKjU9FOen+fiKNjwNhgbZ2ZjjDAM23rw6qME+Nly/izdLweAlaB6vX+I01P29pCC7LVbF7/+w=="
+      "linkCipher": "LZciebIv/6rGVfSGPR4WapQQ6hJ4igccXaJa7rRWz91nDWlgr2ILyJ3tG7jEKZgyLEpmFoXJ1cwLu6YRC97we9uSrfPpB5Q/0HGP8ITm+K+dp/wopLOoRMDqXXMOYo+Qe9Whi/2o/xmcSyNf6U1ZCPjPChz97Hloh0CbeT+/NAEvqYaSwKqfWqDgJjcGCLUVeLPnm3SvUPNytdK0Kzyh/yU4Vg7o5alA4Ggp01QmiNyBXjiZuqL+AyoT1MNrjck6xB4NmEUICxIekohNeTTCPOJkWZHvIjyD37+v+xSTqw=="
     },
     {
       "itemId": "8586530916",
@@ -882,7 +630,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "BzGD8WjHTfH6O2Njr0LXUgO04rBcGiSkm49P8tp4osGFJRSczpR6nr9xAYQluUt6Ki3km2NhY7EQ8XdsFdYWGIg2bjKd3FmcHT7rYbTQn432gVq8HvI8Ruf2gmlT892gN7mvRrvozPijsGnB3CAAKKTQGwOD28wFQQ4Y/YT5IdiWfjWGpdaj8WIXgds1KCBE6QYKjUraI91xIKVH8eFb+dZldN3krxi4R0u+4gMBnWDf4ZdXfD8lfjryceEjcA5FM8lSdAtFPxahUQ+w4fxB3DB9bw2zXcdnTeIS+CweKA=="
+      "linkCipher": "kQosrus7IrUsHImd/HN5TJd01ryD+OtuzpJSbTtmzIMbpu1M4G1HXTR/8O7w9bAZhKVDWkGJw76dtRXHXLbnu1M+Xn1LZLeqzoMDQohTZ5hnBSHhdVlaptraLGlluFTnBxB6DlgLrOgM/9w+BtJXQdx2fIres4w9FfTqK6ws2Eh9H1vulTRKzV2jYelHO4TrB067b4c6popuxJZOnWEITdx5wOwHRGALhT8seEA3YrtTSxVMX5mfD1mP4Eic8MwesUrFai1RROgVPm/ucFGgdJZBEJ4mkEXePa9yJ6KFhg=="
     },
     {
       "itemId": "8509937473",
@@ -891,7 +639,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "q1qJ2GteBGI31GCm4WbZAxYsCRvmZcKaY5w2/Iox3kll7JiTXY0oC+fqtrl4IpSQV5knlcNNJZMBhA5jqI9mXx/M6dNJFH8HtDM/YbXIbqRXMi/pz11eEE8+bzBUAf5fjZySglY0vmJYZlWL7lnF9a2MVu4ZY+4UKg2z23kYSQleSdGs5HVO9N1pNfHmwDp8Cf+E2A9A1rgLKeaxxCR7RrQWEHZnDplth1XwUVGDqsCmTjkF2Bl8MXZxUcoz6tEzYKXUTwxwuedDIykRVuuJXg2cBPwqMbe9FAJin9Im2g=="
+      "linkCipher": "3HAJJcYN+dQuMUTgil6BZnTfpUBpC53iDVTeAS2cq5grqAPLJEFE2py97YsHRqCWLgZvpssPa1p0l8DXuL+B0yYHIzfnGPPDegBcsFrRuRvzEvF1GFVnMwAoNt9GiynB/oc4ft4+h40fQmDng/OqG2l3ibv4YVqyBqpUB8wEd2JSSmrtMJhgvfLwGRILR1Rh8780FCoyVvcTz2B8PgN/QgWv3J+706ZxsDOSerPz3Wim9Zmyvs/ely7aPjoRtxiYq1icafF1Hezn3gKhFDS5u8EZ5TkIBAN4hHr26uxIkA=="
     },
     {
       "itemId": "8595511914",
@@ -900,7 +648,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "qtXSCvcHb7pdoznfpMBaElN09iS0n70cyvnscsJr0ACBLIXo8VawZmr2qc1UCFJmMrgdhWoyR+R6L1R48G6WiJTyhtryCWDssB9AGsxE3Rg9hlPen3FwhNzXHpUXnGG0LLceC73NxCtfo5VfJ5wzdPeDChb8woaATPoR6RgfSSi9Kfl0UMFyS+lZhfWo7mxSZuDA3LSw0Dl9lXK89RbqmuSfI7nzJRLmjOBO8UptMhpwwK9Peyp+cstAfrbIm0ug8f4DIoyk1Ybw+QntDm2SUMAloiqbAczDOO1uSGCaqw=="
+      "linkCipher": "fDlq458SFA7EaKkhKHPMkbP1bOO6N2Vs94ontpfwxmBN5lpIlx03ROEcxV2Q09iAVqFAPhPWngdd9JJfnKz1Ol2j/2lMLGTilaWjkCw2z6mmpnPAMAoQw8on+LLlShHt11xiNsQC1mHS2zeZHuDUDep8e1SjLiryijnr4atgxkROK2XEDL4FYkbseAh/mLLZSfRcGsJO82UbmBvwFWolmOIJpe2NZr/9js11MBfACYnzBYYwjJYYT5GV/PcyYQQQqv7vkGH1bs6pGqLkE6WnhrkIAlYpQkJn8n/6xq2UaA=="
     },
     {
       "itemId": "8468814214",
@@ -909,7 +657,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "YXZG2WEO57gUuCs5U/ditQDA4neqBHMCjTMsp3NLIHsQFGXptjcCr2uGi20VEN/XT8FqvWNBYPHVR2bqmsr1mciBG/I2Q309LXzh8ctQr0QGMq+Mkf/pZnsFPF5UtUhLm2O48K9R1AHygWuaPs9dXRbAXIzAB+TJcHasYSYGhj7Ag3N9+r0+zfTNFu7AegLyBSpZ8kSKR9/LIzpJiob/YCHsJe3GJDQlNNYkKJWaheFkwFL5Kr1JCDed7+ipPkznv7GN/5NvzV3ZP9A9xQUrWh8DPq6XPdJM83IoPkhaKQ=="
+      "linkCipher": "bETIVA7gdmHkOUdZIht9v7qnRLikfCgE+k8KGqFjr+FWZUUcrab/dAPQROwtGAchHR/ttOkrmz5oim63ta1fgsIcQNfu+W6DysuMVIHahP7ST5bAz6EAKBATzusc6qP5ddAFvwVaQ6GkFuORoDipTL7GFNGL6lufRZsqwJOm7wJyFK/F+pntm4m5T9Z6g2chVmGb+VOtLbqEoth1pHeOQKA0i6hQDEijIkyJiMrzSYCYj3f7QoyIb+BCntULMau7/ogMtocGZigzj955T8bmhBrYJ0kiK5E62Sopng2KhQ=="
     },
     {
       "itemId": "8466297120",
@@ -918,7 +666,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "RGF36iUWlUVBNpnnfxZ5m3Ufhcd2cd6xnxpTt+iCDoV5+m+WdehJGXm23f4PHNjAl/GKTV14rCIzOGyIARZ05Md0dpMSOqFV/Xc0zX4qAwMkXvlg3yi+6GQ2PPDmyBi9TcA2VfCykhLNNTlL1gntCCDginGBo4Iqk6chAEy12gRtj3kK0h9ObYprI+ValyejtIIjQTx2fWKdeeL4yUnnIng7n4BUksq1h/i4o2/OTBrew2BgpjheHVUP2uVNSkEHIW90JJn58/ZFVZTWQUj4QbQIwXHpIBzNO2KwyLHyog=="
+      "linkCipher": "vmFRG4UguuWVGx2XOa0j8IUba/AuncCRH+oPB3CjE6aRw2SzMTR45TzoFZlhY/FfrNr+W52s6McVI1CtM32RLg/HVuNNRJFsjzm8kG4xEomTUMOgOv39YMXkvLOzzxNEGbW5POKmXlPGp89QaBnq5O6InvGRfNC0YebUbgEj3dkMeZiiuelmlsX1UFd74pUkyhNAngf7jdfcX0WxsCDoD9ZgllO6NmYxjn4esCe4TYdsjxPaVxOJTE/gJbefJNzplX+3eLnVjhSg3NvbXKktz+fDCOAPiN770zuM+A+W9A=="
     },
     {
       "itemId": "8568869327",
@@ -927,7 +675,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "bJgz8Dy0HDAIM/vHnXxrQaFc2pt1JJ7enAeHrvqzyO8UbnYOUu4UY6oCc9LYjkAia8RqDnRHgKm6V/rfXZ/kVy0dbGK5//UpRxJwkLtHT5X+ws+OG+EjbZ4+tIzGWnibYh+/gcPcuL7OkjNBiJDkg1+TAqP7jAOkRNxNIXYU9CWEozLnipWTFVmeVp/+K01YdMnGTEkbex5W38W4w7KbqXG+TYJUXigNmK7rPk5PevZXmRvK6ICP0tBNlCcK30hacRholeRkg+q0I9gmyDjRvp3Cp3KJ3L34ZuuYF6lbAQ=="
+      "linkCipher": "Pey4bfrCRW1ppjMHkIM9jOkG027Xw8/4mP9hHe2fGKsq8xufXw2491HdHY76YSPsUt0VUjInI/a9cxrUN7k2cejRdbdWM2l+ai2Vky3WyLjeNumHuYsX38AqMuPVLN/ayMAiiS5jzo/i4fzQb1s2DhJwNUxseKhFylILpMrSEaYmXsNeXoPIvanxSEU8ySrSmIvZ1wWpk4Y3S9+CQVBza4sA0Gxk1FnZ1FqUpfJqas41DEr4n90mYwWJXmdIvJKWrVUDAoO2qQ8FW+fxbXx+/rES1Mb3QCkVBnVrE8/70Q=="
     },
     {
       "itemId": "8444198589",
@@ -936,7 +684,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "caPQBG7EQmna+kglkYTpL1r/eGbKOrN5pcBnaBYMX4W/OSbdsV9BVZSVzOZQZAhT6Fqb3tTQq3poqnrC+kbIzH6cbX48f5xyP2G+iVPEQexJWHDfnhz/V+dj/JzZsvcH+d8pJZEN3gPjLB46lpiUaAyXhvKF0M112xkeN2mFydrG5Rq7yp1gusjIq2GcHmmRmjoDbA0SLOKDlLhv+czyTE4cFSKemO6aYiNKvke+lvDsYnVnCLuoRqUDmw3lFxfoN1H6d1NwERsVaOb3n8UGDNqmtXa+v9n6Ut54t8Ndxw=="
+      "linkCipher": "PNUZzkK5Xoq1aA1beDWd60X6ElOnjBXj9o/o2a66WlxCRtKl718NJD8FqqzpoXvQKlJKJ/+rxMgRI8KVbcEU0i8mtWZB4yjoMTw0kj/lm39VjBUjD2ltH4gPwnkEDS7HIkC+/NZX/8KHa2ERi3fKtPcyanEkC8fy0PIX01/3VrP+8Jl9yx3f7LFLFwxfiF3JETnt1fkG9O8JBpOorECUu/MJ/6sm33Juvv47ETL6HVrffF8C9udO95QhnoNXA6CLRPgapUPZBzIgWrqbOJeG5996es52FK3Qkwo7IZgcLQ=="
     },
     {
       "itemId": "8640088165",
@@ -945,7 +693,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "mJTxVxL2e1Dkb5QlkVFckkJA3jElAjOkuzPJPFhjkxC4JXg6Qu6Wni42KjcADHHQmNFmOBhGLIchwPUHBXATeShS0lBE7BhaJPeg0k8fs8w3Dex7CEHGaNp1rj5eY+2c7/bMDvC6eu9+IzzP0JwBQvhHpF4PPmfSy3N1YBGrkPbhgEyqSl4TcvyrfbTOkCdYGNTyUR7Q42oniapTTDDYWMlyt0pirHtlzLPAJ17j0KHqDecPpcqdcUVhtTZrlqONecWEQaeg+wcFA1irS6xFpf285CTtGhXoeOcSSCqH8Q=="
+      "linkCipher": "Z0NRoqBYashzOVri9yKTwIaGlp3RO76x6EeKB4gTFysgqOCX8zaxYHym4kb9PBUvcrCfiLPujbrWY68AUcOeEy/7KINe8FftlWnWbAMpr0vggGGjg2ql5/UYBIRCsRFgeYC6q0ldV+Qj6r3g/PcgjnUIRWUV3GunU5qi88sVcPkMwjcZsn7PGHfC0U90Uh00M5z3j84HmFPiFbCb/Iclx7Yfc0ONlpAWID2AFWA9dlLhoM5wbtRXV7ozRPEM4t37C0S6xDeydt7T/F+s3boINbx4znPyM5C5U0o8qd473A=="
     },
     {
       "itemId": "8510254519",
@@ -954,7 +702,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "YWJ5o7LrS/OfgUe7YcVjDhtka43yWdNhcBIWI9gbUhpAVbdxN2AGWyIHDBQiwR9n0rgdvSaGKI6SXOFfgN9OLodvDSa1CqpxNjifVK+sYCgvH9idHHeGgTYsn+SnLIj43yiIKNXZy21G1Ph40KkXr54sUb7iICqgFo/+AnmmGIidkulE3wo60m9C76HIDL5Thfx3sQcIdj9hpm3pmN+bhpWcNMdwNCR9OubYOehG7RBaLS5TtOsp0R92C7GeS5PZ6SnczAE/2fIkflJWU0MRLHAMK3VHzDsmAsnmhlEmqw=="
+      "linkCipher": "hq3OxOVg/6t0PMuy5+f33SMbIxtnmIW5GN0LvcH43a8ePpsNV2Uaw8UH4GJepVAq2DxSr00hOFDhMEI8mFwBUoMWr1kQR0PCzDi89N1q5rFsfB+QhfB50t+E2gNjTqisWJC7x25Q014MqommcibgjERX16NZJ0QhRkaCjEayKsEzYnwA+v0H8+B6v+S/WdXs8NR/FqwtdjZG8VqdziFwed2jiFvgiTxX+K2Y7K5laqDw6OfrgTB7h1q0WJdFY7Wu/pO8zJNh83AtyeSJe0fGVbhifrbtDajNVcwrQK2gwQ=="
     },
     {
       "itemId": "8460343070",
@@ -963,7 +711,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Az38L6Zvtp2XG88NsD5NU0lCQ0XIDmxLzfsq46+TAhBz8UBuIXWJZnbIUpr0LkDu1m+M538yp88kXkTbYlDggCm+UNGsiduq08IEEwXhScZcSZ6nrD+Am2krbyJCaqhtCl3EbP+2By+S0A3Wi/qCP9QMLGNwR0VXvy4qgPPSQ1hN4TF4pkq+6gBXKS9TSnrngIUPWqFjQkJPKCpN8EP8RqPAzW2gt2MnMK12A5b38hAkts1NIVjP0puKzRO+Vqs976D5qw9OVCWmb1Lmh9AVfPTgtrpoUQStIQUi1NFEdQ=="
+      "linkCipher": "uo9kmwDt2Jc5ZF3kvP5MdgvKmHLwIAq7RMzO3kamfxKLRVk8jcc1v8qiImWIzZOwLNxr0JJty0+5w37iJIKoZaI9JREDbgT5wRS8NabopeM+bEVLX7/qOdQ/cMFwc0I1bhw5wWjFY3abnixRk4zfHONbW7scXWYmVDDnQBylF+YuyJOMR64aucPFhkxglwIDg+qbgZTS808xKvIgtSOISjUvPiB+foUZpPu2svSAuD42WKj0ZjAn9CWfnQvWxLvwT96WEvDVDskPsTXiwf1znYz+DW0dvw79Zkg8zmJA+w=="
     },
     {
       "itemId": "8533395976",
@@ -972,7 +720,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "FtWYw4g/yjfnTfy5WIGc0i9Onjh3yeZ7cpoTbvZSvqGme2mzVeNkzrYalJUJiChpzwuvctvj672IKr6MV6i5+jeXRg2dGxFKCWsnC1wHiZy6EP+HH9Ay3eskbNPOd6tx+fy8Tm1ZgIT43moujRhGTbkoOfvDluO1uGGNSTjDCvPMik0Ms8YqAVeQHuLmeI96K5FLYV3qMcIFeQNsGx4XJfwWolQ9ps41WFyMjeX+jSdVntmFjaTVEaXXoWg3fCjq2rV46SEYLyfWHBF71qalTrxjE2aFuhBvAoW3rgxH0w=="
+      "linkCipher": "aQQKLlT4ytv13YWJag1CXhG9vywg4hG8ijNsL5pzkjAbWzJUNT9gzyh1Auity91sHtMfOqcBDLYI5L9blitR3vLNQx5UrDBUKQoQCGXVEau6GnF6FuJQCpViT+cqkY4AayKmDWXkIx14XCXoAzOpbpRyF20w675U56srk9pb8HrBkG3XGVPVBwCKkrSQH/V20kXYvjgAWvuXBr2mUX/vK6lqFUU+E/PwBi2po2Xzm/AmfX9Jmx3P9a3meESPCSDEtflcDMItvQdnb/6OUrTdvKN/fpCIkWzZGD0M01/HKg=="
     },
     {
       "itemId": "8653393102",
@@ -981,7 +729,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "bUGQTpKETYbmXDQXFe5ebjXm4TkeTRDINSLxb3vlEe5OUTKIk0ckNW7zgEqwyvEoxGQnDNY0xAv10cr559kKum4R9VP+FdQTtCpORNl4hLl7wE5zrqRdHzKcsFnoUX/Lu4uTT+y5/xLjLoXaGLziJBSvpRPwduJIeZfpTSLj0/TG8brO3nhqSCaO7CGSN0kNK8voOJM9KgMOvaRF0IQeiT6eXEqbVCrC+EhUhl1NpNQVfOFKrck1NAsWN7zmr2pskdlOY20gtGcWBTsZJ3TGNlqp5yjkzK5Mfd2lLSpd+w=="
+      "linkCipher": "8PtUJjPgDm5Ozxb4srikR2gSOX6m8DZM7PkCp4IlecYUzeBTVkHhSEkwC4KKaoVBkzLmclmaxMzR6ItE9D4qMFMSGObZAZp/F7vsBzqByrGlxlQuidOMEIgki8KkdrVcinAeqNazycBwsT+k3E8Vgnfqyu18lwAYhziCMBa6VnvUk/X1spCvtKNaeEMPpFwXdHkUfaCiM0WiVPM7vfatInjuqw4SEUkBUB3b7rUGyyg0gTcUyaCHNklaPREUQzpm5BD2dxxl3u1VzpRDLpzA5msXyqqx2eo98xg0qvKu8g=="
     },
     {
       "itemId": "8670908390",
@@ -990,7 +738,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "OyscZAQ2iXtIvJfbpOb0MLaBzDw2stKGbFx/cEAm+hGvmIEBmb6KDEAfNrzqzzbUWHFagY3S2u6+6M9oWNgSHm/gmwmU6YdR3UtUlv+ONgQR/P2ss9ztyc5uIPopea1UWUD64cjvjaXQ0s1z7A0HqEz2dNomozXPkz/rxp76cODP+G/NX5dytxiciz+TtxrdjvE+Jk5My74NIIE7NQE2kV35guceTaHA1588FrhSC4j/EYVSgmDckFaolbIhofcPEnTZVbKksPEwnGHiavyqJH7Su3dzvVpcrs4OZuxSFg=="
+      "linkCipher": "HMdZsUoCgw0mXxRAgsurZf5Kd7c7huKHpim0FE+Oq2BQnrsKvp6Gj0Ii+40G4pEAcxf5T9O2vulDVBFGT5UTQp2hm/QX48yYTSkt8hBrA0vF+yncahDx/F64fZSwQS0L+xh1GlUWp1hnOclwHtO9TsvT9QBiyMJEJlr8Wp6EWIAlzgbRu3+OaztkOXpSBdhVW5prM8TBt3woJ46ZuHbp87yBWddr4NZk8F4oMCo9tZ7BwOJ3g0b5PVfd5K2Pi10+w7YcPgeZzC6JaEAjHklzoKO7moNiFHnyc5PBw1N+vw=="
     },
     {
       "itemId": "8506817365",
@@ -999,7 +747,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "d03cU/XNNy7GtY7Ieg/wkhl/VDK1/zE6zXU9eouEoDkXX7tL55Wtd3g8hApL0EyX2FaAfqtqeICrz9eBgkXeGAwRO8ucstsJd8cRV5jMBDtg4qATh2sIXYrAip0xsFo9cP+eOJPZi7fdG9jHYc7SlGFsqetsu6YF4Fg5TvxpNX4pFeLeto8bW2NlUpGkeJgDwGeD/1VJr1mqzM88KT0PH5bAzN+VxONSpwRtw8IbIXFmBhsRYA1cNdnjFGVXanFBUvn7fXXJLXJJoq6GlSfajAeoplgxZ1Iq+Rje1rQ/rw=="
+      "linkCipher": "PMZWSdKCGBirqwmj5YdOQPbhY+218VHwhJ2ibZ3yzg4nFXUfgPueY0OmICiYrILJmrBPMmLOpX5j+KtyPcH6q/4pSgJkn7jgUidDe6HTAp2fOTXCkvwpeUF4stbVeVAwp0479CyTpeMv8XC7R7JwFCfNSK6NumaK2JReW2CktXMxVDI6IDnQFfwB5gaekk4W+pq1MNv3BFmoCzipHJGINt2WRHmFgSmhi1gb0WIpga8WpC9VMEhMkiMQtRt+eTW80NQmQZDSLDDay22thr+6yNEKKlPwhuaep01NRL0yqg=="
     },
     {
       "itemId": "8611693290",
@@ -1008,7 +756,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "zK9Ngm9C+GZavZvc6KpVqBEnw5j93fcqGe6ew6QeIgzmzk5DEJxEEZ++nsc47bTX01B5ynqZWbiMOmoPP87CZmp2WYnP8DAJwHU/0q8ZaBIvMr450AVtZQ9Ri0Y5v3aRcWSx2Ssa3l6GwFeBohQnA37mw8ahm1H06bU3p2cp3w5lbI/Ao4pRYwhjUYV4iTOoUB+wiNRzsDhvACDlNSpCupEcI2lpvm7wXRolrp29yzx6VKVqsKxZd3ZZAK1ZntO1kDmykZSESv1iQvTtcE4aW09VDNjMzIQeg4As2WOYGA=="
+      "linkCipher": "lwIZxuzolhPw+PGD6hX5LtN7YlYqOzB8OCtvH1mS7nT55F1tx+Ry23fEEiA7F/jcjtR/qNWy7ppVp7jZhoGt+uTY9CwdEvFi/TgyCxIAzujwuN1h/3LK+kqGUKBDDVD7ommzsKBEeny/kFgWyA9ENCvcWxNddI+2VGlwLF4tdokurvR2ThhakSEFnXhzLKEnjWQlIq1piRvlrqoLf2gvU9hyinDWIrNYF34GBNykPB8iYkDT32zEG2Qe+Ywt2wTLPWk6hVFGkcJhwvTxvXEee2RttbrkH21JYgCeYcaSXQ=="
     },
     {
       "itemId": "8494621777",
@@ -1017,7 +765,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "aMs0ix7VRB3ZP4ANwQb3WY/OwRQJ5/zoE94NVJmAWK5IZAiW9Dpaj5wkqBL2NNy5OgEltQooMAiFmr819J2NxKov8+qb9vXkPopKpZ0KvkbeTDx8Qrq5oCp0n17FttbDHd7zFZtp+76t5ZnkhfpzdsEZea9vp/jBM7Lnkk5+Wt++rQcX6DMUscdnPk3ZLwfKzsYQfU8byNVnlIoEM375wSkChiU42XF5MxeYbxAXsz+l+fxNfKyWkzusVAYAL1pHPD91xNg9GQlpgXPIdda5m8HNzCMAPdqCGXU7vYopCA=="
+      "linkCipher": "nJlXoPTcwuvH0rKEZ278vEpi0d7Dy9RcfV0Hf+rCIPXTNxZp3d+OL27m5WxEC4Lx+kqnqNYUtJvEXPTHniZC0tv+pnpAU6YaREJdwISOWDVZkN4gx/HvVjfu8QCyw7nM/B/NhT9Lvcgze6HVRJgkP4K56fKN3piD5ShJSJWqpqgRuY5mIyPZ/5svb7EFH0EPQSD8B9WSrlaLVJZ+VhXaGyQF0FQdS5aNqDJoaVDwSI8ulnoPIxzh6Jc1MrtTfV61iJYaJ+sn6+nBequraaawOzvW/KCuk5FPMUucHjs/BA=="
     },
     {
       "itemId": "8518176309",
@@ -1026,7 +774,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "UjUq1RF4FjqEV0rpG1NApuCxU/5wJ4Rea8sJ/Ruvk641G1WIIax7+TbYl7TqYEVBAbA5S6XRmxPF1e/SFDUb3hkjZNjoOx6yPSs6hr/wU8nRKt4BJLkFMeQRe4Z7A8sAvFHWzJ8WMEgz33puD019TiWi7C4dnRs1jWFEcPb3DXzMUSi0BPVyG7ZYsP4kWLDnkOzD1xQ8LByBObKgTG6ATEF4BUcr0SdklOzFxxBYqEcyqTdVXx9VwZnRljhGgzwfE12NAZEz0rieXqTGEsLL0r+44pV008O5ykaVrkLo+A=="
+      "linkCipher": "wBBW6CW+wjKm4M3RJOk0fucX7VTTs8t6zXc5gij/w8Yqu5/gEZCi209i9USC+2O3+8SRAaT7GI97x3PMgqp6+KE5RRW8yViwYCiQfcKfKo7c0nXCwDOHQTjCQXBsvulFWnuwZVrJ0CMv8pJGx5avIY98UL+rZGhh429rlT4q+jAwy74OzZcjJAWwkc6XLl2893wlmxjMEmCTJXn9sIMZffHQR2baTHFi2qUs7F/+iSouSxD4T4sfwv8E2hbpF6igAWjJ/J+PeB7/nmwOaLI+OCkDbd7I9amno7RjL7JhWg=="
     },
     {
       "itemId": "8444227240",
@@ -1035,7 +783,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Jq3hmSOuirXoBh0qkIJ0+ddpn10pelCL8SU9ogWPcPTRU6V6RX7KJyUAbCrLu/Fdq2x+3lP9XhO5LzQoqWvgN6WqN3RXJIOz4APZgiZlffXNg80yAfT/Gt7codjhgu7ectGYhUS8faeiJ1p4ZXqImPd455CX9/ij42mRhEvNOgth0MYGN7fuRoviLw0XCCi4r/v7puXcxLSONqV6GuKAgSe8n5gQeU4t6qkuRrR8cTXYVyjd1HhgZGUIo1TPcyCKsCZqsIJwENMFXxjSxHdBc8zvPWPW8hvZq2ZieEUF/g=="
+      "linkCipher": "revLykcBiGqvtqorkAbCeDlypE4DDDXjPWK5biJa5Lcuoy5qe42NHnaGgAHRStatATJzGPwtpzScJXVFlNN3ZGmYKYdj60LUOi13HqQL0ZGGn1gThPf390uyPBBKVAcYS6MAD3VLOxXWzLD2uF2UL6jNNH/eI5w8e7+v0Ia/PCQFmGODGmBo1Hdzpyo/J7n9rGbcUha8YGiGFTdtaT+ti8SdTXYa/dZcZLfx8CsFKR8RcoMCxoTZ3tZ0ua+ljT03ZLsaqOjMVpbU2nC2clwyYMik6OfcRmsZ/eJyayUhUw=="
     },
     {
       "itemId": "8460669325",
@@ -1044,7 +792,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "5H5HngUU1RpXcw1D+32+zdC+RFZplesHQyi96kYluA9S0mMHDJHt2q52AsXRwIstoJyoM1sG+1xPkCADRSC372YszvozSY74V3N2TZYInwXfGXPyux6qaO0d3dYTKyoweK1lt4ILzkC4hbtQggZIDstYhZGepAr5T5WdrCl3yAD2KerWSPlH3wdFo8Zs2Xh5iiwBXfa58squ8pNhOs+bM83uzhB/jQ/AJWYZHkrLsxOgg5fuCBDZjOyVz9klfwqGsGiDGMX08Abl667zVdHcQ79JwTwq7yF58x08joHj4Q=="
+      "linkCipher": "tq34bsDQDJH4yQFOYhebaa7hHwEkUWViZkK42yGDcDIr2Y334CiLBmE6UGOeNwXv3Jri0cOS2ZTcADPC1juv2QV01Zki1TjSjygAfDMH6Z/E0JKYdZo45NS2MGD/j+gSekkEFFtBTuNW9jZ4xHsxUnz9IGPuPpfubH+8mcz3u8fd9/AIn+l7498ZTEZDU97IoxwbqNaGxLRmlMBo3BNyiwhKtTSFGSI5p6nqjF7ojCEe/IwY7sQ+KgWEPneAnHnR5y8AfV+eK0NgDKtZPDvTfF5qWF1fgIrTB9wH6MN/yQ=="
     },
     {
       "itemId": "8673117964",
@@ -1053,7 +801,7 @@
       "niche": "Строительные услуги",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "F4alXNQeRToRHrQ5lYXWZxOtLDOh0JPq1eS0D8f9ckJNxXM5Bbmef6lBtWBFHbqIjrJAe5PSXqQX+lMWjZAyIo05bEr3ahWRheOMTEIYs9h5HU7J3rXROGn48qHZmQGP/e9xbFbVsM1uUSj5du4LLyPXMLo9iBg0+/0DlcwOtYgnK0mY5tx7a69eE4fOqrOv+RVCLu/4nXosUlJfJlCdtd2auSBh1opmMrCMiN7xO+SBCiVcJltI/kWyAqQgKj6MShak2YU59O2G54l1JI7pW0gDWtqkwlCvqFllxagGRw=="
+      "linkCipher": "5jDLYZ6DCu2vd76F84ehSKeiCkuTYapbI5BG9AjPxd1YmfWPEh+tQVsjuIhgfRC3JclBNhJaswJD3hXN/JZA262pZe2uurapQMMjtb65LsVad7n0hGQ92q0tDH3jjpuuN21GohQ3hDNoFXNj1zPqjAqrEZZCYf4viX2eyE+rRaJ8D+hQQgTLHSnwm+nfj7VZDKtCeaM7jistXFLh2ZZaSbmZjKbNcKABC16K7sd1lMQni4JnhIqVlIFGxqe5zp+SryoQgvN7t4eTlkwgXU9DpLAdWJV7qNOzEZHeQIqv8A=="
     },
     {
       "itemId": "8518734398",
@@ -1062,7 +810,7 @@
       "niche": "Строительные услуги",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "PK9Z0xbRCw180D3zGyQ0AVmFOU8WicP7Dd2CRVUw4fXoybocoiBw7MLT03LaG1vKHZSrotjgcLIZgYsDc7wdzwdmby7V+R7O9jF/UZzMjFFfBBTGu7mry76QufrHI6lg8ONGUt87lnTXK2cbFVN+sMerYBS/Ma6u5PX1udJZbj9/iacs0LrAWX3LVXHKY9aEL5nlnQ3P6UcO+1rH6yEV6MQY2sKnSGQDiz/WYj68OukXWdu+G4pQ942jCQlDTjXBtLYgx89YQoqxK5Y8WJyb60/acSJa9VY6lrd157BJSA=="
+      "linkCipher": "tppXrbKb58zmk1icjJOCvO8T9jd4CdQyq55cvres0s5814fgcYKi37IIAXgeVa+ZRETHkf8I+J2PhscwzrN2YcLwKk7kl2bLYAorp6cxB3rW33a8ecHqgpgEi7yMjOC8ts4NPAM3bIHws4rJwFc4o0wUL+euJzjsTSjxuPF7/iT+1pa/3UG1novNE95/VmTt4NEOm3HFFsbd186RUFe2c77b7nnSuG1Hq3xKR3tjknnF/RZ6c9P0QevCLqR89jlnAVl2BsvXX/KkJ5cSCdQss95mgAcGgHUqz08SwagoeA=="
     },
     {
       "itemId": "8558955372",
@@ -1071,7 +819,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "I4dVvc5GY/zp1V/pn6boB5BRyN4dUxxoOm+jayJet5svIqZcdDxnTjxACufnmXkLPbJxCcJezYmvvzd3FhpJddGEUpqCUUxWNL9BXkq3AxhxfKEhfSjdm9MwxGHyhtjLF0LdwHC1sIACH4yHm793+Bgcpbjyq5mYDAjmpA34meEf3mNhnchAXPf/5LTONq8lX1iWs2kWILk17M4X4zBSqvresQVHGDh+1+J5FewyYMwnqJEOXzIhtblGPBlHPL0scokpf/Bkz/nBIlJ27sk94nIVBfwuv9i06FeH4ToFYA=="
+      "linkCipher": "Te/Q/pOIMGXiTjxGcWM1EpfEhxF53FO5LqkyGVQ4AgH9WH+CbaGQCK+IaGKFLUa1Dn0FmB3dAQfkzBUdoI3eak+hCoS+Orv7sUK+kD9QoE81jATTnoIdlOPG+HjE21sglwZl78nAYS1rsZiCIoro5cRIC7giY3LpQhLgh2s26/vOdUKQxu2daHTKWzD8nHBQQCj3Xje9TonzaDBjadZPL026NNBA7Vew80elTnxnhAX9Id97xCvwC+Zt6lp0xfJiTT/gnsJp85oU/It4NoyzykApuvw1yu83XGF2sYI1Sw=="
     },
     {
       "itemId": "8558866996",
@@ -1080,7 +828,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "FkdJQ31ig+8tkN+EsVjZGbpTZRERyZ5ZPiGC+Qejt42w5lc3dMd+rR5OlkDySOrzKgIEZADFFStsgQ4O/cYq0XkIlRU7C/cxB8det3SsKthqsdwxjYmhj0W+nuxBMCBTswlTcVWhrePaDMZDj1FrC6hdl/O1HCw39O0nz3tSVbSknYjqxCWtzpgjdQSgI6PPn3mXGF9OiXuZO9ACHW5oSHnAkcold4h+0yii0L03Uhrrf8PLOuEfF64sNEH9Im6zxdKvXiBAe8WIOhGxCQPKN5RXcjYEiT8+0vCY1qtxUg=="
+      "linkCipher": "L730Wvqxamu3vjr+Q0qTrfdV4aVKiKnKJn60O/g3wFG1vYdzFj7llmu8divzJdrczWwfb3bimRPrZxNzJxlY+a0+JQkbUCUBjv1HgZ67X1L4INlOl+2IXO4S5QVUMZj66BI39wsGRUl8A4whgGVfBHjNy7gdGE271ax78VEVviKZ7hhRL4k9DK6ALAsQMGl2YUfyhk8AVHp+yTAODukjkPoRsGKhvI5fp014pYBsZ5+AxDvFq06xki0/aciOJdj9jzGvnAxLp+pBn3h7Vtn+aG1Xs7381cPfSgx6XzOzNA=="
     },
     {
       "itemId": "8494179719",
@@ -1089,7 +837,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "UEKw7alrPyoOUihuvkiMjIBydQZdZ7T9JCSHXSMafL/3BXeTmXg9oL/GADGCL4TuRVxy82ugo+TFX7RfrzjCMnZHWHdfx62Ao31YIbeOdbnd7kQolfmcBlvBfA7q0kHujkkiuwxKnoFiR9ql0ewfQi1T03JVQtk0WKexWyEYbB3RANnqUJM/U1VKKPwTHeSZDXJrzpUKvANdncgkRCdQ41ss8TxF7PBXGKG1guDKMHu2gakStXaIsdEaUcSguf/I6ZV5YyLWFBaIhvKRxzQOKBJOpQslSaKSoFUVo8hoNQ=="
+      "linkCipher": "npScn8LiAj2qyHOY6v3YSdqkFgQxUV40x9esLFEN5w9g8p3VE2+8k+98sspzIFoLfPhNsT7nAKWXU53PobU4WsX0iSP5WElywMyhpMlIg21TrsHMLfOoDBZYwPOkwMb4kWwXSVD1Zn42GbuNhTBS9/55QrQMAaXX72cZFTt1gg4F3sXKy0uM9JpIoIsJPmllAi/366ccxQTRE7c8NjArkeJIksCd1NKGB5gk7/IQmALTKAhrZMDseQfIR/Hxlma8cg0zW61N2iWm217owekD6MpoIw8DFHMG8tLJy9Er6Q=="
     },
     {
       "itemId": "8587395706",
@@ -1098,7 +846,7 @@
       "niche": "Строительные услуги",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Mrf1NpEBidkd5rp8OWp7aCoscAa+TwcSYyfge+iSTsYa2fOT0uOMu8RpEJH7BmUf8GovQXqEBmMKiu/bMR25LanOafW8E5LKUyaZK6nsJ5Zj+wgSV6lXcPctf1W+qV6Ru3Rz8BpuCnwtoFVutlaE4igmgEm7T8ymraLRnf9zcFkNRHsn0vPd5DOw/htozfXwUgEnxK/NsYuJcM6iALYTI4qcCQYlUCl2Pki4AwPsPy5YSLLOcy3hg62W4Fw9VBFI7JT+q2t9/4EZgOgaaBO8gGkI5E71kvjn4po1tGmAIA=="
+      "linkCipher": "bFu01ZWoBmdzuqghwwC41aJMQ9cfJqfd36HM6/Tae8SK5lx5cLZePH11yYSAvMkx0Ng6YCsTmbc6dMVzg5ZVs6CXXrAptV9sdmvQxo8rZBkPsk3Y/v3c2+21deHX5yrqrWXO4bQBkIx2aiGR9F+IPEriVOQ4NaJuo26gGbCE3Tlb22tnNg7kNEHoj8z+nkS4nMhzDJKK9wsNCIvihH9FC04tRY/ccUVlU9nQgLJuLZb6Su+rfiAIkNvwppCowOQj7O6XqEUMKMizidZFamWbxEJsm+/2bnrXc4Khri2iTA=="
     },
     {
       "itemId": "8496408593",
@@ -1107,7 +855,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Q5oLJjlOoy+pw6Uzh41ebDhtNWCgMzJDz9RvEUB1clebQjriFW2PG+4aF73EWeZ+SIp8Dw7Mr+2Kg+KG9MNLRajemhjrdG8d/GYedpxmvJPlnEALwnkQb6QXeO81cmXieE80HVjI63/I1Wm7c/+yvzFBpHj2+y9Zx+tmddweyEQbHBkhm/5MsWpKZk+VdjCGu9E7vbrIlPXCcYNgV6Y0QG2IghNqXAcrxxM8U80C/BhQxJ4wAxINOH4BH7HPlwI51kFrOtYh7FJVYrpJ+FUkRw47Z6PeLYPbAzBTn4MF9A=="
+      "linkCipher": "HP6EUgEzrfbBMQUitT0sALPntRGl/N3cZSjfbGQVg/yQtbJZLylPjMswopVQZvmBMLU1shDltVnQi8MDTAlz3Aam7fa1TaHULu6BvKwKAjVxLYc9+cXzUOmICZiKnmDztxisRgjrEJaddxikqLOHUIyxI8xJQd9sVyhAETIxl4OAx3MYCS64ahO4vpFDMBmy9gBw84AiXz9H26oYNEsKF47Q2Mi7D81BvxGGvYTCGiLPsf0Xh8o2KucPn6Ytlj2BxUqaedKQBNMNOrHeLIEIWYqA55kECDVSenZJnm5unw=="
     },
     {
       "itemId": "8497525358",
@@ -1116,7 +864,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "FNUPo6MCYEFpIL9P5NJYD+PMKyC54YbQc842WaHwulL2Qy25+j8+6hFEUbDqi5NjY2ZUsZur5ZuCLgTvV3rkA6uJhPARALC5MMB/2A8qZwIIcN++nVsLgXcwtTkzYJNc/8hv1kltbzhMv0r5IOob5BkB5qbSI1lwt66ocIWPW2lyNOVWZITAZn3awOEqR+kSgkWwW5ooeDK1sL29adeALs5bcECcLk2tBJMcg5yUyatbB7bth/DavTrFE92QUanG9za7XKsGSm+YauWJg/xaKknkMXxhc5UfaHntYqv+NQ=="
+      "linkCipher": "dAE0rQSycX93X3rYKa1q8/JVt3pQ3YbqrFKStCAQ/w3KgVhabSHf9ONcW0LpqCrB5CEw0nH+bqbEnyTo4f4/W3G2DvjVRliWw6bZw+iWdBorsUvvKiya1W3JNA5OFbCuiyfUA+0BZATFmToKBS8foaeFbFYjkUe0DCyQ5GKZV79OJMaeMdP/iHigORCd5jlbr2vQJDqhTV/9jFSEKppJ9fptICPzl0acMyNzcJGCfCbfLgDjh+nbXwmVMaerAuHGBhh2XKQJVAq7d2Bbq6kptph9RfCX/seysp5e7mGrFQ=="
     },
     {
       "itemId": "8559631906",
@@ -1125,7 +873,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "CvSXyta2LK/5j0CMga3FK67I2Ros9OiRvOZ4AaIr5zlEgsqDRJ+67skyz395HN7BROloVzrI1ZL62HGKnHEMXq72A3Z9gGvWyWXEsmUQqSqsMGIC5NLJg+j1DLBH+6pKDvMAANw/wiFYziV13SuJLkIBsCnj68Ufu5spH/ySdYj7ZxDWlcXj57BPhiNqJsQorLCl3nA7ZXsO8Oqm2FtnCGLyrYkfqcV/dCM2up8bN9fE7oiW3CVJdgSe75aSzrFBV7IRW6KC/KRuOq0OHv0NhIX37fnWGeNJ7diAOt4qSQ=="
+      "linkCipher": "oirNVx2zlwXAC/rq6KODaleBqVkAWkjogbnEjIPHn6eNvKnkcMn7jZA1QUGXYZbTFdaTimHu1lWVrGWUXR0pSChKlbKsQ1YdoWIKL6ekO9/ifEuefujfgjOn6lX/zUseTaRzOYYD4wJCztYNH2aNsY72QdijiIpZ0ynemW9apDlgGri1rSz4Slt92NpGyvxVRpEzm+g+WWKskDuP8qtic/7Z5e34ZH3sPV6iiLa+QElsa6mQryupj2RZ9QD97ePdKZedaUp/Z8HzDy7iXys8qkpv0YP1jcDph6iZiqZSBw=="
     },
     {
       "itemId": "8598855437",
@@ -1134,7 +882,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "rv6Pxj/ORgxH711px0ljfKJoWqhJVIb2qa1Minhyh9LhVLuAHgtCvfOb9GumoMgQOO/L9H7+RGYQCLNMmFzJQpsNyGsRd6ARyg0xs4nvyg0cq8WA+WkoOzplaVN6rg6LJE1TIRA++0/mPDGqf57yJHjEypHOUqJYwPW97D3xVSf2ymKlZuZpMjxC21GCG4R1s8nf3VifKSibIx5lb15yBbgRlIYUazOCdkVlpoBbHvHwOTSCaO/ITrGTGCZ4f5Bqx/AdN+LRq9utSFzk7cSTywcOvpIbHOky1004/3TGRw=="
+      "linkCipher": "Vy1J2Xa0mPLfFBbg+xh1Nt4JjZmy/WbRjVgRbzEFDdBw4LNUzhEjyokXnObDQbH3xK3dpmbZjEP5I5uWbAw5usGI9NYAWhLLdzUrVCmstgg/nTfNVq0IZihDFPqLfoQTXVtYPNyc5lOZxE5RrHWQBUc72lkpdURN6XK2Olrm5cgMlCg/YE1++HI5B8lERZKAVUUp84JZemAqgeQgaU2Cr1VahaZyNcAp5jUJa7Ofv/caYfEGPDKS22kCIYMuFO7tpGUOQ1cSx92qjxtDbk0MHvE8I3Qd8ajYNXbXKxbnbA=="
     },
     {
       "itemId": "8613551660",
@@ -1143,7 +891,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "toy40NfdAIQ0c3/zd3eTsORxFd7jLn47chTz06pPiyBAx2x2picMAPf19jejQlfIE/tm2B6/lNX80WcrfT0Ik0QmR/KLqGSpYWNgMtMiEvNrBVaOLTiAxYBq0v+l6dUYrgncZbTSWJWhssX09r7gTZ1V11AEuIprwg9ZyIsan+UylKy51RwBZ+sAJDsbBDIN5Hu2en4HJQwV7UrvJzUVnM7Bwldij6rEoybU6bucDdkMq7ljIWpJN4iN7hMo4MBIccY1AyyJHCPhr6/w6//AMGeY5RdLom6a7vZRL0U7BQ=="
+      "linkCipher": "zpPN+7s5Ssoec/xnBZcqvJNZgW2BoPEjb+yTVTrSMvYhgooA5qXxNXF3o4HqutlOFc5utwLAIQ/EuGSHZcAlYTgm+fb6VMbwduHfmffreh/LBNKF/Utw9f0Hlo1aSMXg5v1y9n60YqLyqgIsZlA8SvK68NX9JFGnF/sGrRnZruDdKRO7mYNdYhakEoUb5SlQWbd28gTT7NIRbe4dW52fG7qxgfRkkCGxNdED6HFpg3qerjt2vz7x6KUDKLh1vIsCRx9MGwnzFjwgSfXae4sCMmQtbsGciijaNMl7t9FqmQ=="
     },
     {
       "itemId": "8613608981",
@@ -1152,7 +900,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "mi0PTWZ0xnRwJI1VGK4FLPZ9aghUO8s1Y6Yi4XfGqhtiFKHtNdDNYSb4LEYQ4Q6alPPrUBQjN3WhPi/gIiqfEg6zUPhBQ8hRXb59Lvjp+66RLZItES/e+vvpx6OVHnqwvT1upQFNe06Jicru87tA+veD/1sXFAxUdKrpqu0J0PGzvIkXaszORJZmwr1+TPm065Ecj0ZQKWR4DamXErQHlnNn3GzQnTpYCNYiSC3EAjMCaMCqU6AuLueuiPGUVS7OaGm45IbqEV9wIjegqV6RLMy2/hGdOnXrjvYox8aocg=="
+      "linkCipher": "bzP5fFnye6A5alUJT6SJF3RxuQ2vNAPF+I362z3RhmFqafBD/VrFsYCxHPv18sptbawZ9vM9qa1tM/UCwKoawKUZFON9dUni1iwnvnkUs7CdpmkZsBVP1kwYuPVOn3vNRpom+qMGe6SVCSmk4/gdazajRMlALbOGfMCvguFu3axdK9+mVMj8oT0jZhyyTm9vS/fO6wZL82tWcZ0PJwOmQ2jsuNkZpLkeYEQpDk735seuhyVEP0LY07ajwms3jNkWSyabMQr1G9DvI5LnQhNurvzVnJl+8hh8+MRVtVCyMg=="
     },
     {
       "itemId": "8548377639",
@@ -1161,7 +909,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "SsjDqSjl/zkUiZHFZUGgRMB/nTxVveKJdajUTD7sNvsi+h7sy1MRCKKq+u2K3uDOxkmHowBqjj10xLNBe7+GVhpYSE8KpiY+Jx2o+zBLvxZzVac4Wu+xJM4yBZUGvI3Dsnan1fFz8/juX/C0UPTGu3kfbL2yFXO2bJ+sUpPxwCrLcXpS51U0St+vqDWJcgLs9cBVGDQNin3AoOI5DIC7HRxhIFeImlu04Wm7nAAzSxA/O5w20WhGXSenLEghoEitZCttj7TfHIg5el0bT+fSdwGKfKBuxo9Li8vSQgBsNw=="
+      "linkCipher": "qChTeOPOQCjeThGpaneZqTRWJLnXV94NOpponEmHDFsHRNMhsYv8UfIv97pWdHBMSmk8yCH9XhmAKIfq2mJfdGfxW1vLyfhlo8uUxG8nful7pJTxynlZ0SOJV7XAZ8rFXJKUEhGCOivYKj6B7azVWBmU7hdIolz9Vn36yw6wKdr1ovxsIGVQd51OEcCshxGvkpXpw4KKTPBlDTd5IRa4RrNsgtxeaIBohUsM2x8glkiyJWJZkT3qCxr4ojkGNkPmgRa0pG+225f+f6QTJzlfT4TgdsIsVKVUvuWl8QFMqA=="
     },
     {
       "itemId": "8533301791",
@@ -1170,7 +918,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "0bRzUKIdfdm40PmfkP1QYe/cSUACRBP60wasmvbWFyd8Roa/IDg7M8ajx3LYHIPFeqWhh8caWOSJT7gG2sdxPOLAS/eMFvft7pZvN1Bx77y1GrbY81O+cQkwcGkM2pgychI8LbG8fsYVeCbbKyepGu3GbrS6pu2CK4IRdaEEYiiskrr1pUbLnvhH1orhEue7u94QfKhlW7bW0Hnz1+vcJXAA8xPSVU9OfMYTCwkPtvlRFfDeDAcHo1zR5GCq3u4tS5jiu9DGkZ354sFYgXqpAgFtHC8bmagnAAPIszshbQ=="
+      "linkCipher": "DT1RhoCtNcrkXRxQvKRxy8jwk04HvWA8yYDbL9Kib93hJcebywnrHZPZwmZ1kY1IpZSn6P5Sqf0HEeuRzTT+McOl4UfRKo/ko+MdoXsVFkrX3HneRBUhtjlaOm/AduA12uJWpYLuPftvZj4HnctCSxeKbu+L5Vp02IS+2v3Zknp35M1CPjdXKSR39b+Qw5nX/LA28NjuactDsNZFME77b/iOFQIai32HmSTkjKN/AY+GkyTdWm6MKnD1hFeV6/bQMDYuroKP/O37+F0kjaxEbr9nVPiFBz6pdN+aEdfU8A=="
     },
     {
       "itemId": "8613121341",
@@ -1179,7 +927,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "W1VsOIPSiNtHvL57N0YmUiU+1QMssmOeUzgB6XoQ9N54H9xGa4g/Xug/xQmGB67VeRyGl9j0lLUcULeuSgS9aipKjXpBZNdVyUbXc9YQ3YhD3D1LGU/Q2/3Rs9kSE8JBKXf2qGsnDJc0sW2MUMkFw6TR0bJdBHHX/x49ph/tirIV6rLz8NhPwvGtis8yENhOe/3q/gxyT57a03QvL6CvxlxWt0LLkMi8xgoqSoMa61VT4yFVRk7g9fsnQx9TYlb2U1XxZztC9qF9VJIsWugbFuI/vkwEZIf/7XmCPV4HiQ=="
+      "linkCipher": "4NskkoTcQnYaY1VQb17K9og+YpPYT4yNkLUW35E/02UgOyeQg5sqO6BcrjZi2mab7v6sVC77TaAU2aiR4j2+AyKTrVNHEAX5qe1EuxjV06yY13M5kZy862GH1VhzJuu7Y0U/TJaoC+nZo27YTwRAgvsyaC1jFhl3lsANPC/BcgWv4gk6SIC5Ki/B0gUWZAvd2IodYFoqU/ac5A6tyfaHStACivOwvg+PgS96IYX7r817Egec4QopZPGzynRSjLsk9JBsEXwlt4b77eDI+idMSbKRU0MktKnRl9XQpAd/oQ=="
     },
     {
       "itemId": "8444470004",
@@ -1188,7 +936,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Rey94cZLEcMEvMEWxcnq6XUNJGqmlMamJKEy2YXlxQ4McMb8Vp0tHVuXRD6ydAuEUSGS3+90exXbazONJ7rZW8sHsahPv9SikypDqqO+VBeLzznFriK0JslOksxUMPaR8KWwfkXUNoJQ3Xs5uZxI80/QvLrYTVdMYtqcAWcrJ9xYauDyBARLuHpgM50r5EY4krKOSzDZI4eecoboiohykg/ATjlhr7anv8i/BKnow/ca/XGzw3Ec7qOtYp6lk4/bafSD+u3gdEJsAtoy/h9W1axDHLZnSvAIiLT7ZJBPhQ=="
+      "linkCipher": "3MfHe2UO18ss1eVF2bIBz3JkGHKwbY2Z5FJ+M571B2rlvNQL0KKc+UYzqN/JeAxuHgvbYc01biLf+vepLVDmqVyk7ji2pr/Qa+ikN4hJSXZl9aiJcaTROmI/vjItlebvrJeKDi4N8zYkFsyuuDn2sf2bIViIkFFo2TG2aV/ekx1vvM2jIWWuVQOxLe9F0ewQWUXfDX08Z+a8ygOrO6+t9bkbXC5XljKCROb40Cv9zKJY2YGxjH3nkU9rg9agk7gneUkoiqpuETb58ZquZPeNK/yOiUCcz1uYywPsrp1S8Q=="
     },
     {
       "itemId": "8496529549",
@@ -1197,7 +945,7 @@
       "niche": "Строительные услуги",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "4laDFWmtRKh/4gprGrIAByK58/7KHtcvvNIISy7QsZEKIMQo5eDJJU1iNehAQhYdCTuOXWUH9GeyAzgiojuhp5BtaV7SgPbRnH0aw6ZrlABYP1zcFIGgWYHDuMJRWxjzkWXUq15w2xxd5ER4WPSXoneGV+2j61cw2nCXT51POMPmUV3d9Px8uycNLwwZKQPvgxvKepHEabHjrPlETfi0vfxUF07VS7oQN6ZKIG3l8MgllRdxkyaBqNttVvJCe+pobbH4ElHDlMPh+m6vqayTxN4PFszIP6r98YxwCEwCcw=="
+      "linkCipher": "g60yHEUb8m8PokrrTW8ysxtDijJM5Y/pMMX0rTX5I8VpN2eEPKOLJ7jerV6RlJDaV02KjGNn6rwAex4K+J7IGKADO2PmvYU3MzXcpN/woYm9Z6GJc/s8IxK7MJeZchCMXMDHBbFup/KVSb26s186ZclSZF/eapatMKfQ87Fbmx+Wuhkq3bsDOiP3B4L9vDb8e+9U3auPsTg6sEHEzkgPTP8erp6z6Ohya0w4stt1MiFsmB+nnvUIOa9c22LHRi7lnmMgLIrlwZZCpt6iL2eiexfUy1k2P/mlE6fSrmK06A=="
     },
     {
       "itemId": "8498452027",
@@ -1206,7 +954,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Kh7aqODCGM9Gt+D076eR+He3aFLWtpbQD73+8xL+TBUKIn09c0TbmNqKNIJ1T4yq4x2tLQcMEoNdandg1f6GQ4ePlHdh5PhBWDykVxJ0SImND3lZitohUeDse1OHa2PVaPdlstilhFw0C4C8/Sejq0CbYlR49shS0+68vPKfna36McAM9qSCqmg1Ay3EzMm8Y3CR3j+jpLnD+X8C8s6zcSlaSHTo4h0EVOgNBLXTLR8y93H6vPnsnER6vVcaoUzq+dkEzExP0YqW9qwXUFa6ng8pM9ZV2GD6rvse00d5qg=="
+      "linkCipher": "5ZPUF2M+pauD8O9qzB7k14BPJXFwZKcg5AFIVMvqC6PX9iPey6IUFb9TGujEy2uQSTpi4p82OsbYJ5bacII3qyzKxq54BAW0fyBGg0XTqYn7w931j9K2mgWSk8ESnzdH8NpnH/FGA9oDW03cxDzBG1yc5501DgCFnhVTXYM4BAeotb1WziuhQX3oEfQfezO3bNP7PoJrr290GG+4/THed17kdxnqzDFFcc/t0vXIISjOB0JBEPvUtyt90npLeRlEE4nBPuXMc9O9X0rRMlvR0ZFpE6+abog5aaNpu4/qGA=="
     },
     {
       "itemId": "8599747356",
@@ -1215,7 +963,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "A/jCDMhgknMChhj/ENPja/oYE5Ujf0SdwesbzSuDeagHYKpYZQwZ/Hh/qKIz2NEqqKiDrwObHtsnW+pbG+9qGDCVD6aAgcGwDF8r07FjE1dZB8Byv3MuFlMDsEO+lt/CVapia+yZzhKwHFZB+kXnkPm/2nEbs3eHvB5XTUeNQOKKw4H5AJrgrM10ljN6fuFz7TTU24M4VYzu/n4ey4hwNBm2tgw/DTthj1jQxyQNi+4NGzTemnFtQvycmePczhm+QvXX8JJ7HlJ62+udYCq+/wzRuZDu5W1Fe33OP3j72A=="
+      "linkCipher": "Zx5wRioKHC71ajRAKEJjdVWzWlEPGKPkik2QaR/MTuzQogG3eojhLWNxj2IZ9DqK4zvA4U59s3j8NtPTzbmX3tDTQvEA4GY67o6mDnLvPw2Csyb0yctRO7LzTf0YDQWtNoU71fXLL9Qj0fguT1qVevqjYNhVmEGN6HIJWrQ9XsbrFFkHey42/xaggaC9RuCrRotWFBJOqoB/sAK10aEOX3bK7ed77kAL1aZKQYV+c2t42aUBqF/ASGptGxxHq3QAe8P0mSbvkv9S4okS/VvddHUy4Pq82pJ7hkzCr2JFqA=="
     },
     {
       "itemId": "8536025744",
@@ -1224,7 +972,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Dm6IIiKnyYzYxBiBzjw+n59HwPbhcz8S4WJZbg1fPhmVjbCMWdAS88a55E2DdQxUPbbMyR51VWiB4hnVbKUaL5orv4b2AFcw3EL2EY89Oa50TaWFZevrsm/WMbNK4yj6Y41Z5JKR8uV/fsweev4zEPMBF8Xcc6qof1lGTdLePNf1TYNXX8Gget/11iBiBtab+JGnfL/6HWWQws9PdnEpjP3a2ptu7IvqfXSx4QJE51NoabLDXQtX8ag2AuHQi4xjX1cNdxJNtgP3zBXgbFo5hqqZY7G5d0RTSfLs7xbmeQ=="
+      "linkCipher": "i7U8apIJFgnizH6IqqCmeMTJN+YXVxm7ftHwEgMm158UfDSlThCrTEMh0sSVKoiy/RSCfi8wajvEbickU2EH3LV42nSsUL1LbdbC8UI58gqHo+mfvdiOs8PPCt9gzxfNMAHO5o0QIXex0gIGYRD9znBVQ/A8klLvBNIt6Ma+ju7o7NlZX39/k/JtTqH+lc4KkcluFss71PpZJZW7Ex9ygkaCAucpxoQ8SFbXcObBhl70qWqKqfqbA8OOlpzzbbWBETOFrBjHW2bRWqaQyjhVSW6BA9RR8zHnMO9hbt85xA=="
     },
     {
       "itemId": "8496625827",
@@ -1233,7 +981,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "VWn94pnQASHOkZM1bCIVr4znFNdPOmsofXMI+pCfOTdHxY5Oh96EhOlumZDYVr1AdvGHi4aO80zS1caoONZybwhcP0QXBuKMjH9G3awOhBG92xAZUSiw6GEqNn3U521F6NaJQzm+AuKt3pow0P9iwKMvYWs1LyDtq7x78T+Y4HTBtEnrrTCQ0SbjbKTcUAtqMbnfZtZiShNN6X1to+LUiMlZdyPdtdpf8/4vlQI3ZgocWAbeawPJZnJzgstb0BHBzCSuwZI7TyKNcpQJCZn23rdJY2Gdc6+V4NXoh+V/wA=="
+      "linkCipher": "ZJBIhrjZ5OA7+KMJTG2scd8emg0fTw0vT4lPY8M6898TT8BWz0mlK4d1+OEibRgEGPO1TUwY7YVcNPuS9Qyq1O1tfM5G0WcsyY0Y5J9YF+tfF2QctGmOYYOVZks3YppwgQn+wuycyyOSd2xbsk3i0YUK+ocZe82FIrKK4cA9qDMHRbJcieak22gXft8ElAb38amXU2Z3xJQFcJT7i2ShK6lGSswxUOwDOIWfLfYxq54Tx0cwUv682Q39Xtdd3dNXrQPb6oa3LVsFacmpOm0pMS2QSJ/Yt5vfinF+Rj6dzA=="
     },
     {
       "itemId": "8626843548",
@@ -1242,7 +990,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "G/+ToWQjvdaCGtfOZxkB8vy4AlzPCf8cRx4wTu6HIiCFCEWm7HNdsrtMwMkjUbZfP3ap1bW0ZIyDowouX5CwzFAtfio/k7Em/pIK+YPtng1A7pVTZ4YlELslJX8cjqw8Jbyc6I0tn168zhLrZluY+xH7yeG1j62ShhAGcahPaVNWsBZeuMJuudhWij78FAuiPw/IxRGqqQz4YRhZHbCSFfz5itM9O9iaMNBh92Ixqf2uVC+kR/U2ic/j1Be8klPRcupieBd3GbegHpeMZHDz2iL19LljaZixq6wHSL2qaw=="
+      "linkCipher": "ZwKj2QpdHbO3e4nxBhMKa1An3KlvceP/XTDHaEPlBw6DHe6DpmsV095S9/qIdcXVWvN58DlGMAAmE+3WdN/YNO+U0maN/NBncOHtAA8oiQyK0wYOl124+DCDmGmJQFL5YzIUJNQKvHjWak2McQsqFgVedcijgTbnoAlguay/3XblalKE9z168WDygZOf/BkVe2vevbYM9U/+SalhshdgUBHWnFvDDVwN9NTQgEkx5eco/LD6cSUfPEPo+tpS5NW+BZmoONk7QzkIPzfW5GO/QK0Oq4xkdlaY6RS9ym3abA=="
     },
     {
       "itemId": "8685715509",
@@ -1251,7 +999,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "DjfK5et/gCWQDlM3Yo4MEnF7m5W3jbScpbg1tKPkSzYShb7+yQhSRGuszKjlGr03Hdo9efeyVmEAIsa6l9U0MEDMT/sE/vHKCVK1Qd7AnFa51bVGrFdiGO8gKfMLR5Tf3VQQ325bmFjHOPXyg6E8ywPTxkXkBw9bJsvwdPm2kSbEfmS/paFgHNqFj+wvOLMfWqk0F8WxZ8Cf281OTqxMgUAV6oba0mmxy82k7KrOZOtEir7iwZW9LqcbikB0GHxpNarcrKUuU+EfY/XR8NT/4hnQRRxLZS9Rc6g3KCMxIQ=="
+      "linkCipher": "yap3Z2b+FJ2s10Ls245M3lWxpgckWLzKoOuE/8W6bbRHAi7T/1wCcHrFOB5+LCp372NEd7Xm58JUq3p70DtXtbtaRBHBxtIYtZYLGdAgJUSvfT8afCr0ZQs/2ijICkC+M0/E6g5kJqDuLZaVTk9maqqsfFQlJwGLfR2fGHQM4JKvfBoB+QoipkfnVMZjdt7qZ9YQNhFINZZXobxZtO6L567VQXkLEJIJO8AYi50eZ6ombx3s5m+lMXUOZMoL1cm+tsq5+uZy5ZEu4HOIGJ3467M8IyLc1SWOHVUIId8xTA=="
     },
     {
       "itemId": "8538577626",
@@ -1260,7 +1008,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "IVsG8lZBjPQbOpTbDBrUY7j3RSsBrp+/krkN7AhdJDsm+OhjHU3B7qn7N0mgK1SLZgCERk2uOrdIhHwuQ+6ZjHR/kf/FhvVvzVb52m4j86Kz/435NJ14myn7QK1FKanibzExz4H5oo6vsVFqwjcR3/Kbr5s8daHcwweF7m3SH2jhTlIcP5GELxlD/DwIjeZsIzOAfLYeJ8s0mdrhOtuQbyOm6UfeW7TkHEisCa/SiCmUO5bm/wv/a6NNMbiJxIq8HYDjZcjn8f1Ty/bfOKnWip9RZ4uR57rTMHNkxA5tgw=="
+      "linkCipher": "pO0b7jo5IQt6Oa/93puN6li33GnW1EEiyqaEnfeSrHQFOAe21q5oHYigYQ12ZDNn71ZOOxDWto7R5GArCYBs8q3dEUZ4ughCmuH3vNgtt6N/H1WsndQ0iTPIlIE0EA8C88EbjfkzvbmS8RUGECEBMQ174B0iD2RaCalV7dQgnFJzFK4Yqi2nfSqp3A2OS8GILr1PnoBXSqj5oOOOQB6HnPFwaLG0w+JUsJrxl78hqc/q6eTXNIQejet+VWg0iYpqFncBpOSQ0b1EVEFrqL2fcTJbI0+dBUHhvxWtgOc5Vw=="
     },
     {
       "itemId": "8566734526",
@@ -1269,7 +1017,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "60TY1UbBQIq8tYTeS61OuzmbaPM4ZZRLdnBhOAnQ8p7fF93y3A3HFxxZT2pQPDCARCpwUlt6LDAekxDdCMpK7Je7MSJkPyz7MsgumsyZe2vnasx40uMdz+BZ6Ncao3wqdNGP+/zkF99e7jUD7hSV9ioIjGpS48kQgC0DqC0tqj8qms3TxZzTK0F6vdF3A+6D5UtlgLYKC8H/M+jUqaiNLPXiKF7gLpDjGdYNtAXAhiI8mb674JhkxIouU/VC3KlubMco6dc/gKpJkW5LJT+QbgbVNYhwzcgyCEjofDcQnQ=="
+      "linkCipher": "hdTBwcf/TdzaF7p2yWCziJgd7vmuXJDnaGL3C22TTUkK8vkAmxmzYKGaZ67tS+1ASS6d0lukTWDM1dk9NxhfHrHzpEiU39IMjqCE/9ryt4UG6wTKbvQ0rFol3ZDkfG0PHEZY8tnuQtWSrDd587FE/w6ssg7B53lbgbvJ8DxnkSaHfx12dmd9CBWh47xXCfIzjITwNnc3jJNxCYzEe0LW2cD0JRHkYNGtar055jtWm7rXYX+CRtw5rJT22ml++XRY8TRhs5vD2XwlxzvXURkwVeuozWMcDqcMhLOXjtgEnw=="
     },
     {
       "itemId": "8444446485",
@@ -1278,7 +1026,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "TkgqXbT0QYtr98oAyMPukRLkuSAhIa9239D1VjoWJaIypdOPjZnbVj2uTISpvPsQzYSKt77tvIpJ+biXC6GUF+F/Q90habDJZfvu2sA1gc5zh6HVkcFaWQghSPvhC5jKU3Ixohrk6ZysEz5aRuvADS7VeoQYFk8kHPk2buMjN2Fxl3zwNYnSKkocf8u0D2w2QaJ6kLzLDJ+psArLeaQL+dCnpC9E+Tsn08A1y6X2MsfndZeJlr7Ljo+w0ep4WO6zKtK7ZNeCAny2ibnEf7boGNcZ/mkOeg8XlX1WYpfuNA=="
+      "linkCipher": "ONhqgZeArwOJfRx6cN6ohK+/I40oArmpxCcSQm6RyCAXYFPdjMzVM86e4LfnlRBQ70DIKi4jXUbjrRunYGWhEm7ULowiywc47BuTloBwnYLYfnvOVGFWnUdNma0m/4CQ84iVgniycR3dHASYJrdBW7Vp/a3NZqHuSQo5MbumXrV/v0k9Adaen4kRWwLOGelYOGf3Puh0FoTnypH8tpSDGRfxY0T/sLdwX9F4+TfTztn5qBlM6vrJdYJrXR89lMm3WogIgFdICg6bW0YjeU6T+diZXrC+yHKE/U0G07D0DA=="
     },
     {
       "itemId": "8496539961",
@@ -1287,7 +1035,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "6c4VpuP31U6hT+ijepz/ppvjoRLHFH0ej6ULrbasMT3TFIMtyWu5aQ/KcRII9FFEbFvwKR7yFTWndMmdQ0xiVIwBOk5WGTwdOM8VDl1GyFIR9cc6ehnCVlRCK19PMoNoaxTRr7e72C04iQsFfUAfmw4fsfHDjpBwH5fJuizhjr66krz8/M/i9mPQlKQPOiJOYfZZgpgdjgVz8HgOzBNsD71P9qR0akh+Ib7FmD0+xW3W2bwq/0fZ3A1MVYXSfbt77kEMihLJIc/2Cx7AoSjhgt7G8Xa/KuRIp1WaaAu0BA=="
+      "linkCipher": "6TGD1voLLMFCtCg7lqN33qH3O6XShEEX+362/IpmNOPnTWf6un5oSzanK4iIq5WRYG2rtMN5F3/8o+AZQEUkFeGoRI25nrpYbZP6O0FodStDw7nQnwGnDDhroEEUMCmFhm32ZJ4z96OoYkpYg39twOtzEWKw3wFwQdHdGzsR06i1DRONN32NZ3bP7xJ/1XXiJlKL3Jcz9L+H+3pOVPWjHn5GhlZ4/4OpTFObjcjZ6zJGJTSvl2YjyXA3CdOS5RXz9suNYrc0Ob8dY/iWxbPYLedzlAoC0LKMUwIE9Zf4nw=="
     },
     {
       "itemId": "8510458386",
@@ -1296,7 +1044,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "9l/K9PXXPkjF9/NptZJyVjb3qlOeCqNDd96l47dZCrhjYb2s+iOpeNOjudTyk+SvsQwlHs29llSnbHpPHYIkYoCvn4kZnuFwRGShJCKvaZEws+0AaSJkTM/mngt6chgVSjyFxIOYyB3o1itIEU+CUciyC8pgzqAJQuAibZDn4SGfzW5TY/7jTeG5NYmdKchWdJ6/6cKN+N70Jxc8YsYHdm/SwICMbUOqHIOgMUXejBCM7uz56bvaf99TTSK1jiQ7P/4WNm+etRNL0cZyg3CK5PRNUGZLhNfugSIi29+NWQ=="
+      "linkCipher": "+briJBbWFQOGf15WTd65NST5hw3gBiApPe87NGGU9MaU+7Z4nQk8bOAtf+y+2xjcBXPrpkWnA03J35b7vUFQcd06D3TJDpKCudvN3e/WpofkgsdIPvLIVlSTb9ypYCkpstMlQ+VJzDxdwliRWRVdL2pemn+AlqmAvv4+j5/MjgSvhGj3chY+KtPjBHb5LlIMO+nTk2PbZLsGlM0J6WElI8Ze2MN/w3QRmLIExPEE8oXJnnYGvNo2bXUqszq+Nn8eGRUxDWDKnwuDJWW/kGfQW43mbPPwxTh3vtdbMWVP2Q=="
     },
     {
       "itemId": "8559402882",
@@ -1305,7 +1053,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "GDa5CtrJKMEUQWxRrk0GcOgs0j7EtlZkz3SGOKER0wnGlpIWrD1pFGtsBx+eHAsIQuEukY7oJ3Y4KdNACipa2B7ZWh+JGx9f1hS68O5MKXDvTaUdyJPJZJFCXMP+MYFP6kPtrDSnDkxO+oiPQQVQJnOk+/UxNM7s25NJgiYtFDE0Pb/Qz/fJwkNTH8XdWvzOfFT6FAUM4XHRtx8dUOEaFuevBl7oD91Wsi0075X5b15qUjrG52oYQMaCEVdXEqTR/2BBJcJzlLqCYPsBBMHOUxsXx344n+Vx7CmImvM2ew=="
+      "linkCipher": "MSDXgofgVOttPguqAscBhFOSwovEllIkkeu7C0rEBrs7cK4sw1U3ZngLZX+ophK3zXV94dGtUzYAij3WrsjZl9//jjdl6wV0yGXSEVGwaGy+ltlhLwUSWfiG58wJmRK39FpXDkAj/O76zm8YfNAhBkYBPEtyu4eZcAxecl2isooPlXoGmRYk9rR2eh326vEJ+rwo9u7nVlmCVhUcyUWKDUhNpbBL89JcD58SLqtJ7gEeWfR1QqUzoMPFFZqOz+omoBLOwpUe/908rDkzSVHKbhJczZQDxa0WOsF2dtjsOQ=="
     },
     {
       "itemId": "8538497681",
@@ -1314,7 +1062,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "cz/mRlyrsie7Bbhkh7cOOPb+QJTtAOvNEgAHpKLRX6GyJsVUvR0dKSMayvrF4W1jrZZ0Ya/dRntubpg8ZBPxc9t0jcHTRWiI5Ee6KVLJZLpQ/zGqhVZRXPQ/98eowBdZJUr6EArgJRCKoEJ3pF0gi2knFtkBgRqghxwNTt7cl0wYKtKXTXtV0CG0Q5RGkcPUofaSttu+dHBOlB7b5XcnZGXoJaBUhE34iGH9Y4+TzGDu4SPMuFpv/Op5MUEZ2aIwNau2KqyKgJXi0rwbsqY6LisCqjiKW1X3svuGrH2AMw=="
+      "linkCipher": "dZLo42QiFY0M/X4Cc3gx0/2ZpFmDy6wj4fk0xMXsoJN8OqifossGyioB7vdswPu8RCCzlO3XqKi8RGYZNVVxqqeBTIRAOCKt3Emvo/OVyzw2hKl//PFHZveB8pKO3CI08sgV+/69XVGn3YGJ8Us/ZtoqWx1b2rrasaCZIP8IvS6YlQcZ7hhZiNgg4JbvQ5zaNje6Moa4/GNo/iktd1BYlLYezl4/luAC1bOcmjEXw1bWNAWslWgmymoNIvgm6BFebfThxzUmrVXCPFxVqyurFZm/ZpxUePkGxjSc5/Ss4A=="
     },
     {
       "itemId": "8541363215",
@@ -1323,7 +1071,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "ik7PegkyByhvhr6tyJt7pLcKXY/QyLmPccDPcBc2M0lw0Eat63rAIT+AP9Z3XuXBeA2n2Sc5XrO9e8SvptFMKpoE5Dg/xA32GEVMAzcFYKaDkBZdNHoBKiLzKhLR4PBNQhsfF/GkXcmEHkV+QR0ge0wclqoD/dYdqfkS1NyT+jxoy6EZ/mSHobgfHr0v6/asx9gxGGnpRZkHGMx20peTgsDrg94P0c+1S5ey65wL2vLqM6Ag+xfu0I9aDmuxMrjUuni8l5tgAit72zdknqhx+sh8giqGGzmzBP9k9SVvUA=="
+      "linkCipher": "LCFJ3JfRHd/+VRtAtjBgRsYsINnnnIE8LCMQ4r+1H/hu9dJ++XgssMm9F/CR+udMhOhhdYZoo6kSJ4G4nB31ZTyvgYbpxNgmRMsibzWcFVOaKqbeQYo+J1hUhs4vVZLpB6mEjBTttE2tuj1Frw5AVmQ2fyPjTA5GA2Qyoa6eilxCkYhgBU96JQR5svpQVnbrgkf4Nfv9mfs10JxKsGdB4PVwWPkDMK9tdvMBf3dPiljzDkI1qbV2n6szUGDFBhPWSuoc7N1TEe+9LP7jBhwWzlD20PjtAW2DAytQ6Qa74w=="
     },
     {
       "itemId": "8460066348",
@@ -1332,7 +1080,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "LqeIhDho5H8HWe8nfw7izfeUOFYxEZb2myOvJzzzIZjgwJylQmuz+43+eE4JdRYf0C7pRkxO7zTnSgtcc0FISnLDpZQhrW7AwWcMulJhEWWU1wfKOOzb/6J+emUe1HjW4/Jny/94RaetokLYXvpz3KRtixr9nulJgzMxoOiTEF5zVmkRv+dXnPoHaIOX3H4Ac58frnc3rCFKhvBi5uNeXEgJXeVAGpkbWEWUBRrXT3XdI7V0I66N0mgBDsOEebqVCDSlQFGdJoE5/3QsaXIkozWAjRGPPTe95PnfFuDOYg=="
+      "linkCipher": "Ng5WlVd0kn7AQL4tc0pTu66xemIfOkBTZgaDlAodwG+uI78fn6FYBQK24D50THuX5DQHCvHJBBrwwgfegcZOSsyb3hW4wJUXuOrVnKAJ3V9CpMB5w3Nsh/n8JzoLr8vOXHrRZ5tv3CNj5YeS562msEb/euEb3WlKEHsG9CMQgo/Lja/z//I1Cb7rLI4dCZnMXShDj1WQpL03Kl9M8EZa6kqgDWD0vcNvQTDcWGmkn3CVHFcJPJDz6dWr9av+sv1w56767Ak7EaFmSERMbDAKZMocn2hF+1snqv4KW6R9rA=="
     },
     {
       "itemId": "8475042553",
@@ -1341,7 +1089,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "8mGBf4C5A85QRY77A+Woypa0Budges8OyCGPIRMDockY4BfytalPSKqnqyLng5Fb7Woc8ARPF44qWCu6H/+phHWgAuRlZPlIJmht4owBIm6EN8QoSx3YhMnwEmf9CkQdMY61KWMzT9GapyPZHRuR4+z1NmtEpJEbjdqyWhXMjG6oOOL0HpcdCwGYpU03a3bwxfaLyJVMc+fYkQ9Wi4wRk70+iQJnmOOJxrfV32vgIZ533rxHWMLqn99Mv2j4m29nd0PN63xtdsYyFBwHOUqj8uYBfz5KVd5ODSr2/gmWpg=="
+      "linkCipher": "CMECCnBKC2Tav3pVhXKYDSz5adlCSSL1w1qoA/RS90nw/XYMWtC4zxO9P6T/IKTzCAC+eGPql4HKqiRaGfbgJD30fKsGgi6JvAcKKW/gder47Fz+nKnccjzsaJDzNTswBoEfenUW5xMJoAJEPBnjyyLFPc3CZ/ZyerOzXZ/mgGXPQt5TSD9LEQFEQWtbLWTbP0tpWHOpqLxkbzNvwGnRWSojM6FfJu9c33JiV01xGOBhUDEZbUXuPbm3pGakdSM2NZhNZjEvPfPnbKDP+tEpeIE3A3QaPETpEqc0Y+8UZA=="
     },
     {
       "itemId": "8519435470",
@@ -1350,7 +1098,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "v/MCTPlHesmTZ4arLckNstjF+6vEJrzKNW6Mq2m4rxKkNPeLoXx+iKyTIW8MV0YrDVPjLP8bL9kaXBwjDyIvJhkAshHA7pGnmXeyrh6A6MNsn0x1jkp1+AuYqdhtF0rQYkkaDRfAvnvPujeuFknnOdYcELDTyAi8eFapOw0/k2/ThC2Fedy3cM6Xr8rhteyOpUw2wZfOD6AQf7aDilTT2v4lSGW45gXsyqAB0Cj9CjiF0ma7LtcS23V88YHjm28BoBBpprCkcUmVZyfHucWqA6vbM91HcXvmKu+rK0KW6A=="
+      "linkCipher": "pm0vOZkt9uVVcNA5SAMZ+bCCxpE6ziJ3ttu6o6RFvNz+EOCGu7s2Sl/26O8Jlu2Rzv29ieo2otFVZYzFW9jJwhES+wRXv13jXZsmLB8FVieaP4bFQJgIDClwW89jmH81ghcDST9KxeuSJl7b1TK1JFTYEzRF5wGJ6yvRk44kIKkSTtvLbIWima6NiEbwWNn/JXhBqZ8ijhoZLC4ScscvjryKb7TkonEU2bhxTpgQcbvfC35KX463gZ8m32UyD/pnmVXx2xHNnH8XOOtqthNOA0ck3GaF61GMlB7fLrgUFw=="
     },
     {
       "itemId": "8685553775",
@@ -1359,7 +1107,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "2rS2zhvlqnvnvMCk/ZqHvAWW5r0ABrnm1lU0wDB+kS45866qvcuceVLjukNVtmkElX6QNVk8ISRScB0S5DZzP2hi2/C0LLPVeHsnKsqP0ono+NZE+mfC2UY/idJWlfOw3/jatRTv4q8FYDFFlvoRQxjVBD7emS1+R+qK35LP+CuKDLPMRC8HmJ6y/JZnIQndywLCBS6sr9HDM022MSkIFl9X/N5jKxZdNMclMkCU6jLInl84LZsjf071Ez4BsnaAWDqs46J0njI6liBbXIx+0Q2wAH9u3L9Ol207f8bcvQ=="
+      "linkCipher": "Gl6XTvZ398o6WNiEEqz04c37Z2B2YcFiDsuWomtdIaTDrShFEKXgpehwbC7ENSDDv+e6vLeKH1wgxSTUKlNLxFhNnFhq4LGa6F9Jqa5abP66adagQqf9z8qIiJxjDjbPiUFPwBJsKigLAIb8L8GWIBqA/4lMarGaisuyWB/xoEU5Mj1VHXP8pcPuRREnR1tRUMEJyxP6tu70eBfwPyQR6daRu/k0SV/5nwxROxyY6ve2K6dDwx29K+BAYyZJkGsSazCOWO111wVOcs4a/u0HwZSsCB8LLUpF7T1d68wulA=="
     },
     {
       "itemId": "8566109871",
@@ -1368,7 +1116,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "fgKgasjyhgA5G226hy65tMIrG9zeFqp4nltrZ4SWvYvhYC2mA62OEK1flzY0A3UWGqgZ+CpfcW7clWuEgiZUp9e7KFOVcwDHHe04eSaRmr5bAdGvd5uIz2l74pE3dUuqxxqFizDpYBZYpKfCr/K8drlo+vkM89Jy3hauhK5kHeeqn7upq5/yKcjo4ADFVxwQeLmnbin03hVsu7Tk2/QH2f6Ju6m9ZkeOk8bfrZv/QBp5yDU6PI+CQ0Tn+LTWLl7Ym2Xi0ugFsIFXFNVeIi5+vmiBs83IBagL1sE4RMrn9Q=="
+      "linkCipher": "zVjVWab7K/rqMPNhaQKn8we2H0g+F2+LADmVrcxxZ/QfU/K7feQV3g9uqeHJQkGRY5WPRI1RTgvwTvsrY+iYokdN5fC3Gzhbsz55DtbN9twpsaVbu4hA+E+mviz345ExP2JV2kHUL1LGhZFRhkRg7FNYU4Zxy3iuJXX/3Y32CupGKbuqFkKX13nmx98M9iyr6eUoaklzD9VKYb2neJUYhnaugRMFG5rQDX81xyaq/DnL+DsmDW27hWoH7EIOGJ6UrzBzo8exD4r7DETWF/xmZteZPx8kdUHpQmvigt8K5Q=="
     },
     {
       "itemId": "8559659757",
@@ -1377,7 +1125,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "gYIfhRJ2GJSgREYTQLgvy68eJtOYOkpqLP2g5PLe2bBHqYUN/uybpqjiLqbEmbG8F+oaU+Y9oJFCkjqJMoH/hId9+BJZ9mMY7uUjmkl+WIiFz6Ebl7UcPBOhmDwOS5VyGw3pJKhDV23D8tTJgbBMGONKnQSgCuJQfy8xSg3PK6h01qB9B4PnkJsMPG83UtrOcLPntq2i7Mbghw3l4N1hyJL4ZCboMIEORKdMgfXtHVLzYwjWxPYlfpZ7qwlzdA32V6zj3RkSwWpscojsukcAlKgbO3c2S5PfmLU7h68otA=="
+      "linkCipher": "+GBdpadILNwjgsuc3spG2yYacOubVpoEe9AKg9el31Ue1gJbVsErZ5kE2j/7n1xui6SpYVhxVhlVawz6/RGKBsLZVJZxurumsuDWvixtJe7XNca1+eHy3op4mP1EWnTCXMqL4iTX0PcSvII6m5Fa5twYLxn/rhVmBSleQyC6TCVZBkUPiUQrhBIRbJFulNHaUrI9bcDWi5Xk9HjgqQQnNYt2skrYSVyE97Tch26aaAeFco9DHgaYKY0bg6ZMatJNqFSAR4nZMN0Odz0Nq1FQC/gZUAT4xbg1oR4XTQNy+w=="
     },
     {
       "itemId": "8456180292",
@@ -1386,7 +1134,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Pi50Q9Y/YzSQLNJvwCm4+POS0C7NND6iMB56goZqZYl+0s6ZMPpwAwGFlb7SGfkhZWFzRodUgYA1VxbAELbcbBjm/OsdOnuQUZ+8hNH1F66iJTXOAps3od9vUfiRzPei2xi/ZCSOd91PGSwB+L+kqu7sGIXtg3cKogxzsFO4/9MDc/EnjNPwKMXtmA5E+8s7PIkEgXUus92UtRXdosCJ0CYbANWZwGKIx4UCd3KBLqQWM7XG1zu3WNYPb2YRVUvGdxBaONg1SbKasnwMmhUqNxs/+gV9mX3nE5b/1DZJ0g=="
+      "linkCipher": "1z1K5S1esQ5inFGzvBAKVteDE1q7jRgxBbs4LgXrmFZmKm5dNVxiG1QKCtkBD18aGJzPGxJ9wkxTnyxtIH1eWunbeuQiDulK3s1MKcvEpaYt0FdfVxj1uca9xoGW24waRTJCDslT7xLO4iDZ6/6ysUu3A2XyRrK7LVcV+19fpstOBUpmAhnDxbuTY+nPcyC+dI+wx8CDSHQXaEy7IhPtMcG8nvxNUlrSlor71fNn/HhaW6ezsL2siVtBocX07WfmRAhpg9Eljfbpynsw+NCzlMZkpws+1denA5czbdMbGA=="
     },
     {
       "itemId": "8474888403",
@@ -1395,7 +1143,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "dy0DrmkmUaOzCuc5VP8ozz6SJeR9LIqa/IIkLslCjPskgXc88RwE0+Dxtesv8SoKwzRoDEcfdqaM8oj2IBmOsF9qlcy1IpoAxZ/9IzovfdRcKySMGhEwgqB9Z031MPn9GHDFpAjakhL3sGGTODwroJ5Sr0GJGOyGlur2DWWItcc36lD3dbY44P0wAjMH7taV2WeMEOk0m8igwNC15//dWRxIa/DjsKQcna2cCrctlO0PC1aHSlaYV8Z9B1DZrR7ToOkrE47M2Y7booqwvtp1JHxHXWAKcJ7skmUgNbUrxA=="
+      "linkCipher": "yINFQ8MBmJ314qHTj8y7YLDoxypPJptoa3UWI3gXH/DCfv3gqxfbGsIX/yTknZmK7URWkmIN0ej7/nWSXH/BvgHj+DPn5voCp8GCr8+4OTzJlw61A37Ppu08/UtwKL4LT5xlCW4/EV2AY4tmtUGpL7nB0CygrjpLxnIujKaCXWM8iLwmGY1qGCsleJSMq0WhoQ4qYJ6H061/HTTBG/DebSEIviAPPQLnkO+mSfCootuL1V8g49E3sJPrS9IdFgsnDcb2wjGaldYAQwnNBjTOqwON0/tcOlsR6DQ9ukLQJQ=="
     },
     {
       "itemId": "8475699082",
@@ -1404,7 +1152,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "ytb0w8rUQ7vIOQQNVQOtZkTG94p61M3YpRzckgP7ovhwnTO1Y2TM0ZvOLXygLgxhgriEVs0aHn/1awlJRhPZor22gr5v8nhdd5oKb3jeWoAnIh3a8EiaxfTVGdZ2hkkV0vVwJqp3Gan58R4k/Gjoaz2WnFkGbFdsLmAUE2Ex04mnDw7y/78Py3KLeqf1MRveqOKLfkzsVnII5J9FZVYTYqesTLB7KiWbco/OYbSVfuV4LdqVDXFJUkanLITj35N/zXqloJyN95Eo64Io0oQ0vbFfuxO4kIzdhXwm9+F+kA=="
+      "linkCipher": "gX0XicLZLQ6q01X/QfohE1fMv4P1s9Ne8e2MQqXWOayUn47cr4M908ukFiC28FyR4nG/H1KYibot5rnXtbXCp9qUjN0bMjiMBGg63/vhKYeElbmjGt1+GpT1As/dILxJLN91hQ9PxhNyf6ldfrAUGF01qtRxpRYxfbLq6bGs8mhYpU/htLiUFIPcxxtWEVHG5FX+ugeJu1nRmyezbjwUg45EnnwODtk0tOrlhhwYX4Bx37IJCk6gXnqGCR9NyQ9vyfnjqpGnOC3dqGVnOOnPgkOkFOY4VwYMtVZkHBwAPQ=="
     },
     {
       "itemId": "8475926531",
@@ -1413,7 +1161,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "U1wsDK0UyhfmwfNOwEcjf2rupvTmklHNppTZ7uMiHxnLbqk7jFBNXIg5qObfQCbTebhKBSXu/hpnvAMgR6vnJTAb18Q6vQd8dMU4SQIXejdSlXTYi7R20OD2G/+Rm2c0SIKdcFpGk64pTFCsY4PUCyaXpwRDqkWHP2tYCoiAm3lRgjDwjgdeIvmluWkmpukOzqnZmM8tkKleR2DcQAu+6v4Q6bJHnrDorVNqCvV7Foqeh9O3cywWmyGODiBS7iRe2Jvdf0+S1tRLCU0RK0Wn3lQhd2Wo5N9ge2CrYk2pcQ=="
+      "linkCipher": "A6LnB86dIvy1bHS8ObVtQPp+Y9h6ixsfkgbCupVU+HJiaxh45O4tZctt9gUyp5Y4vfIJh5Qb7L93u/Ci3HzSFcCgUwWyeB66FPILj/BBiuvKnz5W2RBsumT8pVjYHxn+y5A9c1AYd3Sok/FVZOJAeCa01vmEL7pYwnkKmaq0JY9bR5XU8UhWCcsedz9oJomUCSDtY2Z+2itYsCfEcV6EaOzwn/tZSoWKn/wfBZq4dwHJpE1XlKsOLoYB/Ml2Nca62B+oxM8INaGzpK28pJKThOhFFaL3JcuVKNrodifSjA=="
     },
     {
       "itemId": "8538270009",
@@ -1422,7 +1170,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "kH2/QOlgcWMzX8MsCdifR7N0y+f5mexdpYFGhA+QNktckI9fNY9LN4InRiR8Cm2dbjOcdxGDOG+SLLdZrGRbOiyaYHOg9zfcqR4GjDjqPo22ZkXCBrz7akDNiLA8TVJvmMRKY6EXNjQFSgX4YbVzX+wP/A01WFsMc8lIVoxQpvFoNpQyJZUa24BK+vF3qfc3UsAPxXDA7AhtiRMuBJB/dvhg8IMJ1CqEl7kUW+TxFe8opIbNdQvLrHETH67jXCacL4mc0Q37w/p+LbAybOHW/UgHKWhKiwlfY7USdeLJBA=="
+      "linkCipher": "1rxCTCi5WIoX0xIhKcCFPtfXryzr4Sh/oZ3XcwaPRPhbJlI9fYrJTOih9lzF168jcxoUNCEGPX8yaasIBmXdfZe4KpJlCENHUr27V7eEmtuBWEs7RpCpExCj6bQ2U7Q8aXFIoiLtvIK2zi4iAQUXQoKmCbIdQm/jk7JVjztxSJqfedPRmGU7DrZ86cXaMJ0OU2kf8cJM0eXqAspG7OOArIazJN8B+utNMzqFGKGAAwMVU/FyhwFZ8cSZr150BEIz3zPdHBgANtdaS6mORKgg2QGXNLA3QkP62rTs5iKAhg=="
     },
     {
       "itemId": "8468618775",
@@ -1431,7 +1179,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "aS4HiPWEPhpxQBhE5Flt0ZSezAntNFHVNbwR7Bm6fNRAMoz61aKO8vD5fQmmyVbYlhhV/X/L/MaY107/fArspLWjf0aPoavVGKXXIScW1yqWPeHbFJti/cFnOdMuCXQrmZwmEDljtL3McUSGyWcscIFw3VG+Or8iLKfG3y1C3gPwnvigDc4OtWKY4Ee2mfUXMLf5o4tCINzNFz0Syo8hScdfHdTtL0ZHImYJU8xiVjNpOKhMsTTo3C+c4hS1cpuN9NkZjpPuwHsIKDFmJZSMAfAVENgqDIn1WPn1jgZ+Cw=="
+      "linkCipher": "rRQN70Gg0wWczp7fbpJo+Kp9CKN72gIX6UqlDr+8U9VnA2Lyz5UOk/AcjPwL5rkcGf1N80fC0qakytddcZR6QeXLXZdJLtmaJD3kGERZSH+04+ohqpWzsdjvNYlTO4YEH6r7ZIAHGvqN/3VOXKFxPCD/Scp+VYfdAyCSFyjWVPF6qytWGzxncrWAeUA9SVG8qrmegcZOMJl+azEKwisv+Z0dcTHXCTPWxId4UU0ydLF9RcKFCw0kpNw3qjWvtyc1RfIlMsefsfY2S0g1lbu6RiX/Q6UNiLy11SyAxTT2og=="
     },
     {
       "itemId": "8538353246",
@@ -1440,7 +1188,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "to0Gp4Md7xcRwFPqdIseV9dgM4dQeSTQdtYKA8KnKshwg7VK7a/D1VN+8afLrf7lZGIYYOuJzrM/P9ylhEJF29G5261ip6kf4SNOFKXzmerIaWPKcCzvzMiat0Fpub7z9cRfgh5BkXM26BHDNo3ztkMGb9SsonS+FlrXmPRoS8ytb6Ip3/lbNycjmvqFWLtRKk3Y8Z3POLVGjk6eEClAsH3Yv2CftY38FAsvrVCckoxrcaZOP0Se6AztyRIUcduO8RdG1N8sDtH9cBzUkN0Se7ryqAVv/K/Td/GiwlMX2w=="
+      "linkCipher": "1/hF/DclvWayVHr2cC8JILYsjhjkvLMF4yA1U1SBxvcVRrlaQw7wneJifODKO7T1jf9YdSCBRdF48fDaF6Wgzokt77HrzV495nN0BTZjhTlAl3WAvb8DPPkdyuFYrCk/NbVIG9QbpnKKgEOKBR4smF42ymGqHCzJ2Ui18P004sHQBVYwUWgNqi36FGwXINrIo51YLIeHBosG9HkldtFhckjSLTVYTVvFcvnW+ngpIthJF5nvJtQ9qAUdvyCLDeS49MFUsgzKy+DAxYcP0j+msdsCKSLQwAikmp+lKPTQ3w=="
     },
     {
       "itemId": "8599278669",
@@ -1449,7 +1197,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "11bIWcbSAhSgZ/hIY1wyxYKwQqk3KXE7chuN8xqZ7wDgWjm2Ie0Py+rkDoLG4Mgkc+idRs0ilOn8PEuKWebWcx9khTLk6vk0tm/kIhq3ztxkIxk2qMcuxlBxCXR8Ni952nGcFcB1AH4Z/Yy9BMhX8TrEjq6+NBQpl3CesTy+uBf965rXxj2tAsdH8o/vOzJzZnBfyJqlP9ZXZj5hbpWd60usxWdEYbQ5q4+tRg4smiip9IccyBiQp6fDEHUYBWR7BL2tUse2eWmMIO6C8ogpoCQOeNdGspBE5Rh2T+HSjQ=="
+      "linkCipher": "WX5XZGEOWsfVqJgsoAzQYZD04eYF5m5jVeu3tx/cY774gcVoJvE2RUXKKeUH2KsjsAaX4+yGi5rnfNZ/zH9nhMdzPX0bQ96kPQ5n1ViTJkQjbxdNGd0jNuNjKe64vVMGmSqXqpt+wwqnp6KTGCm/kHV/PdcA/4IdFe1QbXq6/MlSwPZU+IP9lD+fTiRfEFjyqn6uRTgDLgpk3wFwslc3b7yBhyFRYijnoeoKE2YqwJ8hmcwF1CwHuU4s6PMWW5de79coYbYeJ3h0plhE+Y4i5qZ3kTMnrTea8ndr32jb0Q=="
     },
     {
       "itemId": "8610270297",
@@ -1458,7 +1206,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "AA0/jRmh8sJ2f3LIhoS+wkryYRIJDr3l7iKI/JFxNEkPWA1BJ+W8zHPe5GjP2Hp4gxM+5Krq4kDlT9uZybh2Y57f/Ekmrv5eD4bz+Is4bNJwl7I2y8nNzw40c/jTreMkQHhyGJYCR68xG8BsEvNSRge/SzKxa3uXpq2sTdK5pHsf1y1Xp/jE3y4cyV0ahYLSWjduT6caBN9Ly7XgumAZyOZfxpNyadRnZ/GUHUQqLPtWqYeGzJMy96pRNMWDxfBMRF1qNXsfUBJ1Y2zX1tfsBMolR1pgIqfA+k7FUHz+Dw=="
+      "linkCipher": "PApLXH1Tmfe6OiBoZToRy+bO7rhOB2l5Mx9f3y2+4+CtPY6vg9nhQrXJodgWqqryDn4HSww6DaxEHEkkVyOWwsNgIIccKPWhjtioO8jvg7xodGXgCzVKbmMYw56K1USQST37QsGUHP6TZs73VsNuWh5euRWoPaW13wFxlISluAZe0aT0bWRErew9+tfR67ry8FXn9e0NFntcDTF83fVlSGKOFVvtdr6z+gbhArSkH9D6Bbs8zdt+S0rxTIjEVs5AY9y/5kdHhD8nHbugzJXzIJRTX2ppkZbZUvXMgKfXFw=="
     },
     {
       "itemId": "8494214331",
@@ -1467,7 +1215,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "muT8J/P3x/kRiuKRT4saDhwJ5O2FuM+lZeaw3HO2HpKtv79R8tqLwyIh18usEJKPeVB0kEhpmyjlQOLDd+o/2nD5JIA9q5sPcuvkGX86LHSqTF88EozPvuEouB8Cv4dTOZpjsHLy0pikxfVdNu5T4qbjtV1hnBNioWiBvagTIrag7SDVXDSQ2u3g5FLhpCVH7ixMgqCWsjY3iupVLd+Wh8Bu7doAfYtAgaH8rrCIEmgKxdGIt2QA8nomQjdpngM2ss9VSV+0BUykvw8OsRzF9jah43Tzln/eD86hT1ivfQ=="
+      "linkCipher": "mZ1ULc1iTctgLkObQrYOV7dtqRjJmMya5NtNZ2Yvh40uDoShHX5phmg7oVBW9Vg38+MAikTXUTN48WH1NoiW+O5U+VQGv9KgN/3pTy6GhyOVnpQjJRHLKpkKzhA1CawQRMu6a4Ogr1uHyu3qGCA7cD0tVLZmjn/tN43+8b3v+8dDi2c0terDeISnD5Puu78ZJNJE75d0SRimZOj7c4Xq4qynpCX8jfFIfD5fxKfTZuBTc0Sl4MImG6kNgneBs0BmYT0y3Dy2qtqy+DBPvbXzlUoSoRpskLHjQbrsJU54QQ=="
     },
     {
       "itemId": "8495861552",
@@ -1476,7 +1224,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "STzaVWEqhLPpXSNcMKtNIy6isw8NoXrmIWqL2pLF8akvq8WbJ59lBnaG57+ej+/151ZTm/sRE9yQGalaaK9Rjut0VBM1gwiLItubwVnJP+SulrSVwMBYesiksYjFqYtf/JJqsqktQGttJ/Mp0eGVIBjcnAS2rv3OvSaPW4JHWYDtpGu6JS3ufXE7DMckkwdcNipA0SwcvJhofsXIQ0RofBZy0R7d9VFc0LptbKIcE4Sq1GLVuxwA1VOa/VlWljVQayzvP2nOr19Vybz3z2K0dOZwwDTkvmcqkhcHPjWLFw=="
+      "linkCipher": "4dSRSD/RfpdGMJY93IFChHQaovOICW1l/BPjSs/W2bEB4jofA4OY0KBxrunvC5LdvbSmpKUeD4fHvH187A2nDHMyX9XsRkyD1GBRWceLD71fPo6F1/1CIQnbK96fHxMp/1mdbVUuW5iUeZIX4XSl0hsK9GUJlzwZPWPVE3uTt2jv/d9rjJ4cdZuoUDhArljUpew7Xb04kgdWrUjxF5tGWao3n4o4vd8Y8rwsX5tVXjJvPd4c8MxOZxZnhYqe8Up9dvRQBEKQELxNWWlOO67RoILCfn7CeCf4Z/Q1zy3PEw=="
     },
     {
       "itemId": "8598095686",
@@ -1485,7 +1233,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "q2ezuYFqT/KQvkZhtf5xiG7BifKYHRHMnc8knW+eRwmtjFikf9a6EDVVLWdK7zOgmtKz1zRE93N/Mux8sgABJ3hU50rbNYDra5pcjrznKnG/YzaYJgi57T/MJNyipOEWduTX8vU9Ppv/GGjv66n5lnrHGyxrNxORWWzIU+MrVq8zTpFlukkYP+aQ16My0rUUzXTUa7jLf4Zg+KjoMDfozjpQSB1BEieaPKAU8qPwK68OVJWeEm4wHKXiFFn7DvAAJ0xejjLTCApoURYNyvAAvr0soHDkXX8Y8Wg7t7oFkg=="
+      "linkCipher": "1nNPVZwXx+2hcTmqrYu8FthOUGnrpVDyTH4as2VwcV0zxFrL/VKwoLWjvmPlVnbQ3s/khvv1B7NEi71QBC2tYVRn0nJBGh4qP+9uiVqlb389AAYXf6fIrmJb9A40l1YSKnkLsK2Gda0bc+WHeMNeFoWDJWQn7hmG1r2nCOXeBnxP5hY2Xq91HqOi3dVIJwiEW5ZJtlqd45QYj7Vpq5G6XtZIRF0eGnOnSkCeeB+d9P2c3QD5MnnWOGfvGAKk4SqV7yTshAnHOk7CD2O1LKKHTA6GWK7wZlnBswdUHfuYig=="
     },
     {
       "itemId": "8684886021",
@@ -1494,7 +1242,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "okstF6DtHC+g1LOK1XCpMlFa75Nv4kQCcVuffSq0sfoc69FUc3XIc47rTu3JoE2cRmzPrsL5i0mZiVnCJO4m49srDj4Jc3Dm48/nGy6/f8PhlCCU1JdN5jtjaygkTbGYQC5r49GUYb87Cv8Mzs5LYPofRPzei4j5H3llUZQVetHFV0GNq1wKaph/9t8lpMYhTnkPRY+Ag9WkSmgHeduVflLoY+4G0iz63H6jFZ8fi/hR70PxMcVq05yYqc3CkKOeDz0nXKsG+P3OdrzMrRrNRucX+IV2QXqBw1wtRDD/pw=="
+      "linkCipher": "ld4eYLEoy7H6iZsOQ4oyyhgJ6JFEAH6uD25a9mk0Alf+4jJHNGTvXhVCh0fOYLoRlE9EtyHpki1hvbGF3vf4fhgCYiIz1agVP2bt4r1UxHs3B1+qwc9N+ssdrMcOSZfsoAp2mU68YIkLAw3Wn+B+NUI/hANt+0r9uem57BXg0nWax3PXLKFEFxc/I2tfOO9w0LhAh60S75BOhppbj3/7oqlTyEaHSIrRlj9TEQV73Q1Um/xFRJ9mV22Rv2IHDeZbhNbUlMMiGq+KYiU53IS6quN6VyM8T9m85DNM+PyW0w=="
     },
     {
       "itemId": "8510696641",
@@ -1503,7 +1251,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Kme+xwJaRxIXuklmGGesXhJpJYUCIkgBWJymX52axlVpc53LTIoq+D5QwfF1I9icMCfp77kpDn+Q3aoHLO8rKu/UXqMk4aDuguXvCM0rAynqkzDFmDZAl3BtHxrIujzhRWoUTV7rvYVUeFkD1OHX/V3lOsiuJraKkLeCG65Jgn2AFM35cwDz29yE01awH+k6shj68haT29rsEE0Fpp7IQiA+NcojfLx88tKoV5HNBdISe7GIcAnJHRvBN68VBEqZtLqkjYThvHYIDKO3EsVN5OkKnVpVCwVaYohJea+Xeg=="
+      "linkCipher": "SYpQXCOF/sqjIud89w325Y/RsDZ0F+XPDDhjcZOCX4+RDIlBqpt9yrv3qIrLS8JqIpM8Syka6FQOFwUeFbg372TN3SHdqQk5BfPPiqbzdgOE3cXNFa9iO+UC2nOrGDvUWHpkXZcudGN1dCTjq30y+GwpdpFE1phfJr59PyhoefQe9osq2JowhdStfQxU0fY3SO2xrIzD5mKthYNNjwoJvsVDyepZV2dNPT057P1A6embjbpUtuaLrs3+uUTJ+YYuaD0VS71rDlnoJlQomGzxCYCtgPkEYiov3BpeU/Bu+Q=="
     },
     {
       "itemId": "8518244556",
@@ -1512,7 +1260,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "c9UdRs3N9UU+bRGh6QLDuDFqjEmC3PZcSTpVVAyy3kGjLCPuZr45FmtzK1zEx/G2zHml6snOet4FaW0hV0Q4DqmLWN9H8p3xX7wDNemIvQ9adFYvkEE07a7FCNDesyojIPMmkgZUqGiC50xHoINlzknUPhYhdecHDpeiRUWIlEIeei/UNXZO++wzZicyDHgEkByNPfLqZ5hbQ4esNSefIUuxU+C2l5qhCzYHCAYmKvtcTiBTIrCp2Jg8uPDQV5veZ22sLd1fcB/3lBAqfXmWtOXs1zHNSnvFFaSsiJzi7w=="
+      "linkCipher": "jicc5WXO+Q8szcbitStTm+7k3CTfQoHqATWL4mpgGafHi5SNnzxGymXtuLnH1WfS7HbFiiUlKu7lm07t5DRsa13iJBKZgZdoC+9QeHQZXy3V7foGeWaTWNV1l5ItGtrzr/93Dz1+Q49aaRd0ebYa5j6v6R7okzgyDXKdrFjmkJssjPUYMNFs93I0nXhpuCFDoUGR/VejMcWH8fV4fxDIdS5ttiDIADVHHbas0NNKUZM4eFR7B4Px9ULCNdVnOC0GutBqcuJweznNB8OY6X5b3+yzIPhqyESHytecOE0IKQ=="
     },
     {
       "itemId": "8497845758",
@@ -1521,7 +1269,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "FH3vjHGVQXlM9Mcb6JCHE4qknuiXwVGGJ3exMhkOpjavarVH7cxzMlkM03ugWTqa+4kp6kNK1zIM/0d1G+eGwXL0Ueq6myay/OfecSihhvVe8xawbTL+KCkfJnHG1ieGG1KvijaZH6Aw3tuGHhiKRa/ZyHeq09+sOl7pZjLeDJcwTtRKJociMH3DA8AIuMjOmYSx6HKNrC/0DIq/Yx+af7PbkjqbPU0SBXsM8/8Lc3spZT2l0SDXtjqui+HiOB3NvxRHftPhlqK0D2LoEeGMYpS47RhWytX+7Yr/lGda5A=="
+      "linkCipher": "g/5mCBmAQ3QylANChtzNtJjRhy8UlredX39nwzP8OFlfrUJmTxIVVVeOXQdLKwrB4+zwTiGFTjynAdmBlwCwirJ28G+p3HWThdsbDCIh+aN1iZ89N6eQ/jriADawFphByvO4Tt/X0TErL7930Xk+GvDyPTHtcRI8w6+OFIH8OCo2DVl4s9EsIQMBbJ7MagnphIEM3ykuNBQft1uwZkyeCNpSyUWzTm1vOu6oxJ9V0fDq3hfvPqSSz/s5rDykzS+3XG9HzGd1vOOOu/EE1k73z61wOVQzAz23d0M842apKQ=="
     },
     {
       "itemId": "8497303093",
@@ -1530,7 +1278,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "GMQf2tNIl7PB1oSi+gnd8l4yb/xbkDwzC40ISbCb9V0pp3iaknQ7odCTp+NnCxj2QTvfwhX8U2MEBHf1Ha+eMsBOxOlip1h8mZFKOTUPFrofO4HMllQAkTfTnXJb7q9xCZGWmNf6eXbtjBHSduMdR/lI9s8Bp9qzhFwFdIXS4SaXbSQnOzcOnSHLcSa0f+oKzd/FUR5j1EMZBrs6ILTgCD976FGagklX0WKCzHVvz8V6PxD9qCxl7DpNk/Eas/UrVkAu9s8qEHGIVCmH18Yvidkx4Sx9523eBy8HQ7/NEg=="
+      "linkCipher": "AHiYtOQrSql5tocVQ2XEUO+UHlopcE0eCD66Qty4v1DP+LtPiCR7w1CheQppko8AvVqPSHcU3NuIUNSRAH337g02MvgvJOSWejOeAG/9TNlV6Vpw7W3eDHqobjopAlwvHMktL6qoNIY/p9KXnLnhooVEl5ahEIp+Hp6wfBwjtzXf7MSGd8XEcrXE9typn9QXVhYeBC3UkpKE2zioOYCmEsZCUjFhcOSDdE774LU2MOrw5QJVRJGve64uaquRGd4SCIFfIDuf8yLxBnl3FP2fdK83SZthEnclWbmMe+MSew=="
     },
     {
       "itemId": "8475506758",
@@ -1539,7 +1287,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "umdN6EShOHLB52pfCfYmRy6/xi3dWUCyWgpMC5SHHjaSZwkFGjIBtzM3y7QLLSCZqkGcFBN2udRlJl2SKiSCy0dUtgPPGZoNPS4VmnWQSmqmF2M2qEdcpMorvqN4DHiOX3MH71AeAB3NyDDLsY6YAfLuoiKj6IIDDemxvpNvyMx/+Uaxn0euTnmyWu780cH5SAlEqqlvepdw/4DZbHen743qrlYnXJwpSOuSFAGqpRI4oUVKjMofFY0zeWxq1644CMuWQTAYFzbY9hfLqiZAz/nOTFcMPLylE0H2iJyv4Q=="
+      "linkCipher": "db8BUTClWCm1hPuStKcG+drjpuMhH8D7jNYHpzi/0W0kRS2kbPPXWf2UbQceHN+FW540Q6oV/ZA6u6TIpBPTdvYd8QDQhqX9sPWCJCP7GX1Ntp98dLCmEPoOTrIZys5cCLzZk7KvmJ26lD7NDX4JUHW4DBEYnV/d/k5uJgJs430QlxhVCmBQJXIDQtNshniz5rE2XqOxgN/x0piB+oAXqxARRrAsPdl212SuUQCnuQcpDs3Qyc8v0DnGIYXKb2M719ne9VNf9dOYCRqX5ahCnwCbYSjMj7fncieER8n8tA=="
     },
     {
       "itemId": "8617384573",
@@ -1548,7 +1296,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "rmB0sMqeKGWacTjeHs6I4yqtcgnBzDxgDBRwfqi1ffUdo8Tng0r6bh8s2jUwIWuOxum6lyOFuW9uCgJW7qactpj+9jqdZMGi0vi6w6fpGuzk9BiJhg5hUpMT93i/tAIptMKz9bnTh5iYfQrPfxbrw0en5B1FmZgGYnmcqHwwApY6rXnms4nLzZxevYI+yKTgPxObNjq0pUwE7OLxit/y43r60oV9myojF/SpLE/ROAKV/TLpAc4UckfPs5oq7itFyRPrq3JwP23KIkMPpxwfbjqig+JVDVsydDGYzcXIEQ=="
+      "linkCipher": "Ljole6d69tYdoTCCviBm9qIx4Y62qRn5kg/judSNoGLhdiiBZh92HBl5nhLwLEvWQgLXjMossT/Qd0TmNhwpkKF/XnVyomH6yqQwRIamdhleobVBbaTKPOW2K1mzZSA9SBzZjJhe0V6G0njdYXBh8Bs/6GNDO6zU+joxyHStvdMciXaiAx6KYtbkgqdiUOMWLU1pOhmYuOwWu67zljHhHVWkHCKgZjWFeorOFnBufC9b2ZNYwOJqJ9KR6Ylg+ov2BZiAszut/e2HYBr5OpRXqcahZHQ+gX1tIoljJLzdUQ=="
     },
     {
       "itemId": "8598398010",
@@ -1557,7 +1305,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "oFZGJ1+TTOXzM0YQUEPvf1ezrejrNiDoYGmTKNvr8PK07/tCTFVHxfzExgWDlMz28Bfc4B75s4AWGPMmXSWuoDaOveJWuFGEfc93aJZ+wcOLFEqH2xg3OGRhUZpWyORBHltBfmTDCPNK6kJhFHVC+s7FNrlvJ6wrcrRRmidd1Cp/ogPIdpu4OcjqLgzZ7+PrXyDf9UY3pjKHNuxWIzRQnrTvlcdur92516x4UHrfq3xDbcraicoDiJBIQj5WESMmSDHqh1nESLi7oXUJmnwlXKQfOWjmHWFb/N+pFBUeIA=="
+      "linkCipher": "JyAwWlm7Y3L6uUEzwqR1Y69Strl12CtI+j785KT/EAXRcX/c/6I4+BXOQcBUJJFUztBUUS1WO6yJ29P/7QqpKChzrQXuz7XlB9Q7dUEiC8QUiJXE+yHhUR+nI0mzK9ncjGtyH0gorkuzbzwNbEmLPnrewMUjXpRG7am0+prtcGHcqdVBeEuKHkRWh+s3WEbFBG9LLnUgztO/x2nQ57t8dJUe+uZT7mfPSzCI1GjoGgLc/KkRcY/g0NVKq6AB/BCh5k26iHtnwq4X+TgXpGMMdZgG2FjSqZoagvlgwqI5Ug=="
     },
     {
       "itemId": "8587787836",
@@ -1566,7 +1314,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "8z+twoAeGjxdCUlt6mQsytzQIvPn+UcMuTx2JTO+6+akVFkNEv2+QUt3KtGNSzdjskqht4NXfhYDhtEQKyVg8Q9ZtZ6XaD6NLOcn70o4S64o0gRtD4+PrMKKJvynE4pF+W01bxu4RAd+rYbsCP0V1wtlqtRtMx/h7+qtiRyvrXyGXDTI+bUyEn9A75YTk5Gmay5FBj6sqL9VCNIsJJDWy1NGx7hfCTlvl3OKRENuZFAr8dX2IeCPZ6MpY4l6tc1EKbNGw0HZSQ5ee8yJH+lSIfplRNL1VcwZU6kn/E6LJg=="
+      "linkCipher": "qRMcRzNGnsLXch+pp7Aso7v/T1aepZsYDKKaERLBXF+3kU2+mWJJPJxP/Dd8hsTeOuG/GqZLOW5+RM+a30J4A0pC/V2kKSSCqTmLJPEvNt/ca/2mWT/aTZhtbTuYciYM2lZPA/O3ZMoGRKSUoxQMPUW2Y1bzswen9B2qWRnT1oXJMrQABncNV9ywMrL0rpgyikWHuZU2/jbrx8wVsI82MABLnAQAHcWomlByTYcLHvyJJjcGNaB/VK3Mtfrn40gzkzmIhAg7Vvwltei4cgeG6OS4m+bhccQqCIsldvujOg=="
     },
     {
       "itemId": "8598124515",
@@ -1575,7 +1323,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "+K3+1jiYa80ywObF4VneCn0gauiRvR6uze17xVBU9QCxiXCUIsEfIVdYijK5urkyYkOh3ZedA9nuAVPqzRTbSaow0797INLrnlZzLCDmJ0udK+i1IDqTEfuviUByu72UBO20GdQ7/KuBgxnye+r2GqZn7KzM0+3dYSm1Tc4UDxFICnSLep7m+oQC/EvQr07Yib72ot7TbOHNzUu+5LQchbcJekVP5EuCf6G7riG3wiypPG/TSSiLwUMxFxRjKeBnZ1rIj4O/KRMF6uOAo/J5DV+/tP8YV0n/nOswClIZyg=="
+      "linkCipher": "c0fLewX+ipNNjjuSgpzhXT6fSkrttoOZqFZ7jEa3yS9SIqjY7Wr1dp3+tB+zGvd8cP3339If9GLJZ6Wg7mApHDg+RzKoxUv408sAibsR7ZjHy+8WZbZcKSiTrwMTIJUU68hC/lWXWGaf/4Yqc95qpFrhLg285ykwd2bPAv7t22QpWfPs19CpgsTyO/RYUhhhk0w8ngiiECK9k6fSG3BoJrK0Ea19TOt053q6hKXge7kjOIjZWPYB3iggkkXsbh0c2RN5IkGqRMmcIhfpEqnT4cK2Tld9sKq9T4AbeZTotA=="
     },
     {
       "itemId": "8702953419",
@@ -1584,7 +1332,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "/uRK40n7p675ym9qAFi/SrHVNq0jTuS9Y58muEfmFGKhWd+Pt6xW3Ph9DLGH3X+xrhDjuqfGyioLgqjd1hJ8993X+XH9Z0xLR7/kR8F5CHJI8OwtQpM09kYQ0HdQ16KAKWyM5Wa4MjvT/xlQPq54Wx3VqF5wv4jkA2NhTZbijmbc5WX3lWor4ObQX5lAy7Xq4dTYMigHVvWRh+Vxro6uDjIDC5QPv8HZqFxJhXQFiuhwOsa9SPWM33B3cFcGi63VXqP05pyAWBqtpKVdj9cAxciH7v54EJ040MHhdxONqg=="
+      "linkCipher": "I0FAdNCzIuXbZLwdZ4+aZWQsxGx5XVVqZD7Z/W0uW9+AX/piKLBCsdsJVItIfsBPSshpUrdZE/DYiac8+ZsVFQMj1qQtg30wetZspm3fO9RhpgrxQ6FR+tD78VKhZC4SAcjB8M49HKDUhcBqYrKPfKC+iDHp1ObhuPvKmYEzJWbwrqA9j8eGAdkOzfcxoYIFMLTrjdb/3omMp8WR+Ow1d8imme9qrXLJv9yPNGc9wj+5CWc09WypQ9+7zDh64RfZEPsMnkwdS085RVBkANasAt5zowHPcaamjTf+u1Jj/w=="
     },
     {
       "itemId": "8509869886",
@@ -1593,7 +1341,7 @@
       "niche": "Строительные услуги",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "O65nWCoP96zIQ59ENJYfxis/2XC1W8A3R6y5e4JuTKH4+OfBn1cxegJwrrFbgTEb2cStX/U40D8tj9xLBpetobgaoTMgDriiJqtx2keHDK5N4WDHCw+FBl4w1IqxvGjWNAsSmHCvMPlpth3LIB96CgfCTfRO65NLXQsVl0KXGGnDTPQLMW5c6avF1pPgQ6VSsX/Qy3hQF3NhE2LJCWsBzBVnJ/i8p7qHoW+pKeSOf7b//5ZbgJEizD8O7n+i1GJQJfWeXcbhQ9iErGIdsXJ6L3HWvbb8eIEr0neeoR0V1A=="
+      "linkCipher": "iY5yTYGXYKRx3I9ZF4hmJkY9G1DwN0IRzGrWFs+dKSYxeGcCaajNaq2K4XXi3wX+CElqAQLG4nXZBpkvVT58JDSAL8gCtpnc1/hsxB7G6FrH7p7fJNtB6DD9I5iCoZkqaOnxAWLhmhinlrVJ4oMtv9cD80JoQX3uPLYR94O0PD7OhA90cpxlyhSWIFJ8mjqtIccRle8jrD7+bNzuqvX1o11o75yugpbiMMrfGO1tvI+kA5OKDtCWoyU3nTCJf9rqG4afHE+ydUYjC4Fh1LTcN8xiwR8vI2m0Y58zXTaexA=="
     },
     {
       "itemId": "8475395748",
@@ -1602,7 +1350,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "gpdYl5hOzqg4i06AQOL2UwRsXTSKbvRlCEFkZ2MRWLU2S+GqkTioXXo9iAm7dbvAAONkER9tlqeQanyCV3BIqwjdn0TSi/1Y7ZFdD208cM5h9dpDrw9U9mDSwrz3OZL1B8nFWuBRiAdTnudIr3XlvRPAoOLJ6ADRwQDYaspDWUsVOwpUExruU8v9TQSoE2m9B01NDn8da1pyHBYYU9uyUW8mY5ArEEMYbH+Q6Z0tuKuRRs+mIX6yZS7NtHw/hucGlbBzjn+hElw98XoJynOEBX7SZLSMvE+2kk71AQuJ6w=="
+      "linkCipher": "TRUDZak/urzdLNCXDj/SfCPzVsfJs6XNljYQFWiaoW+8iDZjlUXWrnjlAo1JMQD6V98n8NbFVQjX/z2DbmKHCLsmcD3F3X8QQ/Fzqopnf2peI8T8EhZXqflANalbUt448SJ/REou2tGdSDPXsUGS+ScvnWdmimRjTtZMXsG16OcU8RJbQF90PotWDoLXfdJIyIoh+FOkL9OD6EK4bZWZks/WtgY/eaIHG1yfgnQ0ysmr083BFeFPXXoDd0NaeM82BglE0eaD4Gk6ce08iujo4qoK1Af6gKnwYk83Ka6Riw=="
     },
     {
       "itemId": "8705088503",
@@ -1611,7 +1359,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Ir7MkYhRGNEly5MyoYoVSYIahCZy/Y0RK4Y9M4D5DAeVCaYtxee5UmLkeYy+DtlW2qKldTSWZayuadda8/0SgG4dtu8gtHfj8Xn7eP7U5dcCPVnr5DcUdhZ1/YlxLeoUS2A0EfWJ91AkkBbix4JAywJs5SzUsJJNuk5JWM/M6pQwZDCKKTisOuLFWZnXcqHqBjCZnrBMSojCIkgJTuwYCb5BgYaG+GWQkewPMjUOQLC2Q5Q3/mwoqjhGIk/7nC2ns4tqNHwidFieYmRAtDnR8AoCGzkGdpzPUzjIPbnNcw=="
+      "linkCipher": "jSgUDzHWxnc9LULMD4EXOhRxbBxenrfVgWSrFpkXzSKI1AdEllA6aFynH4qN68M+AFXrhC8z8HSy7MrOmIbWEUTiS4+tKEhQnGxmJsulfK0LfXOCXZ/T+NIjRBU47EX3qms9YERvZSX9rz/l7qcSLkjKGEhy4FI60FDi9TYt5PX+Epmt6IruuU8pOOSQIL2PYMefbiyTjG85ySeNgXVxPMV+/SI2FfeEYe+lzBzlIZpzOWkz9XlPKHyJRb1oRotJOHQtJLQTZHxJK2Wc3qhxZxPciZgOgnUP6ur+RYG7nw=="
     },
     {
       "itemId": "8685224489",
@@ -1620,7 +1368,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "tKQRU1cI1/JO3ZnDmTNLOjx/EvM4KoGKlawG+EV7sOfg2dr8SZDcyiKmetEGvamoUho2p2uDQrIdy9bnk1DJdtxjKjSYbsHwe3KE6ANd0jdRkR6tmcwfxgUuFRBpXdcgeDSVXjgeHKTMHjVYL2dRH2Y/nMle/aVuepyDcTtnuXYh7WzgduRKkvFL74hqbyOFde4CzMbCBegySdX1j3ahSEy1HbaZ3PoGkJ/q1KPrD09u5iHvUpSy9dAvKSzFfD/iCXJNNq7JigVVXZylD1F+aMGxMuMVnirgxIpcVVI0Eg=="
+      "linkCipher": "pxz0rPnf4Ah+XZxHOQcXzcrl8/eJH5AHd8LOlUd01Ebc3eYNi4AKdz7J5zeGZY+1elxJwVQJruirfN5r9MtIvPwTbvF42gnUJRPhkWCaTJoK5PG20QwGnHUE0HQgYwJe3AcEblzBY6UQRTJb0I3RHxJOEGugPflX787zNRgSttQkxjt0TZttLDLEVGkEVfOpoQO4EbBHGKkbl4YCv3PZ4vf6G6p30ry27OHRQyPcJ/UFHwIRKPM52ybFR9I+q2W9/P2vbFJc7uVjzJrhmMVNHxm4MuQ+QSZpTJnwuEdPuQ=="
     },
     {
       "itemId": "8456100970",
@@ -1629,7 +1377,7 @@
       "niche": "Строительные услуги",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "bKN5C4FCOQTTSIbgXPjwLwiYq21CX7gpgH1kLChJgyaDo0JOXGyvoRpeC593OFnOS5TZpK0laVvfjQOnqUaLMRd+lo1K6Sgs2peIXeS0lmfh7xOQZ7SmiOuQzTen7vAhmJPyIXF9ytjea2h9W0FJon321OCuadV4yT57aZklyPBiFfSHROFf6gMIOxYgtlbNkpZvF91RkfHjuDbvO9Cf8+mtGsviitproSMhgYHxCCc+H2Tr2fOIBIdHIoNVJLeKLFz5/iENta+saMNtvEb/a0PrN83ARfVgY7MoC+mFDQ=="
+      "linkCipher": "w+gp1bCP24tOoWIm/HHlLf8oAsI1+IkSsNCGQsehTlV1vBjZtHjfC8Nj+4AYcLnVD6kPOpBtOoAWeSZUA7lVZ2OIiXrSAgQLQYHebKf8wvn1EfEguWFVpjvImA6vSshYjF0TprhLmtBPvMnZ94pF0PbohwZEDBcX1nFmWd/QzIWvOgiV/KSGc2Kv/shiBSGNkiGjrQs7Pyr+CV/OCJiOFf8oTTS+LYizrAmW5Fp18xHGOgDRagBhOjH3Gpxjv7HfD8kSO6YOhSSqKILsv77gnB15vqQ1fq/3mBwuoGQoIA=="
     },
     {
       "itemId": "8518320624",
@@ -1638,7 +1386,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "wxvxTMB6YxiVivD71MFhtgrcsa2V4A8WEZvU8f290pPLVAk5Hf1uudOrmlkNZMtyrm3b/hsEI9mBfMsCABArenum9PPJl5l2mVwIlb+/lst14abzEC3eKxYvWCULGiBs1n6Y+pCI9VjJo6jX+EYWIPCd84t5Tfx+E/Jxt9OBKieXSVOqdcpRyEklVffQMnPMYdqqICjc0lsMqqXmyDGBpMWdHhgT9J1sKO/i1qChpPlXpoQCifsJKfp/rzODxVlDwIuKAKw/E6+ybffwJKH6Rq+6MychgLuYPIYSd8cPRA=="
+      "linkCipher": "89n8j0OQGO8kWdXQqZOZY9FBqVDRbyv95VilkdU59qKDqN0jS8LuCIja6SqW90qnK1bMklpqgrL1kqGiW6xEid4oC0F2xLMQqEI2V7IT1WijIm7SyFWnEen442EzEzt+0jIzGP/wCFI6MuAlmHiT2JaiHc5PJuTthqDCHkV5vqaxhbwGefPOnwg0jPdSFoJLFRWUWgyRD34d6UTFMwOgVm9G+ZUON5u689eAXWObROcBfELfvFzKVXw3H+BoucGPhqpq+PceVDfFEuAh/pYJAJotW0igB9vfN3myPw2xQg=="
     },
     {
       "itemId": "8611557917",
@@ -1647,7 +1395,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "RSxPbuCqIIl8aZJ6NnaGEh/tOvOL7YHTLqTUZ30+yKp5d3Gj9KON1aBE89S9MyV1cpJ5sqggX9ORfLH+lnfRzgP4fT2T4/3xgwacSF99anxrPEDhVzqCfieIi0jNt4/OXOpUb7rphmzrIqEbC6hYHc16o4U4Jxa5MPty79hsMiCGhz3ZZbNruP2SOyAka+uQac9ZJk1+R1zUWvc/CMMJ3Kx7bBw5lg+fB7uYpbPVlqh3pmsHlU8A5QPF5gMlrU53MxtMpZ7yJfFwAk0TCBEVaRMZU1My2/z7KXihNnPljg=="
+      "linkCipher": "GeteyC6n5LBcTTyt36kDU9ukHXRcv7Ey8g8lLf0jCFVtW6vYGRbTlw1XluBGp1POUwbj8YgL8TSgj74ep6Ko7t9sYHwFlRuhwW0i0Re3hxgey2S0m91QPPiPbmY4UkO1YNZx7AQujUASVYBZdv4q7B8AvtPL8vyISXFF/KvKGnx7k1cPTYQPKQrOBp671Qj5CRcCPFswGnTcqJFj+O/sj3HGfO6iuEeuTGFobwh0R1Fmi7frgd+KSRD8eUPjO2HcRYG6UqaD+rPWukMhyi82VuZjvF7zO6kPVAUrL67mIg=="
     },
     {
       "itemId": "8586562637",
@@ -1656,7 +1404,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "zq9nbOr298W3w+N5Qs1mpFQ5L1BmSxqbyY1sTgX8Lyi2r5eGN+eXvYxq8o8Y/oy8hisjCUaCnNAHNltwVoENuEs+w9mmFf6RJU5k63pS0taLVIIOMu4/+22SoWIZ27q7b4mMhTWh16rtD470fpCnUkXsGnSJD7CmWRGYl0PSuj5EuE+2BeqMsS5GDhctiQtPEsxrgsALC7fCiGabNczcDBDgM3Wpc0oLwCmVpMWI9WTZE6QmpqLevElI9Bw0pGEmYBsjqea72V5A93GQOOAYUJ3277RJFOaLJlrhaHjF+g=="
+      "linkCipher": "3C7D5tr3Q2rzeO6OerhOLEJB3I+uFNv+qKvh0PafsDZwrnHmGoBn9YHCUMF86txfJI4aB9HOFc8s7E+xaAHynnzrblLsIgG35oAcnsO2SBI9tjiXUgiy7Y1Z+7wf7NxoxUdpw9ugfjka/55sMZHcmmWPwHlZBcFDZfJJml0M9Fo2sQRB7AHB5bTApEcuTNOgywyW2Nz/XPBNMPUwhQry2gLfSh3SlvklywSowvOvG/xWq6jOQPKJysw86NLMOs1+RQn/YC6aQ1/pqcsHAGURaXPMvWuUQqJVokdty8N1Fg=="
     },
     {
       "itemId": "8538720514",
@@ -1665,7 +1413,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "WNUGp23qyKRbcCX5jRcGgt6Fv60coCEw4li2wmBBXSlY3Wd79Hqbtt8G/3vDR2Zp7q8+Co0ytCkc95ECln4tt9YWh1gOF7lnGEv1W/k3TP0fYP+toQQl+E1hJ+iP3d+KguXevrQKPbbV8RA8TtKwWMwAFyplfl/NsaTepTskV0UAPqS6o31gFllhthAyT3lLI0WhhL3edWJ10em23lPwny/oOQPgSOsnqGdCcL5tFMfbaUnLIpxeBTuH/11SVTID0plYOc1/BY+e+RyrnWERJxZC7dwshr9hCHt3y3i8ew=="
+      "linkCipher": "uf6YlJFLkkEfFiLrvZeIY8ilc8wGWnnNcMz7xHiCgzmuTDGO2PNnHKewtmht8cJoEXJu63doKEsxuqjZgFuwfiHZ+aMkibcT44bBqhYiJEyx37bA6FkQFGy47e/IYX87rfm0pVSDhIO4DH61SWoxdOn9Pyca39zhKt7T1jVhgkxc3NXf1jJ5t1RzRO1L60Wj4gCqN43Z1lO22v/mZH1Cblhgnae9r1LRBTJR3K9x0du9cSPmhbXZFQjvk397fZeviXmtOHeYbVYqnhUQy+ymJEua4gcFrnO3URrp876Rgg=="
     },
     {
       "itemId": "8475742858",
@@ -1674,7 +1422,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "HLD1rmWM8CV1E0TSiOqpUxXeHGU+eJabfVQM8OC+R0OUfXhLBHPbwBRHK/FNjvKH0mBmpOkqwei0dR4x0Z43TloH+eaFfKCOsgQPIKxrDjhUmEp66RFuCG7BwsV/cmtsm0zHKdO0oORifC1hJdE0QQY4D6ChvI50KdU+2686uPsVrpv/fJui4KznsG42THKClKzpJLbCIxnkNVozKM5d841HTLWTz3rhmUGS2mIS9D2g1Nob68fgYR9lPmtjJqNDGAGxqy+UT7dvBru7wZkIwbclK+RXIEntiBgO/en7EA=="
+      "linkCipher": "dbNnjl4YOi2sjUw9wwE9FWQHnuFf0ybyMpN8pE/96Y1bwgYPU10SLDs3MatncYSAqEE1AeJHVvQX7bPTNnGegDq4J0Mggfgqi53VPTGmRxYmRuBU8WJi7OTDnU69FFJfzwU3Hts55Jp52lY53ng+QnqCFVEakRFeMCr//KjrPIj6qADl0Bfge4UWkahd9TnnYeXahxIEmMHff+OVQJbbuA7DFvzoZR1nurF8jrI2M0jRJEHWpjEJMLHhvxgdHS9QqvZh+1Sxu/UpD+1rWNZJBWsZ3ZnNh+CKn1QAwF3pQw=="
     },
     {
       "itemId": "8510703979",
@@ -1683,7 +1431,7 @@
       "niche": "Бытовки / вагончики",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "VYYepUtDysT+4pcdxKfjdGlGKXPBJ10+Bvnljb4Vwqihgx4y7NHcz4dOY/sEmi1VrdTx2HzX9zJm8fYoy0/4h3M7rKFXsktEeMeAzyG2LyeWa3y1VI6hUGXSgoKEpgVakGrVSQeXrd6t/MIDAgigiUl2AvYvCRX7d9VwUNPLRbStZwfuenHU0x4Jpzr3k8xOhsNzRBWMCm1iDXFXCXji752EE843b4eMtdvv79dJmydJFq5qUAMrVGypd/iC7c4KCBZ8squ39fopluVfr7av8LvPyDOgQj3F87bLjubD9Q=="
+      "linkCipher": "63c9238iuRJmfzbW8ofwRk8kQKraqcmCXiaYs/DBEjHA+al9e2AIpXYbG7PnqnzZ2F5BxMgrlpe250oRpBShIUd22ngut2XFAodIvsrnK8LWwqy0JF3mmMS7zf0tan3DRqDorWBFzlrAKdhqnfawgnIOoeLY7ZppB0QNCHNpMkPegzzwEY1aiZl7CpuTOwMaNpbJspdfk59xAZWrggwLpDZpeHi3F8kvhrv4bajcusSeyX3aLo6LSGlT9bI9TabjfA7YX25TZC2KNcV/6X0N5ql8AqDu7tGOhAln2ToCqA=="
     },
     {
       "itemId": "8672199028",
@@ -1692,7 +1440,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "aLQjF4ethmBXGLclJDGjGf8YoGuE+2/KH2va6iB54ELXfsF1uTPgfkZ+xnNMPr8WyYwvTltfPfsdc898KPeCsxB5mpHbEu3J74//S7iY0I3AblmK1v3Il8fJW3mETR4PUeRnfv+o5dZDiiLLNEx/uY249G5PdpekFtuQ5yc7Yl7ohpM7mVWYwm/YGxAMBeetbRxr1gAGZhQr2hmZ+ZWOT/aiJtPjCRTS47ywHf2Nupg8Y19zbmB7gYVkIp6CFpfFJFm11+PsISmYHPTel9hvUokwq92bsMPUcbPi45gIXQ=="
+      "linkCipher": "rz9HV+p4u/AhiwJEKAXavIrGYIf2BtcMoZslNDC2kc5dU0Fw/1R9VbV2mbHmty8+8SzOcMbU8Hmkrm7/3UI0scxEFQyLgC7R7sDDxN0+U/04cSWG/AeUknWBCAODVU5wYTECUaYOiJE3ZYBD+0me4qRBA0NNSN3IG8SSYeFCRRcB8haoZWrun4bzwKZ5VimfHWAMR51jx2uwNoDSNlHLbHFbWRcfo3DCaGcUsVTRPsQyQ/xIzwqRdsKC/XBbjc5pplMFK6gapRE1Mb+iAi+JqggPtjV5z89x4pPFHkR9fQ=="
     },
     {
       "itemId": "8459951740",
@@ -1701,7 +1449,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "yTTo8w5GV1+QIT/bQ8Yt/wrmBlsh1LKQeTItFV2BlUXX1mmBLfGid5IuB/FUK3LQkkV9EGrX5PdSyczrSO2qFk1j2LKwzUvtvuR+8w3kQC0W5xOE+Bw9nSVK3gr/CMzebRO02Vs0KE8NOiRcXxZsOc/6DEdPG91vco+IgrH0s1HSMXTTudyow+2ngC9ItetPylIdLi21NfxatWU5IGi2GGJMarroirrCBpwZMGNQtg7HdK0rT0SQugw51OFcPKa1Jisl9+mVt5eEi45s/IY5xs5fAUp3IsX1APVOIdJ8FQ=="
+      "linkCipher": "LUV86QLtBQEMVBCKUlh9Fioo9zCppbmcg9RZLV3jlCXttksryqWCo91vaCXKml632z3JMXC1oyaUBm4Kh5VpU5RdX21/rRxSVTfYaHzXNZqcz525MbuLYZkq81JW5HXGLW1xXTPMVxq0+5PsGPtfXmtd5rrJuRxat0V74iGEOocqGu5HMiyviUbGeDv/0g/JtcQZhm0TpyFW30ruFuJt+RVc6VwtUFRclWEWm/etpvsOGmMwlxKIo6+1h0KwOfYtguf/aJkSS6uVdTbV7JzKPryz3Vy+qOqzyXoBf4aTQQ=="
     },
     {
       "itemId": "8610747120",
@@ -1710,7 +1458,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "Ew1iV9Tzs3HdMBbn4Z+bev5MpxHK33zcvcUP8vGRNCA9nYVgOWMTgy+3nHh5F1eDVYyQfuzb4f3I3y1L7rP4aJNprkzQHuHU8csdnN6Hg7PSb3uOQLbYrkBayU3gpTD+UctE/jZS733I5fElTLXEQ4L/LFyXc8NnxW76XXnFOrhYhZAu8gd//75kVhD/mWgBHuBxgAWQTqrB7J+7TKm20OFe+V+Ph40m22Zj82RQ6vv3v9Ugs0HKd1LjzkklQqGICWfPzwWMtLeg9Zw9MRDmgU+tIo9Lg0t1slsf0BFAyw=="
+      "linkCipher": "hcFmAdT16XaXk1DCnuunJajTEdrxeZCtwb0kJP8gRHWWdfIPhI3V8Yax/pJZB4auuK2Xp0lFdN+wbTaIjGB059zWb/xhONVe1ris5Jrp43kqhL7O8nyETA7Yoiqo0Pyjz2Gr+WFgDbJ3cJOTP+Khs+uYy+pvKohtl2PDQOZtD9Md+fiMPwjlQ5GJiIKZ4NOjMD0yPdEUtl8YZ2rcHl8N2Sv/CNlF76G7VIFQyil13UVPpVNuULvhWYr0kelPZZx5vjPF9+t7+vetCzdR0jQSOIH4QPP1cV4Oc1H7EXL9PQ=="
     },
     {
       "itemId": "8627725594",
@@ -1719,7 +1467,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "f64f/ywufoEJiqzkCdRoaB0vCtqdzBqvh6NFeAWnJV/9jnvLen8c67nTDh6K+HWXviMJQ+bF0EdeIo6re96Hre4iGSsb0kRH6kRIus5h6a3jizaMAxGqTV3WN9sysBHc2qi6+nwc/PlJmjBqVXF+UOBScOdSGmWk9uYrRniwvOAt1e5RvC/MjD9PU/e8s8zu+jc6DMZvNY3XOpNCkgZq0mSM4/3hW45bBFLgPc3HxScYtnf1D4822h9/laPoeScMxFHbq9FIEEQR51DbPLgMjDk6MfPruof4Xyco/7soDQ=="
+      "linkCipher": "m8W+g0u8jxMTc3if57g+3M2ZLdhByao3hiUQeISe0EIsh7N7q1gdeXvwVi/1vy5jrCDzC+E4+kW40cdouwBbrVqe1wPupvv4TWFPsv47PZWfF+al+fLNaanlK5s57Ka1I4EvW1tmGRtNjRuWYMLByMDxluepH7QQ3H63J4VzDJGuK6h1U9MA9gL/ipRFVkUhVKAWzfG9n5JFL/Dmp/74svAxjG/akozxB/m1puHqZuPCjw4YNB5Av1QQfxn9tWrPNOujjzpJkA8ZGTVSc037hBKTXbb17oDPzmD0C4BEsA=="
     },
     {
       "itemId": "8475858663",
@@ -1728,7 +1476,7 @@
       "niche": "Другое",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "oKQYVNSQcHV4GZlhPBNnHX6IGXNGeyYJL9gE4xDakVWyVY+9ZqXm9wcZS4u64Q0rMPhHNTIOTzXKxz04lPfzwIaiu16yc/tJGL8JdLgT1HQSJqFIyFbbXGbFG4Jt3lUIbGf2iyp3buXEXmN41bBveuxEL22Uciy7ALfkbINfUCrkAh6XuQ8ZWCLMa6b0c8/yNPNuwY95WfhOV5vDTNsGm5ue5da/qsWTIfKxHPVs1bocJMG8eAnlkf+pzhL/qnrsfBz+lV1PG/+LK+QxxHK+GtyM3/3zFZkiDTSAk13UZA=="
+      "linkCipher": "Zt1r7hdib2PUr89zwFf9oNUG5l1aJmtnuBfsiLl+mhbJ5kY1OLrXunpnox4jQCkMWPWOIOitBw9aS4FrX5W3ggwgA6nPmWjUBJxtzgNLVmBC7rs9VMuoOB7//7+EZPJx7wyga3cZYLW7fm1E/JMU8kdH6Vg2cwktToX/S+KY8vckpqwMgWuTWddWX3ScMgyKKmpqoS69u3HI2zK6l7Si4VLdWQnDG4rY1H5RRcU6BaIg775oOrghqW7hhJGq4WlzkZFQ3VIGMXnOYRZ3IJw+pf9SOKa3+mPlSlZNKN0w4A=="
     },
     {
       "itemId": "8617969292",
@@ -1737,7 +1485,7 @@
       "niche": "Строительные услуги",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "1vU5w1lz8L6ctLq3nM20MO7IlmlMVUzIJ3PIBmRaoVGmI3tYtgfcBm/Gve6s6mw/++h1OuBR8POEvAKGcmJw9Y8TN50bbIJLvL3h1Wi6SBXziDzJe1F0M0YU2JZzTX07cPY0JQp6NPC5WJi0ssLB+PXZ88/Ip852c4CA/mfvzE/veQBEgWNmi7VYQ6D8GrTaPCQedivZFKfXukKS18rP6hNZoJyP+T1L4Bn/MAYD/yZOHXNphQzEpXLhAnAB7Bk5SE1HK9XzSzHjpHnyYoq8+LFqfD48vHdLp3uhQfaBZg=="
+      "linkCipher": "LvZZCrhnmtojmltii0mU+HVzQZCg0PFWke8ss0OE93jFSpn2j80htwXcYdf6lb81HtXEn8zK/mouz2KlWijW03rD0Klk2G6EB5zDGBb8PjZidgz1A3O08bwEI+hyClLi/HI4mdbz8akD26cm+zVoqvI7ElAbwo0QpRYbU6nNJ2DVzR1NNTKSFxVwpAMYB6plsI0xvT2rl4iL7E+CnDC9dOhy2edpzqqYtf6e055YzUhWLQMHeIkjxGNXYqXPUqZfdjcXRT+H+2tM7HJPZWxQt0RlJA9Px60+cjqit2nMGQ=="
     },
     {
       "itemId": "8460544696",
@@ -1746,7 +1494,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "OHodLJ4Q70oRL8p916PCLJliZp3IH6KdVJFueWPAgnPQ3gShAZccxMv5vSK/fND7Y826DGj/iH1EE3VU4cIa71XNq3F6r11WgR2nR6B3T67yf6vROqLzkmmNqxCtP6YZ24hi2szZiJLw1qBTCj+U0YIT9sn4dhmz4YTv6RMQTwPLIr2xQCu4SVbt7VyAdM+SraGm+bRxTk60W7/ExNR8klcBf+VSxXnZqzoWgoEdODjR0AD0GLQ5TqFrjE4VbUwokmDdda8NpdmSjE+kFRD2paBQ2ypRytViKnqWGzf91w=="
+      "linkCipher": "KEj+UInsv2KaPR6FZRIJSzZBv/g/QBS6unDElPA8EFN4HeJ4+Ceknq/H6fRJZwwadoo/rM+ikhsRQF9IfhH0CYSj2zp4QdLijwUoh1Ax9QzT8a3gHsvNBLGYRs2P3g6IcMUoWF7706t9hc4sHdgGQEtvtMwU7L00j847hdIbzyUgbWq3xj2ZteU89Hhng7Y4pn6FpuFsDy5KLF7YiCHJZQ4v4PIi6xFTNpjS2m+RvZ++3eXp8HAUyee4AB8KKe6khrC4/wQUvvahalNaCz1M7I7cOr/d21/o9R3IcZd4zw=="
     },
     {
       "itemId": "8510072422",
@@ -1755,7 +1503,7 @@
       "niche": "Строительство бань",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "cdP1GjkPSLhqASdd5m5Ddm62YwzX5U8ZV2FwtUHKFCWZKH2SMPBoYZeXzXKyAUMwWTQtUbLX+qLpmexayYRfotoji9QAV2bacrGmnO0YCRlZUn+c0e4gikKfp63ygd8H1txZKEFxLc+NKL7R674kqf87P4CRrGXSIQdFnxvBLFtuFsTMx814B1FryOQYSfEDjDiwDup42B8B55x5UiK/VgUL+gc8ArXAgE5pMyC5Wq2FGP13QwbfHLTmGo0i6VjF0qeX9XNg9HV0V+FIiX3RITqNHoeLhhA9zMr1lTXh3g=="
+      "linkCipher": "l03X2sR2sq3JjnlgCH/s6m7CWtYNH1J5Dy1jq/E7xOLwE/utySQauwlV6r9eHuKPahF+Td4pMFxUFCVpNvv5phBRMGXPRsitKkDuB+IVK3grv2Rhuzn8OFu9el74slVVSkfsXixp6rwze2aKFJuZi6gE8ToVV9R9ycFsYnBMxIgjQFPAYrxmYknZhAzFJsw/5jJ75u232K24gqqPBd7AoNR1oLndesp/gIfb31WuB2VoJgeA+eLhSF42a9t0dSvLrWOgtlNq7gham0u5f5H5ON8t3jrYv+zRickUpGb4MA=="
     },
     {
       "itemId": "8548274771",
@@ -1764,7 +1512,7 @@
       "niche": "Модульные дома",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "T6byBQVUSTZK0i9rabZ5E8C7YVXZsrqeWIn+TJw04T9St72peCAy8MuQPcJpObm5sUWmQPzcLh1+sBJxMrD/umhCay8sZtCdvZM6f3Kz4/To9NEyh6yJwdJuYv+zinVGrQ9j4zHaJPfPLazBxKziczFI0AN7aZAVkH8lKoPSR+NffS0rXMOPaRg0QzPC6ZxgRQ5Tg7JyAaRiPZAJNtruZqYBjj01nOYruJlQx0XpaMY5Y0quQAUY5+z6oJQmdI6NixqenD7JKHOat+mJrzlh//mmS5usGNCdQS7cXaRS1Q=="
+      "linkCipher": "w3bYVkhfxXcz14JB6Yae7dAx3Ida7U9vLfmOwOgm4ybLtSCnfUyrstk+B+IPoUTakj85EJx4Fi05KiSmruNCNcyGlucW3IhDQKq9WgzgQmDHvBCdQbUgENtAGejpLVibrDDFgNlwfPWhZpd+shIjwTm3MlEDwdHNWJJLdHPdfCpatcwsrD4K4ZMHz+Co1hjFaj+6KU2ZivOOANV7tG5SULToEZFxvi6IDtd1D4maO4fqRoiKzxS2+KnyqVLFcGBnuoWCRimRi5lZMm7KNEmMIexA58BYlqt/YRG8cnerug=="
     },
     {
       "itemId": "8685103413",
@@ -1773,7 +1521,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "chUjif+2dgsWDXGw8LDtf0g9uBbx4xc2tlDzIrsPdX1YTLEEVU1T7snQFkwu4VLJNzDvMSsGPJ8Ja4bLBTyP8iUNSKyshoihHm/PfAzGzvQV8Mevxb0R2FTnKCAIDUEfE9F5hXiJszYxZ0hQAMJEh18yRpu5rq4QY8xQVeAPvR/8670XaDi1YRnK89Jh4eyJXQLDjAbIzQ4WFNEvbwGTjhD+yO4uAslU0aqXLUeEGKcFXX1T/wZrmnHoo9VcLr59tEPaZbdG8oFsDjgwUb3kz8Kt8a+glFMZGKUUDig3ew=="
+      "linkCipher": "GvqKqpvh2wr56gLOWkYUEPQMyWkqQd9O0NvORDMGubrQ1zh9P1y9cx7TMXxkxjddA1C7JgAICu0avZ+1DIzjX7CrfCS6wG3ji0+SlfIhtw5blKIfQzTGkAgefTnpFB0Y74seeJwabHkl95KovqzRTpotowziTlnf3AY7D884ubadnp68vdQfGt8IKNnAggkBetYFWxVP68JEVmCMs0DbeeWZdlOwZPLOdJnuv6A+3Zr4dUyZxYueBl/6XXaC9MvDjF0eidA+VdRwuXdQNsfiNRuIy1orCXFlERm1TGSOCA=="
     },
     {
       "itemId": "8476671925",
@@ -1782,7 +1530,7 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "l4d8dtAHeJAQTeB/RNVMy/i83WtG+zyW1MzzPrFjzfBudzSrRvDdTsZjHrlQsRMM0rcPBcZSev/WRjpcGmgY2gE4LanN4/Dvlrv0VfQlKOJrdchpcF8XyJaFpGctJHPkqwss8VzedBiv1zwssD/FwVu3JTtjyZibeZUVniMZFCb0Qcw8GRRafr+QUNvRV4nhJJGxnpWBcD9CvQvB8VgTkLnOk89jBVobeNAFxCnWFaDAIwRB4fTICmh1r1fetrAwBJqceNH7xsTBU1OFXYTlN2QsnJSmVHvKNMK/7JhhhQ=="
+      "linkCipher": "qzB4BOkruKWL0SbF8Be7iAwN1GlhWjoVgsTDNWKwqF92kFfjguoVyet3nh86LjCoyX20/cNnzYuUmrucPIqX5Qw7PaaWo20aagnSCNYML+t5EzETpoewb808yValVJeFmaHmxipEs+yrnOO+Gu9Kp4XoB02pC7PHau6iSLc632LbYhY9D6oRgV4xBOcLBJIph3x0DtX8FTSdNE53OOV4aQdqMAy/wIGo+yg7VYOTFyE1AECPtaRUaN4VKIlusL7uWyHroq56sho5upWgZxe5G3ipaPJJPs9+lt14cEmi4w=="
     },
     {
       "itemId": "8613579481",
@@ -1791,7 +1539,106 @@
       "niche": "Заборы / ворота",
       "source": "Письмо Авито — сохранённый поиск",
       "verification": "Не проверено",
-      "linkCipher": "uqJfGNbijMchGSgtaCVKoDJVvRzcNr4Amse+3Y3YhRKczJS+2rYQv8b4FMB33Q0YHx8EuVrmIc6tfZtuiXIUIfP3wjNcXGJ/dbGLu73Ne/aipEBcJ3QqvPsoDyKREQgYf9aS+DPy7m3ZDoYM2h8bIfxBNnBpJkcSSBrLOWeqN713s47k+E0t1wnn/LV0nOgQVPW0E8rF7Qa5ms5T1407b/3egLeimb34gkBrhwJ2Z0EwffW5YCUgQ3up87npswKyRz3pzxZrCjn6NkdSFpmmncuE9PjUR6SbcVeIVC79Fw=="
+      "linkCipher": "miLEKEEtcsBhcz3rjmuWJGUPGcUBbgoI5EQtcUM/euuQALGzUH/3NL5MtQvQF2cNYfVQHPYY742JHMFStvT57Kp65KXKP3VqCd/Pc1OpGouGVizIb4sNhP81427JUFj+eC6Hjjfv98xosMqMyebq4YejLlJ220ReDT7WlYtZieO7pHQNY3U1ws+87ug13oUzN6rJSRj4i/bIkhzH1sZdPD4KIM1jIFGFciB4UfQX2PBbM5j07DHiYo00+gnuqN+jvVcorMws7gdmiSgnQ169xqEORt/5iCAN23ce4pqGWQ=="
+    },
+    {
+      "itemId": "8618833053",
+      "name": "Дом из профилированного бруса",
+      "city": "Не определён",
+      "niche": "Другое",
+      "source": "Письмо Авито — сохранённый поиск",
+      "verification": "Не проверено",
+      "linkCipher": "CUIf81aSNCjGLVPZS2PbDfrnxmixqz8UifjY/ugQr2LQ636P8K5dfTUoZTSBuTzgrjzV/LwSqhJviZH9cCtwEPr1tMf2baFbHKAXQ25U3XdX/W3uQ19xLRW6N3qwLTbxrZZMHOryoHDShCUQDw5t2YhBgDd9eJxGcUCs/y7kMh2ejsPVunM25oaB9l1U5Rk7mna62LNnjmM96fNqvPs1hyVTec++Ymxystv7VSljKCzrR3Cui4WfX6h7BQe9b2/yiCpDs8EHKpMct40KYbZlzBkvdgk4Hd3Ab18wehQHKA=="
+    },
+    {
+      "itemId": "8610347859",
+      "name": "Демонтажные работы любой сложности",
+      "city": "Не определён",
+      "niche": "Другое",
+      "source": "Письмо Авито — сохранённый поиск",
+      "verification": "Не проверено",
+      "linkCipher": "owGVqtuohBUD3/XakmEfTn5z4mSC2BUtvEoADSWtuK7z/FFOgfNR+tAajhPlt9gEDpP1dAu7KwhCe/tvz0meKA0ln+6R+kZfm69AwzSf5ZKyIh2usUXOH+VSS5n3Pa5ujV1EBxWRjGhhEFvOY2BcvId0WNeHmtlj3BLgdZRHL5d8y1PSJoxYQgARUo+qa9CHlekHH2e2QAcW8BSDiVp435wb+kvuOeHJCWa0lhrDR3mAyaOp6TOg6Ttj6ox9Ele7+BixC0uI/egRBMI/LIkCJ8s11KNnQT1mRV0oXNwFWg=="
+    },
+    {
+      "itemId": "8627344864",
+      "name": "Изготовим бтп под ваш объект: монтаж",
+      "city": "Не определён",
+      "niche": "Другое",
+      "source": "Письмо Авито — сохранённый поиск",
+      "verification": "Не проверено",
+      "linkCipher": "vE1jHuXmPDRNGdcWPbyxPNMaS+hMJwKFrtkelXGxaAZffnjYf+lFSgZ8pec0S6/ICYm+sY6CYIHbfFEV0lS492yKzvucUv77wbX1s2uYPCOVDZPFImfs1DXeoLLXCsrKuTx2MJMwWXNkRn/r1pd9qXLQQkBdsQSdltJftYVEKrAf8qFjx2n/q6hLH7WuPICrtIASCL8qRIK/k5T35bCWda6WqyJdL0ltddXC19CrOrF9luX6mGFU31ieAKJ1NSFv9Dw7TQkd7/gKj8R//4wEs30gWL6RW8JRaODrccVEOA=="
+    },
+    {
+      "itemId": "8476130328",
+      "name": "Баня Изба 6*4 м",
+      "city": "Не определён",
+      "niche": "Строительство бань",
+      "source": "Письмо Авито — сохранённый поиск",
+      "verification": "Не проверено",
+      "linkCipher": "6r4z3j5xykiMqAcvNM5JxWuUsSMeuA2HEb7/pwNevKeZtwYwqceFRN5mEhqG5bkIfaLRcB03tcqtfPyg/5CPhlHVru4j+vM8LGKvbEbFMuzvgeHnOOMix17uCkYnxDymO4gK/BOzF3+Ye0dwa7XatwA2TRs2l+zf3xmwoyST9xif0OKP2bZ4ZAJrJDbdBpUZB0YK0ZHyYL/8l0i7PWerrkw54xeoAbGEebVzDhyQlzomYXV/UbuiO4Z2jM1wQAkQNYhLY+iaYVyhtT4XtcNzm6sVsljMImAlkF4/wu27FQ=="
+    },
+    {
+      "itemId": "8527821577",
+      "name": "Красный дачный дом 8х5 — утепление 150мм, 40 м²",
+      "city": "Не определён",
+      "niche": "Строительные услуги",
+      "source": "Письмо Авито — сохранённый поиск",
+      "verification": "Не проверено",
+      "linkCipher": "iT/+3fSaHas21t5AqvVepmIAQ4SUUJzoOyoZwjGGCn1CP9eQ+0PhEAGHeLKN1oNusCPaY8I3upxAPw/lEkf+TtUK9kbSathsTH+R5L2DBdH8iUXdiAkHrzm9Qto4cI2eReY9HgJfE5off4zWdn2OwXrw/JENx/9nAa5qcUGqKhp8OQxDvETR72HyDh9F+/FW9+FOluJCMWnwktNi1deoRDmUJtCCYUM3TMxrsrf3iAEdWV2f6Vz73J/1R0hjoF7tLqYWFuf8ZbcpNqPdUN6QJ9o73myGrQl1O6sxyKq8aQ=="
+    },
+    {
+      "itemId": "8702942202",
+      "name": "Дачный дом / Модульный дом",
+      "city": "Не определён",
+      "niche": "Модульные дома",
+      "source": "Письмо Авито — сохранённый поиск",
+      "verification": "Не проверено",
+      "linkCipher": "Ak7IVFs6L6dma5Vm7UD8SQU6CZZSFiiL4YxKEt1QIuj+Tw3l79X1FsDxaN9sTK53jlTF3TQyNMxVR0E5S3WrLWMTk4CbLLKUeay05E202xqIiUjlwv8piGwrSonKTAjL3IpnxLAv5Z5KsWSLVCXbZlu6oEHnnJk+u/e57xxNjHaLFH5cUkur/5zIESpMrDZoxOduTFyop+PxatWYmPbR2RgEX8vAlDJoZk9tq5eYwVXKlSReWXEq1Ay5MhdiHe7ZFe6A8plpHTLrJoRHY6qycvo0wzaAkFVoFeYrSS9hFw=="
+    },
+    {
+      "itemId": "8573457797",
+      "name": "Баня Квадро 3,5*2 м",
+      "city": "Не определён",
+      "niche": "Строительство бань",
+      "source": "Письмо Авито — сохранённый поиск",
+      "verification": "Не проверено",
+      "linkCipher": "j53fGyu+4N2/WILWaHyb7Vruht/GPxstG45TQZA5E7LA8mLVi575RNfOjXgNBcb3WMYYhVzh3rEoHQpiZqW+Mjn00p0Xczi+wF2f3it3VR9VfNjRhCnEJWxKzZEmAYv6TC53xegfpWqD7kxSseO0I0HISuGBJOZUh6hxzi5Dvh4djw2zb18r9pMhIGVUuFIikSpEgOGFW1B4EFr8gV61Mj3vJCR7A/X+gYlh0BiS6qR4KfEiVc9hUhLoRzhBF0SlOTYBEcTMjJmkzY4KOFsDn4zR584ofNfPKnbVfRlqJw=="
+    },
+    {
+      "itemId": "8558906889",
+      "name": "Баня-бочка Квадро с комнатой отдыха 4 метра",
+      "city": "Не определён",
+      "niche": "Строительство бань",
+      "source": "Письмо Авито — сохранённый поиск",
+      "verification": "Не проверено",
+      "linkCipher": "aGWVhrGkjpfKitctIqIUU67zNav6ZYmu44DatEsCwEcN4RVE0JK9Gn1acSPk4rT9ge4bBml5g/XfIecNpsI/9pZlx1biVOIKG3XdIaRJRvwiBQAYjwbOO7/LgOcWA4YrUQvYq0uP7VIYoLdBkVQf07U0LKipWfFDcREcteGewbrbhqbviYc340oaDz5syhIMlnhpm+ssp2g3/Ibe+fLNsgNb89btRuNfrK2DBxxIFvv+v1PdVzX9L+KoVUORor4ZXVQidAx6/hFC58HZeRiViAMwrbQ10H64lPqqVfKs1A=="
+    },
+    {
+      "itemId": "8649344995",
+      "name": "Монтаж забора и ворот",
+      "city": "Не определён",
+      "niche": "Заборы / ворота",
+      "source": "Письмо Авито — сохранённый поиск",
+      "verification": "Не проверено",
+      "linkCipher": "M/oxMqbAtRSqffIU4qukyFXOu35MkvTM58N1PTf/unV0wN0AMpKhYxdj+uxA+c+Wlyd0Y1HavjU59ZuXgCzvpVe4civexcA+Rd2cp5GJgB/R26Vv+WoRMGImdZPlvAdGWkgKKuA86kPFQuid08/HDD2fxo31MNF8OZu608oqcF+vC9ue2ZCdJ1BJxbC2myvpNLDocKB11tiRNGXCTI5t5RGWGd+XjOkDvKwnYFHn33HvTkuYepSpL1pIi/rKsuvYUxW0OKsno8vFU+jAfn4mX7I/Cpc24nr0T0dBeyI+PA=="
+    },
+    {
+      "itemId": "8510421064",
+      "name": "Установка заборов, откатных ворот",
+      "city": "Не определён",
+      "niche": "Заборы / ворота",
+      "source": "Письмо Авито — сохранённый поиск",
+      "verification": "Не проверено",
+      "linkCipher": "A2ScZXIQIcz88N//RUqVshuSKvSScLo9IxGREAoLhn3gdSWFwnvPa1ZY6yx/4ZqdJ53yhz81fkk8142C/5ogRriHwXIUfW7TkqCY4Fp3IprzpHCv0f61wjuMqByt4e4yBTsy79VTL/lNQsB1VCs76CaJW5uMvm+EgH/ZrQHkJWVL8pAFyGwdgB3+A+p0V5RqMDQHFSKvAHselwMncBcgwd3Wbe4t6Dfej2I5KKr09b46DRTlrA40cCVmi2UKYvNqpSrpUGkfZmMzKq5COOd52T6SatKjuFsyi6UZVgl5HA=="
+    },
+    {
+      "itemId": "8551223727",
+      "name": "Забор под ключ / Установка заборов и ворот",
+      "city": "Не определён",
+      "niche": "Заборы / ворота",
+      "source": "Письмо Авито — сохранённый поиск",
+      "verification": "Не проверено",
+      "linkCipher": "0aubWbWFIZD2X1JjvHjTHq8hShJ9FeCKk1HZZU3Hj1BdWQ2NAj/JuvPtAkBT9s+wlXOGJzj45kFmMCK5wtNB8tU3JgYcNiVdwcGnuFKmFcFaEMZo3IVZrRlP+ebs4nsUJ0W5yO2QbUVQbeIM3lirjltbjgruHQjTa2kzwMCUND7Ci9+NaiTYFldPURLyQNKFrOocyrQVF6Mk6CKcBa9qE3WkKM82iSoHc4qGaX7IhkqF5N4R6kQCTnLX+b9x38vq6piPl8hXwviBVac8O2yFr3NBU6U/ywwM9x7YdZuvSA=="
     }
   ]
 }
